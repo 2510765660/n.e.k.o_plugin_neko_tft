@@ -1,0 +1,15 @@
+[project]
+name = "neko-tft"
+version = "0.1.0"
+description = "N.E.K.O 云顶之弈陪玩插件"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"smoke_live.py" = ["E402"]
