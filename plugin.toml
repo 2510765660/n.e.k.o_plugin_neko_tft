@@ -22,6 +22,27 @@ locales_dir = "i18n"
 [plugin.store]
 enabled = true
 
+# ── 权限声明 ─────────────────────────────────────────────────────
+# 市场校验会扫描代码里的敏感调用，未声明会给出警告（后续版本会变成错误）。
+# 本插件只做"读本地文件 + 只读查客户端身份 + 启动时更新版本数据"。
+[permissions.require."system.fs:read"]
+reason = { zh-CN = "读取云顶客户端落盘的本地统计文件（TFTEoGStats.json）与插件自带的数据表。", en = "Read the local TFT stats file written by the game client and the bundled data tables." }
+
+[permissions.require."system.fs:write"]
+reason = { zh-CN = "把从 maomitft 自动更新下来的版本数据（阵容/出装/定位）写入插件数据目录。", en = "Write refreshed meta data (comps/items/roles) into the plugin data directory." }
+
+[permissions.require."system.env:read"]
+reason = { zh-CN = "读取 LOCALAPPDATA 等环境变量，用来定位云顶客户端的统计文件。", en = "Read environment variables such as LOCALAPPDATA to locate the game client's stats file." }
+
+[permissions.require."system.network:connect"]
+reason = { zh-CN = "只连接本机 127.0.0.1 的 LeagueClient 接口查询自己的 PUUID；以及在启动时从 maomitft 下载公开的版本数据。", en = "Connect only to the local LeagueClient API on 127.0.0.1 to look up your PUUID, and download public meta data from maomitft on startup." }
+
+[permissions.require."system.process:spawn"]
+reason = { zh-CN = "调用系统命令读取 LeagueClientUx 的命令行参数，以获取本地客户端接口的端口与令牌（只读，不改动游戏）。", en = "Run a system command to read the LeagueClientUx command line for the local API port and token (read-only)." }
+
+[permissions.ask."plugin_sdk.main_agent.messages:push"]
+reason = { zh-CN = "把对局事件播报发给猫娘（带语音回应）。", en = "Send match event announcements to the companion for a voiced reply." }
+
 [plugin_runtime]
 enabled = true
 # 陪玩插件开箱即用：随 N.E.K.O 启动。没在对局时只是每 2 秒 stat 一次文件，开销极低。
