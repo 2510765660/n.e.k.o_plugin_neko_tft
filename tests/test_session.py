@@ -66,6 +66,8 @@ class Harness:
         cfg.setdefault("stats_max_age_seconds", 3600.0)
         # 默认关掉立即模式：多数测试要验证"合并成一句"的窗口行为。
         cfg.setdefault("instant_mode", False)
+        # 测试不联网：关掉版本数据自动更新。
+        cfg.setdefault("auto_refresh_meta", False)
         self.raw_config = cfg
 
     def _push(self, **kwargs) -> dict:
@@ -73,6 +75,9 @@ class Harness:
         return {"submitted": True}
 
     async def start(self) -> None:
+        # 市场校验会检查"测试是否往真实数据目录写东西"，所以把 data_path
+        # 指到本次测试的临时目录；自动更新也关掉，避免联网。
+        self.plugin.data_path = lambda name: str(self.dir / name)  # type: ignore[attr-defined]
         await self.plugin._load_config({"neko_tft": self.raw_config})
 
     def write(self, data: dict) -> None:
