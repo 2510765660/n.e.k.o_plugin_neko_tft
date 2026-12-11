@@ -351,10 +351,12 @@ class TftState:
         groups: dict[int, list[Player]] = {}
         loose: list[Player] = []
         for p in self.players:
-            if p.rank > 0:
-                key = (p.rank - 1) // 2
-            elif p.partner_group:
-                key = 1000 + p.partner_group
+            # partnerGroupId 是客户端直接给的队友分组，比"名次对"可靠
+            # （名次在开局阶段是临时排序）。有它就用它，没有再退回名次对。
+            if p.partner_group:
+                key = 10000 + p.partner_group
+            elif p.rank > 0:
+                key = 20000 + (p.rank - 1) // 2
             else:
                 loose.append(p)
                 continue
@@ -377,13 +379,37 @@ class TftState:
         return None
 
     def partner_of(self, player: Player | None) -> Player | None:
-        """双人模式的队友。没有队友分组信息时返回 None（不猜）。"""
-        if player is None or not player.partner_group:
+        """双人模式的队友。
+
+        优先用 ``partnerGroupId``；没有该字段时退回"名次对"分出的队伍。
+        队友都识别不出（数据缺失）时返回 None，不猜。
+        """
+        if player is None or not self.is_double_up:
             return None
-        for p in self.players:
-            if p is not player and p.partner_group == player.partner_group:
-                return p
+        if player.partner_group:
+            for p in self.players:
+                if p is not player and p.partner_group == player.partner_group:
+                    return p
+            return None
+        team = self.team_of(player)
+        if team is not None:
+            for p in team.players:
+                if p is not player:
+                    return p
         return None
+
+    @property
+    def partner(self) -> Player | None:
+        return self.partner_of(self.me)
+
+    def is_teammate(self, name: str) -> bool:
+        """这个名字是不是主人的队友（双人模式）。"""
+        if not self.is_double_up or not name:
+            return False
+        partner = self.partner
+        if partner is None:
+            return False
+        return name_key(partner.name) == name_key(name)
 
     @property
     def finished(self) -> bool:
@@ -438,6 +464,16 @@ class TftState:
             if board:
                 master += f"，{board}"
             lines.append(master)
+            partner = self.partner
+            if partner is not None:
+                if partner.is_dead:
+                    lines.append(f"队友：{partner.name}，已出局")
+                else:
+                    pboard = partner.board_text(max_units=3)
+                    pline = f"队友：{partner.name}，{max(0, partner.hp)} 血"
+                    if pboard:
+                        pline += f"，{pboard}"
+                    lines.append(pline)
         else:
             if self.any_eliminated:
                 lines.append(f"主人：{self.me.one_line()}")

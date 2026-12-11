@@ -217,9 +217,13 @@ class DiffTracker:
                 before = mem.stars.get(champion, 1)
                 if star <= before:
                     continue
-                payload = {"champion": champion, "star": star, "price": price}
-                if mine:
-                    # 主人：正常播，每次三星都说（门槛由 star_min_star 控制）。
+                payload = {
+                    "champion": champion, "star": star, "price": price,
+                    "teammate": bool(cur.is_teammate(player.name)),
+                }
+                if mine or payload["teammate"]:
+                    # 主人和队友一样：每次三星都说（门槛由 star_min_star 控制），
+                    # 1/2 费也不限量。
                     if star >= th.star_min_star:
                         out.append(Change(CHANGE_STAR_UP, player, payload))
                     continue

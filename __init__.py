@@ -496,7 +496,9 @@ class NekoTftPlugin(NekoPluginBase):
         if kind == "star_up":
             return build_star_up_cue(
                 state, player, str(payload.get("champion") or ""),
-                int(payload.get("star") or 1), price=int(payload.get("price") or 0),
+                int(payload.get("star") or 1),
+                price=int(payload.get("price") or 0),
+                teammate=bool(payload.get("teammate")),
             )
         if kind == "augment":
             return build_augment_cue(
@@ -800,6 +802,8 @@ class NekoTftPlugin(NekoPluginBase):
             "portal": state.portal,
             "guest": self._guest,
             "me": _player_dict(state.me),
+            # 双人模式的队友（没识别出来就是 None）
+            "partner": _player_dict(state.partner),
             "standings": state.standings_line(),
             "alive": state.alive_count,
             "players": [_player_dict(p) for p in state.players],
@@ -834,7 +838,12 @@ class NekoTftPlugin(NekoPluginBase):
         if match is None:
             names = "、".join(p.name for p in state.players)
             return {"found": False, "hint": f"这一局里没有叫 {who} 的人。场上玩家：{names}"}
-        return {"found": True, "player": _player_dict(match), "is_me": match is state.me}
+        return {
+            "found": True,
+            "player": _player_dict(match),
+            "is_me": match is state.me,
+            "is_teammate": state.is_teammate(match.name),
+        }
 
     @llm_tool(
         name="tft_recent_events",
@@ -978,6 +987,7 @@ class NekoTftPlugin(NekoPluginBase):
             "queue": state.queue_type if state is not None else "",
             "portal": state.portal if state is not None else "",
             "guest": self._guest,
+            "partner": state.partner.name if state is not None and state.partner else "",
             "queued": self._narrator.queue_depth,
             "stats_path": str(self._cfg.resolved_stats_path()),
             "meta_available": bool(self._meta.available),

@@ -217,6 +217,65 @@ class TestGameModel(unittest.TestCase):
             n += 1
         return rows
 
+    def test_double_up_partner_by_group_id(self):
+        """partnerGroupId 是权威队友分组，优先于名次对。"""
+        rows = [
+            fixtures.make_player("我", puuid="me", hp=50, standing=1, partner_group=7),
+            fixtures.make_player("队友", puuid="mate", hp=50, standing=2, partner_group=7),
+            fixtures.make_player("敌A", puuid="a", hp=50, standing=3, partner_group=8),
+            fixtures.make_player("敌B", puuid="b", hp=50, standing=4, partner_group=8),
+        ]
+        st = _state(fixtures.make_stats(queue="RANKED_TFT_DOUBLE_UP", players=rows),
+                    my_puuid="me")
+        self.assertIsNotNone(st.partner)
+        self.assertEqual(st.partner.name, "队友")
+        self.assertTrue(st.is_teammate("队友"))
+        self.assertFalse(st.is_teammate("敌A"))
+        # 队友要出现在开局播报和小结里
+        self.assertIn("队友", cues.build_game_start_cue(st).body)
+        self.assertIn("队友：", st.summary_text())
+
+    def test_teammate_star_up_like_owner(self):
+        """队友三星按主人同款播报（含 1/2 费不限次数）。"""
+        rows = fixtures.make_table()
+        rows[1]["partnerGroupId"] = 3   # 让 对手A 成为队友
+        rows[0]["partnerGroupId"] = 3
+        rows[1]["boardPieces"] = [fixtures.make_unit("DA_Ahri19", star=1, price=1)]
+        st = _state(fixtures.make_stats(queue="RANKED_TFT_DOUBLE_UP", players=rows),
+                    my_puuid=fixtures.ME_PUUID)
+        mate = st.partner
+        self.assertIsNotNone(mate)
+
+        t = DiffTracker(Thresholds())
+
+        def snap() -> TftState:
+            return _state(fixtures.make_stats(
+                queue="RANKED_TFT_DOUBLE_UP", players=rows), my_puuid=fixtures.ME_PUUID)
+
+        t.diff(None, snap())
+        rows[1]["boardPieces"][0]["starLevel"] = 2
+        c = [x for x in t.diff(snap(), snap()) if x.kind == "star_up"]
+        self.assertEqual(c, [], "队友 ★2 不播（与主人门槛一致）")
+
+        rows[1]["boardPieces"][0]["starLevel"] = 3
+        c = [x for x in t.diff(snap(), snap()) if x.kind == "star_up"]
+        # 队友走"自己人"分支，不再受"别人低费只一次"限制
+        self.assertTrue(c)
+        self.assertTrue(c[0].payload.get("teammate"))
+
+    def test_teammate_star_text(self):
+        rows = fixtures.make_table()
+        rows[0]["partnerGroupId"] = 5
+        rows[1]["partnerGroupId"] = 5
+        st = _state(fixtures.make_stats(queue="RANKED_TFT_DOUBLE_UP", players=rows),
+                    my_puuid=fixtures.ME_PUUID)
+        cue = cues.build_star_up_cue(st, st.partner, "亚索", 3, price=3, teammate=True)
+        self.assertIn("队友的", cue.body)
+        self.assertIn("三星", cue.body)
+        cue5 = cues.build_star_up_cue(st, st.partner, "亚索", 3, price=5, teammate=True)
+        self.assertIn("队友的", cue5.body)
+        self.assertEqual(cue5.tier, cues.TIER_CRITICAL)
+
     def test_double_up_teams_by_rank_pairs(self):
         # 1-2 一队、3-4 一队、5-6 一队、7-8 一队
         rows = self._du_rows([(1, "A"), (2, "B"), (3, "C"), (4, "D"),
@@ -281,7 +340,8 @@ class TestGameModel(unittest.TestCase):
                     my_puuid="A")
         cue = cues.build_my_elimination_cue(st, st.me, 2)
         self.assertIn("队伍", cue.body)
-        self.assertIn("队友倒下", cue.body)
+        self.assertIn("队友", cue.body)
+        self.assertIn("倒下", cue.body)
         self.assertIn("还剩 1 队", cue.body)
 
     def test_finished_when_one_alive(self):

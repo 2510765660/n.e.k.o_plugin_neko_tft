@@ -60,6 +60,7 @@ type SettingsState = {
   game_time?: string
   queue?: string
   guest?: string
+  partner?: string
   portal?: string
   me_found?: boolean
   stats_path?: string
@@ -295,6 +296,7 @@ export default function NekoTftSettingsPanel(props: PluginSurfaceProps<SettingsS
               <KeyValue
                 data={{
                   "开局嘉宾": state.guest || "—",
+                  "队友": state.partner || "—",
                   "版本数据": state.meta_available
                     ? "已就绪（" + (state.meta_generated_at || "未知") + "）"
                     : "缺失",

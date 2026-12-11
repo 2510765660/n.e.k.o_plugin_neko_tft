@@ -118,6 +118,9 @@ def _cue(key: str, body: str, meta: dict[str, Any] | None = None) -> Cue:
 
 def build_game_start_cue(state: TftState) -> Cue:
     """开局。**不报血量**：开局人人 100 血，说了等于没信息，还啰嗦。"""
+    partner = state.partner
+    if partner is not None:
+        return _cue("game_start", f"主人刚开了一局云顶之弈，和 {partner.name} 一队。")
     return _cue("game_start", "主人刚开了一局云顶之弈。")
 
 
@@ -138,7 +141,9 @@ def build_my_elimination_cue(state: TftState, player: Player, rank: int) -> Cue:
         # 双人模式一人倒下即整队出局：如果倒下的不是我，说"队伍出局"更准确。
         if state.me is not None and not state.me.is_dead:
             tail = f"，队伍排名第 {team_rank}" if team_rank > 0 else ""
-            body = f"队友倒下了，主人的队伍被淘汰{tail}"
+            partner = state.partner
+            who = f"队友 {partner.name} 倒下了" if partner is not None else "队友倒下了"
+            body = f"{who}，主人的队伍被淘汰{tail}"
         else:
             rank_text = f"队伍第 {team_rank} 名" if team_rank > 0 else "出局"
             body = f"主人被淘汰了，拿到{rank_text}"
@@ -317,17 +322,23 @@ def build_star_up_cue(
     star: int,
     *,
     price: int = 0,
+    teammate: bool = False,
 ) -> Cue:
-    """升星。默认只会 ★3 触发；**4/5 费三星走特殊播报**。"""
-    mine = state.is_me(player.name)
+    """升星。默认只会 ★3 触发；**4/5 费三星走特殊播报**。
+
+    ``teammate``：双人模式的队友。队友和主人同一套播报（同一档位、同样的
+    语气），因为那是"我们这边"的高光，不是对手的威胁。
+    """
+    mine = state.is_me(player.name) or teammate
     cost = _COST_LABEL.get(price, "")
 
     if cost:
         if mine:
+            subject = "队友的" if teammate else "主人的"
             body = (
-                f"主人的 {champion} 出{cost}三星了，这局直接起飞。"
+                f"{subject} {champion} 出{cost}三星了，这局直接起飞。"
                 if price >= 5
-                else f"主人的 {champion} 出四费三星了，阵容强度拉满。"
+                else f"{subject} {champion} 出四费三星了，阵容强度拉满。"
             )
         else:
             body = (
@@ -335,6 +346,8 @@ def build_star_up_cue(
                 if price >= 5
                 else f"对面的 {player.name} 出了四费三星 {champion}，得盯紧了。"
             )
+    elif teammate:
+        body = f"队友的 {champion} 三星了，咱们这边强度上来了。"
     elif mine:
         body = f"主人的 {champion} 三星了，这把有底气。"
     else:
