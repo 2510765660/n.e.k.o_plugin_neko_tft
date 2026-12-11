@@ -11,7 +11,6 @@ import unittest
 from pathlib import Path
 
 import fixtures
-
 from neko_tft import cues
 from neko_tft.config import PluginConfig
 from neko_tft.encounter import EncounterWatcher

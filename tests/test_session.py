@@ -14,7 +14,6 @@ import unittest
 from pathlib import Path
 
 import fixtures
-
 import neko_tft
 import neko_tft.narrator as narrator_mod
 
