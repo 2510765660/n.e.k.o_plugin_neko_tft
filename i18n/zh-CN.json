@@ -1,0 +1,46 @@
+{
+  "actions": {
+    "set_announce": {
+      "label": "切换事件播报"
+    },
+    "set_dry_run": {
+      "label": "切换干跑"
+    },
+    "set_show_prompt_in_chat": {
+      "label": "切换提示文本显示"
+    },
+    "tft_summary_now": {
+      "label": "立刻说战况"
+    }
+  },
+  "entries": {
+    "set_announce": {
+      "name": "切换事件播报",
+      "description": "打开或关闭某一类云顶事件的播报。由插件面板调用。"
+    },
+    "set_dry_run": {
+      "name": "切换干跑",
+      "description": "干跑模式下完整识别和仲裁，但只写日志、不让猫娘说话。由插件面板调用。"
+    },
+    "set_show_prompt_in_chat": {
+      "name": "切换提示文本显示",
+      "description": "控制播报的提示文本要不要显示在聊天窗口。关掉时猫娘照样带语音回应。由插件面板调用。"
+    },
+    "tft_status": {
+      "name": "陪玩状态",
+      "description": "查看云顶陪玩状态：是否在局内、数据文件读没读到、最近播报了什么。"
+    },
+    "tft_summary_now": {
+      "name": "立刻说战况",
+      "description": "不等定期小结，立刻让猫娘点评一次当前战况。仅在局内有效。"
+    },
+    "tft_diagnose": {
+      "name": "连接自检",
+      "description": "检查云顶统计文件能不能读到、认不认得主人。装完插件第一次用这个确认环境。"
+    },
+    "tft_refresh_meta": {
+      "name": "更新版本数据",
+      "description": "立即从 maomitft 更新阵容/出装/定位数据（需要联网）。不阻塞，完成后写日志。"
+    }
+  }
+}

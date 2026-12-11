@@ -1,0 +1,78 @@
+# N.E.K.O 运行时配置模板（云顶之弈陪玩）
+#
+# 首次运行时宿主会把这份模板复制到用户数据目录：
+#   %LOCALAPPDATA%\N.E.K.O\plugins\neko_tft\config\plugin.toml
+# 之后改那份副本，不要改这里。
+#
+# 每一项都有内置默认值，删掉任何一行都不会让插件坏掉。
+
+[neko_tft]
+enabled = true
+dry_run = false
+
+# ── 数据源 ───────────────────────────────────────────────────────
+# 云顶 Unreal 客户端在对局中每约 30~70 秒改写这个文件（全量快照）。
+# 留空 = %LOCALAPPDATA%\TFT\Saved\Logs\TFTEoGStats.json
+stats_path = ""
+tft_log_path = ""
+# 本机玩家 PUUID；留空自动只读查询。认不出时只播全局事件。
+my_puuid = ""
+my_name = ""
+poll_interval_seconds = 2.0
+
+# ── 小结 ─────────────────────────────────────────────────────────
+summary_after_seconds = 900.0
+summary_interval_seconds = 300.0
+
+# 立即播报：每条事件一到就出声，不合并。打开后下面两个窗口参数失效。
+instant_mode = true
+
+# ── 播报窗口（仅在 instant_mode = false 时生效）──────────────────
+window_seconds = 8.0
+attach_ambient_to_events = true
+ambient_max_wait_seconds = 45.0
+merge_max_items = 6
+normal_gap_seconds = 3.0
+show_prompt_in_chat = false
+user_chat_quiet_window_seconds = 0.0
+
+# ── 生命周期 ─────────────────────────────────────────────────────
+game_over_grace_seconds = 90.0
+stats_max_age_seconds = 300.0
+min_broadcast_game_seconds = 180.0
+post_game_summary = true
+
+# ── 变化检测 ─────────────────────────────────────────────────────
+low_hp_thresholds = "40,20"
+# 双人模式专用阈值。
+low_hp_thresholds_double_up = "30,1"
+low_hp_others = false
+# 40 阈值播报后 2 分钟内触发 20 阈值时不播。
+low_hp_suppress_seconds = 120.0
+announce_star_up = true
+# 升星最低播报星级：3 = 只报三星（默认，★2 太吵）；2 = 我 ★2 也报。
+star_min_star = 3
+# 淘汰满 4 人时，在淘汰播报之后补一条小结（会顺延下一次定时小结）。
+summary_on_four_eliminated = true
+# 距上条小结不足这么久（秒）就跳过这次补播，避免两条小结挨太近。
+summary_min_gap_seconds = 120.0
+only_star_3_for_others = true
+announce_augments = true
+enable_meta_tools = true
+# 启动时自动更新版本数据（缓存超过 meta_refresh_hours 小时才下载）。
+auto_refresh_meta = true
+meta_refresh_hours = 24.0
+# 播报里是否带玩家名字（出局者 / 1v1 对手）。默认关：名字反复念又长又没用。
+announce_player_names = false
+
+# 这一节要放在最后：它一开，后面的裸键都会归到它名下。
+[neko_tft.announce]
+game_start = true
+guest = true
+game_end = true
+my_elimination = true
+elimination = true
+low_hp = true
+star_up = true
+augment = true
+summary = true

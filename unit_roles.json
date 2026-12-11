@@ -1,0 +1,730 @@
+{
+ "Jhin": {
+  "positioning": "物理专家",
+  "carry": true
+ },
+ "烬": {
+  "positioning": "物理专家",
+  "carry": true
+ },
+ "Vladimir": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "弗拉基米尔": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "Mel": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "梅尔": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Smeech": {
+  "positioning": "物理专家",
+  "carry": false
+ },
+ "史密奇": {
+  "positioning": "物理专家",
+  "carry": false
+ },
+ "Lucian": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "卢锡安": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "Thresh": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "锤石": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Galio": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "加里奥": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "KSante": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "奎桑提": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Nasus": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "内瑟斯": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Vayne": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "薇恩": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "Graves": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "格雷福斯": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "Pyke": {
+  "positioning": "物理刺客",
+  "carry": true
+ },
+ "派克": {
+  "positioning": "物理刺客",
+  "carry": true
+ },
+ "TwistedFate": {
+  "positioning": "魔法射手",
+  "carry": false
+ },
+ "崔斯特": {
+  "positioning": "魔法射手",
+  "carry": false
+ },
+ "Gnar": {
+  "positioning": "混伤专家",
+  "carry": false
+ },
+ "纳尔": {
+  "positioning": "混伤专家",
+  "carry": false
+ },
+ "Zac": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "扎克": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Yorick": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "约里克": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Olaf": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "奥拉夫": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Taric": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "塔里克": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Ahri": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "阿狸": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Alune": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "拉露恩": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Garen": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "盖伦": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Malzahar": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "玛尔扎哈": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Leona": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "蕾欧娜": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Yone": {
+  "positioning": "物理战士",
+  "carry": false
+ },
+ "永恩": {
+  "positioning": "物理战士",
+  "carry": false
+ },
+ "Viego": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "佛耶戈": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "Seraphine": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "萨勒芬妮": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Ziggs": {
+  "positioning": "魔法射手",
+  "carry": true
+ },
+ "吉格斯": {
+  "positioning": "魔法射手",
+  "carry": true
+ },
+ "Teemo": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "提莫": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "Lulu": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "璐璐": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Tristana": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "崔丝塔娜": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "Kobuko": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "可酷伯": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Swain": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "斯维因": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Neeko": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "妮蔻": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "AkaliKDA": {
+  "positioning": "物理刺客",
+  "carry": false
+ },
+ "阿卡丽 (K|DA)": {
+  "positioning": "物理刺客",
+  "carry": false
+ },
+ "Gragas": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "古拉加斯": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Lillia": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "莉莉娅": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Evelynn": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "伊芙琳": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "Ekko": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "艾克": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Kayle": {
+  "positioning": "魔法射手",
+  "carry": true
+ },
+ "凯尔": {
+  "positioning": "魔法射手",
+  "carry": true
+ },
+ "Bard": {
+  "positioning": "魔法射手",
+  "carry": false
+ },
+ "巴德": {
+  "positioning": "魔法射手",
+  "carry": false
+ },
+ "Locke": {
+  "positioning": "魔法刺客",
+  "carry": false
+ },
+ "洛克": {
+  "positioning": "魔法刺客",
+  "carry": false
+ },
+ "Jax": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "贾克斯": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "Zeri": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "泽丽": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "Vi": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "蔚": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "Jinx": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "金克丝": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "Gwen": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "格温": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "Aurora": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "阿萝拉": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "MissFortune": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "厄运小姐": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "Lux": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "拉克丝": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "Shyvana": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "希瓦娜": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Annie": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "安妮": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Tibbers": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "提伯斯": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Elise": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "伊莉丝": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Qiyana": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "奇亚娜": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "Kennen": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "凯南": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Yuumi": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "悠米": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Braum": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "布隆": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Nunu": {
+  "positioning": "魔法专家",
+  "carry": false
+ },
+ "努努和威朗普": {
+  "positioning": "魔法专家",
+  "carry": false
+ },
+ "DrMundo": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "蒙多医生": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Alistar": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "阿利斯塔": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Mordekaiser": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "莫德凯撒": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "Karthus": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "卡尔萨斯": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Xayah": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "霞": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "Janna": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "迦娜": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "LeeSin": {
+  "positioning": "物理战士",
+  "carry": false
+ },
+ "李青": {
+  "positioning": "物理战士",
+  "carry": false
+ },
+ "Wukong": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "孙悟空": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Taliyah": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "塔莉垭": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Renekton": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "雷克顿": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Illaoi": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "俄洛伊": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Zoe": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "佐伊": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "Draven": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "德莱文": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "Kaisa": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "卡莎": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "Ashe": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "艾希": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "Syndra": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "辛德拉": {
+  "positioning": "魔法术士",
+  "carry": false
+ },
+ "Amumu": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "阿木木": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "Briar": {
+  "positioning": "物理刺客",
+  "carry": true
+ },
+ "贝蕾亚": {
+  "positioning": "物理刺客",
+  "carry": true
+ },
+ "Yasuo": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "亚索": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "Camille": {
+  "positioning": "物理战士",
+  "carry": false
+ },
+ "卡蜜尔": {
+  "positioning": "物理战士",
+  "carry": false
+ },
+ "Kayn": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "凯隐": {
+  "positioning": "物理战士",
+  "carry": true
+ },
+ "Varus": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "韦鲁斯": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "Senna": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "赛娜": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "Akali": {
+  "positioning": "魔法战士",
+  "carry": false
+ },
+ "阿卡丽 (真实伤害)": {
+  "positioning": "魔法战士",
+  "carry": false
+ },
+ "Aphelios": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "厄斐琉斯": {
+  "positioning": "物理射手",
+  "carry": true
+ },
+ "Sett": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "瑟提": {
+  "positioning": "物理坦克",
+  "carry": false
+ },
+ "Ezreal": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "伊泽瑞尔": {
+  "positioning": "物理术士",
+  "carry": true
+ },
+ "Sona": {
+  "positioning": "混伤专家",
+  "carry": true
+ },
+ "娑娜": {
+  "positioning": "混伤专家",
+  "carry": true
+ },
+ "Rakan": {
+  "positioning": "魔法刺客",
+  "carry": false
+ },
+ "洛": {
+  "positioning": "魔法刺客",
+  "carry": false
+ },
+ "RenataGlasc": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "烈娜塔·戈拉斯克": {
+  "positioning": "魔法术士",
+  "carry": true
+ },
+ "Samira": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "莎弥拉": {
+  "positioning": "物理术士",
+  "carry": false
+ },
+ "Katarina": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "卡特琳娜": {
+  "positioning": "魔法战士",
+  "carry": true
+ },
+ "Rell": {
+  "positioning": "魔法坦克",
+  "carry": false
+ },
+ "芮尔": {
+  "positioning": "魔法坦克",
+  "carry": false
+ }
+}

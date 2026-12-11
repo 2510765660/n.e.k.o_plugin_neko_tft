@@ -1,0 +1,398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "plugin_runtime": {
+      "type": "object",
+      "title": "Runtime settings",
+      "x-title-i18n": {
+        "zh-CN": "运行设置",
+        "en": "Runtime settings"
+      },
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "title": "Enable plugin",
+          "x-title-i18n": {
+            "zh-CN": "启用插件",
+            "en": "Enable plugin"
+          },
+          "default": true
+        },
+        "auto_start": {
+          "type": "boolean",
+          "title": "Start automatically",
+          "x-title-i18n": {
+            "zh-CN": "自动启动",
+            "en": "Start automatically"
+          },
+          "default": true
+        }
+      }
+    },
+    "neko_tft": {
+      "type": "object",
+      "title": "云顶陪玩设置",
+      "x-title-i18n": {
+        "zh-CN": "云顶陪玩设置",
+        "en": "TFT companion settings"
+      },
+      "description": "数据源是云顶客户端落盘的 TFTEoGStats.json（局内每约 30~70 秒改写一次）。每一项都有默认值。",
+      "x-description-i18n": {
+        "zh-CN": "数据源是云顶客户端落盘的 TFTEoGStats.json（局内每约 30~70 秒改写一次）。每一项都有默认值。",
+        "en": "Reads the client-written TFTEoGStats.json (updated every ~30-70s in game). Every field has a default."
+      },
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "title": "Enable",
+          "x-title-i18n": {
+            "zh-CN": "启用插件",
+            "en": "Enable"
+          },
+          "default": true
+        },
+        "dry_run": {
+          "type": "boolean",
+          "title": "Dry run",
+          "x-title-i18n": {
+            "zh-CN": "干跑（只写日志不播报）",
+            "en": "Dry run (log only)"
+          },
+          "default": false
+        },
+        "tft_log_path": {
+          "type": "string",
+          "title": "TFT log path",
+          "x-title-i18n": {
+            "zh-CN": "客户端日志路径（留空用默认）",
+            "en": "TFT log path (blank = default)"
+          },
+          "default": ""
+        },
+        "stats_path": {
+          "type": "string",
+          "title": "Stats file path",
+          "x-title-i18n": {
+            "zh-CN": "统计文件路径（留空用默认）",
+            "en": "Stats file path (blank = default)"
+          },
+          "default": ""
+        },
+        "my_puuid": {
+          "type": "string",
+          "title": "My PUUID",
+          "x-title-i18n": {
+            "zh-CN": "本机玩家 PUUID（留空自动查询）",
+            "en": "My PUUID (blank = auto)"
+          },
+          "default": ""
+        },
+        "my_name": {
+          "type": "string",
+          "title": "My name (fallback)",
+          "x-title-i18n": {
+            "zh-CN": "游戏名兜底（PUUID 拿不到时用）",
+            "en": "Game name fallback"
+          },
+          "default": ""
+        },
+        "poll_interval_seconds": {
+          "type": "number",
+          "title": "Poll interval (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "轮询间隔（秒）",
+            "en": "Poll interval (seconds)"
+          },
+          "minimum": 1,
+          "default": 2.0
+        },
+        "summary_after_seconds": {
+          "type": "number",
+          "title": "First summary at (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "首次小结时刻（对局秒数）",
+            "en": "First summary at (seconds)"
+          },
+          "minimum": 0,
+          "default": 900.0
+        },
+        "summary_interval_seconds": {
+          "type": "number",
+          "title": "Summary interval (0=off)",
+          "x-title-i18n": {
+            "zh-CN": "小结间隔（秒，0=关闭）",
+            "en": "Summary interval (0=off)"
+          },
+          "minimum": 0,
+          "default": 300.0
+        },
+        "instant_mode": {
+          "type": "boolean",
+          "title": "Instant announce",
+          "x-title-i18n": {
+            "zh-CN": "立即播报（不合并）",
+            "en": "Instant announce"
+          },
+          "description": "每条事件一到就出声，不进合并窗口、不等常规间隔。",
+          "default": true
+        },
+        "window_seconds": {
+          "type": "number",
+          "title": "Merge window (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "合并窗口（秒）",
+            "en": "Merge window (seconds)"
+          },
+          "minimum": 0,
+          "default": 8.0
+        },
+        "attach_ambient_to_events": {
+          "type": "boolean",
+          "title": "Attach ambient to events",
+          "x-title-i18n": {
+            "zh-CN": "环境档搭车播报",
+            "en": "Attach ambient to events"
+          },
+          "default": true
+        },
+        "ambient_max_wait_seconds": {
+          "type": "number",
+          "title": "Ambient max wait (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "环境档最长攒多久",
+            "en": "Ambient max wait"
+          },
+          "minimum": 5,
+          "default": 45.0
+        },
+        "merge_max_items": {
+          "type": "integer",
+          "title": "Max items per merge",
+          "x-title-i18n": {
+            "zh-CN": "合并最多列几条",
+            "en": "Max items per merge"
+          },
+          "minimum": 1,
+          "default": 6
+        },
+        "normal_gap_seconds": {
+          "type": "number",
+          "title": "Normal-tier min gap (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "常规档最小间隔（秒）",
+            "en": "Normal-tier min gap"
+          },
+          "minimum": 0,
+          "default": 3.0
+        },
+        "show_prompt_in_chat": {
+          "type": "boolean",
+          "title": "Show prompt text in chat",
+          "x-title-i18n": {
+            "zh-CN": "在聊天里显示提示文本",
+            "en": "Show prompt in chat"
+          },
+          "default": false
+        },
+        "user_chat_quiet_window_seconds": {
+          "type": "number",
+          "title": "Quiet window after user chat",
+          "x-title-i18n": {
+            "zh-CN": "用户说话后静默（秒）",
+            "en": "Quiet window after user chat"
+          },
+          "minimum": 0,
+          "default": 0.0
+        },
+        "game_over_grace_seconds": {
+          "type": "number",
+          "title": "Stale-file grace (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "文件多久不更新判结束（秒）",
+            "en": "Stale-file grace (seconds)"
+          },
+          "minimum": 0,
+          "default": 90.0
+        },
+        "min_broadcast_game_seconds": {
+          "type": "number",
+          "title": "Min game length to broadcast end",
+          "x-title-i18n": {
+            "zh-CN": "短于此秒数不播结算",
+            "en": "Min game length to broadcast end"
+          },
+          "minimum": 0,
+          "default": 300.0
+        },
+        "stats_max_age_seconds": {
+          "type": "number",
+          "title": "Stats file max age (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "统计文件新鲜度上限（秒）",
+            "en": "Stats file max age (seconds)"
+          },
+          "minimum": 30,
+          "default": 300.0
+        },
+        "post_game_summary": {
+          "type": "boolean",
+          "title": "Post-game summary",
+          "x-title-i18n": {
+            "zh-CN": "赛后总结",
+            "en": "Post-game summary"
+          },
+          "default": true
+        },
+        "low_hp_thresholds": {
+          "type": "string",
+          "title": "Low HP thresholds (comma separated)",
+          "x-title-i18n": {
+            "zh-CN": "血量告警阈值（逗号分隔）",
+            "en": "Low HP thresholds"
+          },
+          "default": "40,20"
+        },
+        "low_hp_others": {
+          "type": "boolean",
+          "title": "Low HP for others",
+          "x-title-i18n": {
+            "zh-CN": "别人的低血也播",
+            "en": "Low HP for others"
+          },
+          "default": false
+        },
+        "announce_star_up": {
+          "type": "boolean",
+          "title": "Announce star-up",
+          "x-title-i18n": {
+            "zh-CN": "播报升星",
+            "en": "Announce star-up"
+          },
+          "default": true
+        },
+        "star_min_star": {
+          "type": "integer",
+          "title": "Star-up announce minimum",
+          "x-title-i18n": {
+            "zh-CN": "升星播报最低星级",
+            "en": "Star-up announce minimum"
+          },
+          "description": "3 = 只报三星（默认）；2 = 主人 ★2 也报。",
+          "minimum": 2,
+          "maximum": 3,
+          "default": 3
+        },
+        "only_star_3_for_others": {
+          "type": "boolean",
+          "title": "Others only ★3",
+          "x-title-i18n": {
+            "zh-CN": "别人的升星只播 ★3",
+            "en": "Others only ★3"
+          },
+          "default": true
+        },
+        "announce_augments": {
+          "type": "boolean",
+          "title": "Announce my augments",
+          "x-title-i18n": {
+            "zh-CN": "播报我的强化符文",
+            "en": "Announce my augments"
+          },
+          "default": true
+        },
+        "enable_meta_tools": {
+          "type": "boolean",
+          "title": "Enable build/comp tools",
+          "x-title-i18n": {
+            "zh-CN": "启用出装/阵容问答",
+            "en": "Enable build/comp tools"
+          },
+          "default": true
+        },
+        "auto_refresh_meta": {
+          "type": "boolean",
+          "title": "Auto refresh meta",
+          "x-title-i18n": {
+            "zh-CN": "自动更新版本数据",
+            "en": "Auto refresh meta"
+          },
+          "description": "启动时检查并更新 maomitft 的阵容/装备/定位数据。",
+          "default": true
+        },
+        "meta_refresh_hours": {
+          "type": "number",
+          "title": "Meta refresh interval (hours)",
+          "x-title-i18n": {
+            "zh-CN": "版本数据刷新间隔（小时）",
+            "en": "Meta refresh interval (hours)"
+          },
+          "minimum": 1,
+          "default": 24.0
+        },
+        "announce_player_names": {
+          "type": "boolean",
+          "title": "Announce player names",
+          "x-title-i18n": {
+            "zh-CN": "播报里带玩家名字",
+            "en": "Announce player names"
+          },
+          "description": "出局者和 1v1 对手是否念出名字。默认关。",
+          "default": false
+        },
+        "announce": {
+          "type": "object",
+          "title": "Per-event toggles",
+          "x-title-i18n": {
+            "zh-CN": "逐项播报开关",
+            "en": "Per-event toggles"
+          },
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        },
+        "summary_on_four_eliminated": {
+          "type": "boolean",
+          "title": "Summary after 4 eliminated",
+          "x-title-i18n": {
+            "zh-CN": "淘汰满 4 人后补一条小结",
+            "en": "Summary after 4 eliminated"
+          },
+          "description": "淘汰播报之后补一条战况小结，并顺延下一次定时小结，避免撞车。",
+          "default": true
+        },
+        "summary_min_gap_seconds": {
+          "type": "number",
+          "title": "Min gap between summaries (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "两条小结的最小间隔（秒）",
+            "en": "Min gap between summaries"
+          },
+          "description": "淘汰满 4 人补播时，距上条小结不足这么久就跳过。",
+          "minimum": 0,
+          "default": 120.0
+        },
+        "low_hp_suppress_seconds": {
+          "type": "number",
+          "title": "Suppress 20-threshold after 40 (seconds)",
+          "x-title-i18n": {
+            "zh-CN": "40 阈值后压制 20 的时长（秒）",
+            "en": "Suppress 20-threshold after 40 (seconds)"
+          },
+          "description": "40 阈值播报后这么久内触发 20 阈值就不播。",
+          "minimum": 0,
+          "default": 120.0
+        },
+        "low_hp_thresholds_double_up": {
+          "type": "string",
+          "title": "Low HP thresholds (double up)",
+          "x-title-i18n": {
+            "zh-CN": "双人模式血量阈值（逗号分隔）",
+            "en": "Low HP thresholds (double up)"
+          },
+          "default": "30,1"
+        }
+      }
+    }
+  }
+}

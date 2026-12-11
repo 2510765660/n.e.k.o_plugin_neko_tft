@@ -1,0 +1,11 @@
+# 与插件市场校验（plugin-market-verify.yml）保持一致：
+#   --select E4,E7,E9,F,I --target-version py311 --line-length 120
+line-length = 120
+target-version = "py311"
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[lint.per-file-ignores]
+# 这些脚本要先改 sys.path 才能 import 插件包。
+"smoke_live.py" = ["E402"]

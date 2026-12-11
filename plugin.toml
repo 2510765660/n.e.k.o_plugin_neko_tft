@@ -1,0 +1,140 @@
+[plugin]
+id = "neko_tft"
+name = "云顶之弈陪玩"
+type = "plugin"
+description = "把云顶之弈的对局进程喂给猫娘：开局、血量告急、升星、强化符文、别人出局、自己出局、定期小结和赛后总结，并且可以在聊天里直接问当前阵容和局势。数据来自云顶客户端落盘的本地统计文件（只读），不读游戏内存、不注入、不发送任何操作指令。"
+short_description = "云顶陪玩：血量/名次/阵容播报 + 实时问答，只读本地统计文件。"
+keywords = ["tft", "云顶", "云顶之弈", "Teamfight Tactics", "陪玩", "companion", "阵容", "对局", "TFTEoGStats"]
+version = "0.1.0"
+entry = "plugin.plugins.neko_tft:NekoTftPlugin"
+
+[plugin.author]
+name = "N.E.K.O 用户自建"
+
+[plugin.sdk]
+recommended = ">=0.1.0,<0.2.0"
+supported = ">=0.1.0,<0.3.0"
+
+[plugin.i18n]
+default_locale = "zh-CN"
+locales_dir = "i18n"
+
+[plugin.store]
+enabled = true
+
+[plugin_runtime]
+enabled = true
+# 陪玩插件开箱即用：随 N.E.K.O 启动。没在对局时只是每 2 秒 stat 一次文件，开销极低。
+auto_start = true
+
+# ── 面板：逐项开关播报 ───────────────────────────────────────────
+[plugin.ui]
+enabled = true
+
+[[plugin.ui.panel]]
+id = "settings"
+title = "播报设置"
+entry = "ui/panel.tsx"
+context = "tft_settings"
+permissions = ["state:read", "action:call"]
+
+# ══════════════════════════════════════════════════════════════════
+#  运行配置
+#
+#  注意：TOML 里一旦打开 [neko_tft.xxx] 子表，后面的裸键就都归那个子表了。
+#  所以本文件把所有标量开关集中在 [neko_tft] 段内写完，唯一的子表
+#  （announce）放在最末尾。往这里加配置时请保持这个顺序。
+#
+#  每一项都有内置默认值，删掉任何一行都不会让插件起不来。
+# ══════════════════════════════════════════════════════════════════
+[neko_tft]
+enabled = true
+
+# 干跑：走完整链路但只写日志、不真的让猫娘说话。第一次装建议设 true
+# 观察一局，确认事件识别正确再改回 false。
+dry_run = false
+
+# ── 数据源 ───────────────────────────────────────────────────────
+# 云顶 Unreal 客户端在**对局中每约 30~70 秒**改写这个文件，内容是全量快照。
+# 留空 = %LOCALAPPDATA%\TFT\Saved\Logs\TFTEoGStats.json
+stats_path = ""
+# 客户端日志：用来识别开局嘉宾（Encounter）。留空 = 默认 TFT.log
+tft_log_path = ""
+# 本机玩家的 PUUID。留空 = 自动通过客户端只读查询（推荐）。
+# 认不出主人时（通常只是客户端没就绪），插件只播全局事件。
+my_puuid = ""
+# 名字兜底：拿不到 PUUID 时按游戏名找主人。一般不填。
+my_name = ""
+# 轮询统计文件的间隔。文件本身几十秒才变一次，2 秒足够灵敏。
+poll_interval_seconds = 2.0
+
+# ── 定期小结 ─────────────────────────────────────────────────────
+# 开局后第一次小结（对局秒数），之后每隔 summary_interval_seconds 一次。
+summary_after_seconds = 900.0
+summary_interval_seconds = 300.0
+
+# ── 投递方式 ─────────────────────────────────────────────────────
+# 立即播报：每条事件一到就出声，不合并、不等间隔。
+# 打开时 window_seconds / normal_gap_seconds 不再生效（静默窗口仍生效）。
+instant_mode = true
+
+# ── 播报窗口（仅在 instant_mode = false 时生效）──────────────────
+window_seconds = 8.0
+attach_ambient_to_events = true
+ambient_max_wait_seconds = 45.0
+merge_max_items = 6
+normal_gap_seconds = 3.0
+show_prompt_in_chat = false
+user_chat_quiet_window_seconds = 0.0
+
+# ── 生命周期 ─────────────────────────────────────────────────────
+# 选秀/备战/结算界面文件会有长空档：这么久没写只提示"在等待"，不判结束。
+game_over_grace_seconds = 90.0
+# 统计文件的新鲜度上限（秒）。① 启动时比这还旧 = 上一局残留，不播；
+# ② 对局中这么久没写，才判定本局结束。
+stats_max_age_seconds = 300.0
+# 对局短于这个秒数、且没有任何事件的，不播结算。
+min_broadcast_game_seconds = 180.0
+post_game_summary = true
+
+# ── 变化检测 ─────────────────────────────────────────────────────
+# 血量低于这些值各播一次（每个阈值一局一次）。留空 = 关闭。
+low_hp_thresholds = "40,20"
+# 双人模式专用阈值。
+low_hp_thresholds_double_up = "30,1"
+# 别人的血量是否也触发（默认关）。
+low_hp_others = false
+# 40 阈值播报后 2 分钟内触发 20 阈值时不播。
+low_hp_suppress_seconds = 120.0
+# 升星播报：我 ★2+，别人 ★3（可关）。
+announce_star_up = true
+# 升星最低播报星级：3 = 只报三星（默认，★2 太吵）；2 = 我 ★2 也报。
+star_min_star = 3
+# 淘汰满 4 人时，在淘汰播报之后补一条小结（会顺延下一次定时小结）。
+summary_on_four_eliminated = true
+# 距上条小结不足这么久（秒）就跳过这次补播，避免两条小结挨太近。
+summary_min_gap_seconds = 120.0
+only_star_3_for_others = true
+# 主人拿到强化符文时播报。
+announce_augments = true
+# 允许聊天工具查出装/阵容/符文说明（数据随插件发布，游戏时不联网）。
+enable_meta_tools = true
+# 启动时自动更新版本数据（缓存超过 meta_refresh_hours 小时才下载）。
+auto_refresh_meta = true
+meta_refresh_hours = 24.0
+# 播报里是否带玩家名字（出局者 / 1v1 对手）。默认关：名字反复念又长又没用。
+announce_player_names = false
+
+# 注意：统计文件**没有**等级、金币、连胜、回合号 —— 本插件不会播这些，也不猜。
+
+
+[neko_tft.announce]
+game_start = true
+guest = true
+game_end = true
+my_elimination = true
+elimination = true
+low_hp = true
+star_up = true
+augment = true
+summary = true

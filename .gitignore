@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+vendor/
+dist/
+build/
+*.egg-info/
+store.db
+.env
+.DS_Store
+
+# 打包产物。注意：打包工具会把源码目录整个扫进 payload，
+# 这个文件如果留在源码目录里，会被打进下一个包里，请放到目录外。
+*.neko-plugin
+plugin.meta.json
+
+# 调试产物
+eog_snap/
+watch_*.jsonl
+watch_*.loglines.txt
+eog_poll.jsonl
+capture_*.json
+probe_*.json
+
+# 自动更新的版本数据缓存（运行时生成）
+meta_cache/

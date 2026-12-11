@@ -1,0 +1,9779 @@
+{
+ "generated_at": "2026-12-11 05:53:34",
+ "source": "maomitft.com (S19)",
+ "set": "TFTSet19",
+ "comps": [
+  {
+   "name": "古典乐·烬&弗拉基米尔",
+   "tier": "T1",
+   "score": 82.1,
+   "avg_rank": 4.18,
+   "top4_rate": 0.553,
+   "top1_rate": 0.165,
+   "play_rate": 0.79,
+   "units": [
+    {
+     "id": "DA_Jhin19",
+     "name": "烬",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "安可"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.849,
+       "avg_rank": 3.61,
+       "delta": -0.57,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.522,
+       "avg_rank": 3.61,
+       "delta": -0.57,
+       "necessity": -0.15
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.732,
+       "avg_rank": 3.64,
+       "delta": -0.54,
+       "necessity": -0.17
+      }
+     ]
+    },
+    {
+     "id": "DA_Vladimir19",
+     "name": "弗拉基米尔",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "法师"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.455,
+       "avg_rank": 3.49,
+       "delta": -0.69,
+       "necessity": 0.33
+      },
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.272,
+       "avg_rank": 3.53,
+       "delta": -0.65,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.2,
+       "avg_rank": 3.54,
+       "delta": -0.64,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.22,
+       "avg_rank": 3.6,
+       "delta": -0.58,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.159,
+       "avg_rank": 3.62,
+       "delta": -0.56,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.502,
+       "avg_rank": 3.67,
+       "delta": -0.51,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.186,
+       "avg_rank": 3.7,
+       "delta": -0.48,
+       "necessity": -0.05
+      }
+     ]
+    },
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.11,
+       "avg_rank": 2.84,
+       "delta": -1.34,
+       "necessity": 0.29
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.107,
+       "avg_rank": 2.86,
+       "delta": -1.32,
+       "necessity": 0.28
+      }
+     ]
+    },
+    {
+     "id": "DA_Smeech19",
+     "name": "史密奇",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "舞者"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_Hitmaker19_Emblem",
+       "name": "音乐制作人纹章",
+       "play_rate": 0.171,
+       "avg_rank": 2.16,
+       "delta": -2.02,
+       "necessity": 0.22
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.155,
+       "avg_rank": 2.25,
+       "delta": -1.93,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.166,
+       "avg_rank": 2.26,
+       "delta": -1.92,
+       "necessity": 0.06
+      }
+     ]
+    },
+    {
+     "id": "DA_Lucian19",
+     "name": "卢锡安",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "音乐制作人",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.015,
+       "avg_rank": 2.85,
+       "delta": -1.33,
+       "necessity": 0.79
+      }
+     ]
+    },
+    {
+     "id": "DA_Thresh19",
+     "name": "锤石",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.86,
+       "avg_rank": 3.63,
+       "delta": -0.55,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.635,
+       "avg_rank": 3.56,
+       "delta": -0.62,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.528,
+       "avg_rank": 3.57,
+       "delta": -0.61,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.247,
+       "avg_rank": 3.56,
+       "delta": -0.62,
+       "necessity": 0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.035,
+       "avg_rank": 3.55,
+       "delta": -0.63,
+       "necessity": -0.46
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.041,
+       "avg_rank": 3.42,
+       "delta": -0.76,
+       "necessity": -0.05
+      }
+     ]
+    },
+    {
+     "id": "DA_Nasus19",
+     "name": "内瑟斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.014,
+       "avg_rank": 3.64,
+       "delta": -0.54,
+       "necessity": 0.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "高能流行·萨勒芬妮&吉格斯",
+   "tier": "T1",
+   "score": 75.0,
+   "avg_rank": 4.29,
+   "top4_rate": 0.534,
+   "top1_rate": 0.187,
+   "play_rate": 0.465,
+   "units": [
+    {
+     "id": "DA_Seraphine19_Indie",
+     "name": "萨勒芬妮",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "独立音乐人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.678,
+       "avg_rank": 3.57,
+       "delta": -0.72,
+       "necessity": 0.78
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.532,
+       "avg_rank": 3.54,
+       "delta": -0.75,
+       "necessity": 0.58
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.653,
+       "avg_rank": 3.82,
+       "delta": -0.47,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.194,
+       "avg_rank": 4.19,
+       "delta": -0.1,
+       "necessity": -0.48
+      }
+     ]
+    },
+    {
+     "id": "DA_Ziggs19",
+     "name": "吉格斯",
+     "cost": 1,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "高能流行",
+      "迅击鼓手",
+      "法师"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.446,
+       "avg_rank": 3.64,
+       "delta": -0.65,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.902,
+       "avg_rank": 3.78,
+       "delta": -0.51,
+       "necessity": 0.03
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.718,
+       "avg_rank": 3.79,
+       "delta": -0.5,
+       "necessity": -0.31
+      }
+     ]
+    },
+    {
+     "id": "DA_Teemo19",
+     "name": "提莫",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "高能流行",
+      "气氛大王"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.311,
+       "avg_rank": 2.4,
+       "delta": -1.89,
+       "necessity": 0.33
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.14,
+       "avg_rank": 2.33,
+       "delta": -1.96,
+       "necessity": 0.22
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.311,
+       "avg_rank": 2.52,
+       "delta": -1.77,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.138,
+       "avg_rank": 2.43,
+       "delta": -1.86,
+       "necessity": 0.13
+      }
+     ]
+    },
+    {
+     "id": "DA_Lulu19",
+     "name": "璐璐",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "高能流行",
+      "编舞师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.034,
+       "avg_rank": 4.14,
+       "delta": -0.15,
+       "necessity": -0.84
+      }
+     ]
+    },
+    {
+     "id": "DA_Tristana19",
+     "name": "崔丝塔娜",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "高能流行",
+      "音乐制作人"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.035,
+       "avg_rank": 3.11,
+       "delta": -1.18,
+       "necessity": 0.51
+      }
+     ]
+    },
+    {
+     "id": "DA_Kobuko19",
+     "name": "可酷伯",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "高能流行",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.936,
+       "avg_rank": 3.8,
+       "delta": -0.49,
+       "necessity": 0.7
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.473,
+       "avg_rank": 3.75,
+       "delta": -0.54,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.369,
+       "avg_rank": 3.79,
+       "delta": -0.5,
+       "necessity": -0.03
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.123,
+       "avg_rank": 3.44,
+       "delta": -0.85,
+       "necessity": 0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Garen19",
+     "name": "盖伦",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "合成器浪潮",
+      "编舞师"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.086,
+       "avg_rank": 2.3,
+       "delta": -1.99,
+       "necessity": 0.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "主宰·薇恩&格雷福斯",
+   "tier": "T1",
+   "score": 73.3,
+   "avg_rank": 4.4,
+   "top4_rate": 0.533,
+   "top1_rate": 0.101,
+   "play_rate": 0.682,
+   "units": [
+    {
+     "id": "DA_Vayne19",
+     "name": "薇恩",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.608,
+       "avg_rank": 4.84,
+       "delta": 0.44,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.536,
+       "avg_rank": 4.85,
+       "delta": 0.45,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.927,
+       "avg_rank": 4.93,
+       "delta": 0.53,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.32,
+       "avg_rank": 5.06,
+       "delta": 0.66,
+       "necessity": -0.21
+      }
+     ]
+    },
+    {
+     "id": "DA_Graves19",
+     "name": "格雷福斯",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "非主流"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.226,
+       "avg_rank": 4.3,
+       "delta": -0.1,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.519,
+       "avg_rank": 4.52,
+       "delta": 0.12,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.519,
+       "avg_rank": 4.57,
+       "delta": 0.17,
+       "necessity": -0.12
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.159,
+       "avg_rank": 4.56,
+       "delta": 0.16,
+       "necessity": -0.15
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.157,
+       "avg_rank": 4.65,
+       "delta": 0.25,
+       "necessity": -0.25
+      }
+     ]
+    },
+    {
+     "id": "DA_Pyke19",
+     "name": "派克",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "非主流"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.098,
+       "avg_rank": 4.22,
+       "delta": -0.18,
+       "necessity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "name": "崔斯特",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "探戈",
+      "花式射手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.138,
+       "avg_rank": 3.81,
+       "delta": -0.59,
+       "necessity": 0.1
+      }
+     ]
+    },
+    {
+     "id": "DA_Gnar19",
+     "name": "纳尔",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "花式射手"
+     ],
+     "positioning": "混伤专家",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.016,
+       "avg_rank": 5.69,
+       "delta": 1.29,
+       "necessity": -0.93
+      }
+     ]
+    },
+    {
+     "id": "DA_Zac19",
+     "name": "扎克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.292,
+       "avg_rank": 4.59,
+       "delta": 0.19,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.211,
+       "avg_rank": 4.62,
+       "delta": 0.22,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.254,
+       "avg_rank": 4.67,
+       "delta": 0.27,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.649,
+       "avg_rank": 4.74,
+       "delta": 0.34,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.316,
+       "avg_rank": 4.74,
+       "delta": 0.34,
+       "necessity": -0.11
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.418,
+       "avg_rank": 4.8,
+       "delta": 0.4,
+       "necessity": -0.22
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.123,
+       "avg_rank": 4.65,
+       "delta": 0.25,
+       "necessity": -0.27
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.149,
+       "avg_rank": 4.73,
+       "delta": 0.33,
+       "necessity": -0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.006,
+       "avg_rank": 4.23,
+       "delta": -0.17,
+       "necessity": 1.88
+      }
+     ]
+    },
+    {
+     "id": "DA_Taric19",
+     "name": "塔里克",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.005,
+       "avg_rank": 4.64,
+       "delta": 0.24,
+       "necessity": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "合奏·娑娜&梅尔",
+   "tier": "T2",
+   "score": 71.9,
+   "avg_rank": 3.0799999999999996,
+   "top4_rate": 0.708,
+   "top1_rate": 0.4169999999999999,
+   "play_rate": 0.094,
+   "units": [
+    {
+     "id": "DA_Sona19",
+     "name": "娑娜",
+     "cost": 7,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "音乐总监",
+      "合奏"
+     ],
+     "positioning": "混伤专家",
+     "items": [
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.386,
+       "avg_rank": 2.73,
+       "delta": -0.35,
+       "necessity": 0.31
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.165,
+       "avg_rank": 2.78,
+       "delta": -0.3,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.159,
+       "avg_rank": 2.78,
+       "delta": -0.3,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.45,
+       "avg_rank": 2.9,
+       "delta": -0.18,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.349,
+       "avg_rank": 3.27,
+       "delta": 0.19,
+       "necessity": -0.59
+      }
+     ]
+    },
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.225,
+       "avg_rank": 2.68,
+       "delta": -0.4,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.191,
+       "avg_rank": 2.85,
+       "delta": -0.23,
+       "necessity": -0.09
+      }
+     ]
+    },
+    {
+     "id": "DA_Garen19",
+     "name": "盖伦",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "合成器浪潮",
+      "编舞师"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.217,
+       "avg_rank": 2.72,
+       "delta": -0.36,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.192,
+       "avg_rank": 2.78,
+       "delta": -0.3,
+       "necessity": 0.19
+      }
+     ]
+    },
+    {
+     "id": "DA_Smeech19",
+     "name": "史密奇",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "舞者"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.161,
+       "avg_rank": 2.23,
+       "delta": -0.85,
+       "necessity": -0.15
+      }
+     ]
+    },
+    {
+     "id": "DA_Rakan19",
+     "name": "洛",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "幻翎BOYS",
+      "编舞师"
+     ],
+     "positioning": "魔法刺客",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.183,
+       "avg_rank": 1.32,
+       "delta": -1.76,
+       "necessity": -0.09
+      }
+     ]
+    },
+    {
+     "id": "DA_DrMundo19",
+     "name": "蒙多医生",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "经纪人",
+      "唱片大亨"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.172,
+       "avg_rank": 2.19,
+       "delta": -0.89,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.203,
+       "avg_rank": 2.2,
+       "delta": -0.88,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.374,
+       "avg_rank": 2.32,
+       "delta": -0.76,
+       "necessity": 0.03
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.272,
+       "avg_rank": 2.25,
+       "delta": -0.83,
+       "necessity": 0.02
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.167,
+       "avg_rank": 2.98,
+       "delta": -0.1,
+       "necessity": -0.27
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.045,
+       "avg_rank": 4.3,
+       "delta": 1.22,
+       "necessity": -0.55
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.034,
+       "avg_rank": 4.66,
+       "delta": 1.58,
+       "necessity": -1.73
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.042,
+       "avg_rank": 4.07,
+       "delta": 0.99,
+       "necessity": -0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "编舞师·阿狸&拉露恩",
+   "tier": "T1",
+   "score": 71.3,
+   "avg_rank": 4.42,
+   "top4_rate": 0.521,
+   "top1_rate": 0.11800000000000001,
+   "play_rate": 0.587,
+   "units": [
+    {
+     "id": "DA_19_Ahri",
+     "name": "阿狸",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "编舞师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.84,
+       "avg_rank": 3.87,
+       "delta": -0.55,
+       "necessity": 0.43
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.652,
+       "avg_rank": 3.86,
+       "delta": -0.56,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.306,
+       "avg_rank": 3.81,
+       "delta": -0.61,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.283,
+       "avg_rank": 3.91,
+       "delta": -0.51,
+       "necessity": -0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Alune19",
+     "name": "拉露恩",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "天才",
+      "经纪人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.485,
+       "avg_rank": 3.85,
+       "delta": -0.57,
+       "necessity": 0.25
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.382,
+       "avg_rank": 3.83,
+       "delta": -0.59,
+       "necessity": 0.23
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.246,
+       "avg_rank": 3.81,
+       "delta": -0.61,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.164,
+       "avg_rank": 3.87,
+       "delta": -0.55,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.433,
+       "avg_rank": 3.96,
+       "delta": -0.46,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.321,
+       "avg_rank": 4.22,
+       "delta": -0.2,
+       "necessity": -0.36
+      }
+     ]
+    },
+    {
+     "id": "DA_Garen19",
+     "name": "盖伦",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "合成器浪潮",
+      "编舞师"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.597,
+       "avg_rank": 3.78,
+       "delta": -0.64,
+       "necessity": 0.35
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.134,
+       "avg_rank": 3.85,
+       "delta": -0.57,
+       "necessity": -0.0
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.124,
+       "avg_rank": 3.87,
+       "delta": -0.55,
+       "necessity": -0.03
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.679,
+       "avg_rank": 3.92,
+       "delta": -0.5,
+       "necessity": -0.11
+      }
+     ]
+    },
+    {
+     "id": "DA_Malzahar19",
+     "name": "玛尔扎哈",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "天才",
+      "作曲家"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.023,
+       "avg_rank": 3.69,
+       "delta": -0.73,
+       "necessity": 0.22
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.28,
+       "avg_rank": 3.96,
+       "delta": -0.46,
+       "necessity": -0.45
+      }
+     ]
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": []
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": []
+    },
+    {
+     "id": "DA_Viego19",
+     "name": "佛耶戈",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "编舞师",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.015,
+       "avg_rank": 4.14,
+       "delta": -0.28,
+       "necessity": 1.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "五杀乐队·莫德凯撒&凯尔",
+   "tier": "T1",
+   "score": 67.4,
+   "avg_rank": 4.21,
+   "top4_rate": 0.552,
+   "top1_rate": 0.11900000000000001,
+   "play_rate": 0.24600000000000002,
+   "units": [
+    {
+     "id": "DA_Mordekaiser19",
+     "name": "莫德凯撒",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.554,
+       "avg_rank": 3.27,
+       "delta": -0.94,
+       "necessity": 0.36
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.646,
+       "avg_rank": 3.38,
+       "delta": -0.83,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.535,
+       "avg_rank": 3.42,
+       "delta": -0.79,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.19,
+       "avg_rank": 3.78,
+       "delta": -0.43,
+       "necessity": -0.41
+      }
+     ]
+    },
+    {
+     "id": "DA_Kayle19",
+     "name": "凯尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.258,
+       "avg_rank": 3.09,
+       "delta": -1.12,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.433,
+       "avg_rank": 3.2,
+       "delta": -1.01,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.596,
+       "avg_rank": 3.3,
+       "delta": -0.91,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.652,
+       "avg_rank": 3.46,
+       "delta": -0.75,
+       "necessity": -0.3
+      }
+     ]
+    },
+    {
+     "id": "DA_Karthus19",
+     "name": "卡尔萨斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.037,
+       "avg_rank": 3.07,
+       "delta": -1.14,
+       "necessity": 0.37
+      }
+     ]
+    },
+    {
+     "id": "DA_Gnar19",
+     "name": "纳尔",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "花式射手"
+     ],
+     "positioning": "混伤专家",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.013,
+       "avg_rank": 3.78,
+       "delta": -0.43,
+       "necessity": -0.46
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.179,
+       "avg_rank": 2.91,
+       "delta": -1.3,
+       "necessity": 0.25
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.441,
+       "avg_rank": 3.17,
+       "delta": -1.04,
+       "necessity": -0.03
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.604,
+       "avg_rank": 3.23,
+       "delta": -0.98,
+       "necessity": -0.15
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.413,
+       "avg_rank": 3.23,
+       "delta": -0.98,
+       "necessity": -0.18
+      }
+     ]
+    },
+    {
+     "id": "DA_Locke19",
+     "name": "洛克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法刺客",
+     "items": [
+      {
+       "id": "DA_Pentakill19_Emblem",
+       "name": "五杀乐队纹章",
+       "play_rate": 0.326,
+       "avg_rank": 3.09,
+       "delta": -1.12,
+       "necessity": -0.28
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Pentakill19_Emblem",
+       "name": "五杀乐队纹章",
+       "play_rate": 0.07,
+       "avg_rank": 4.32,
+       "delta": 0.11,
+       "necessity": -1.33
+      }
+     ]
+    },
+    {
+     "id": "DA_Viego19",
+     "name": "佛耶戈",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "编舞师",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.084,
+       "avg_rank": 3.24,
+       "delta": -0.97,
+       "necessity": 0.28
+      }
+     ]
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.034,
+       "avg_rank": 4.46,
+       "delta": 0.25,
+       "necessity": -1.07
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "K|DA·奇亚娜&伊芙琳",
+   "tier": "T1",
+   "score": 67.2,
+   "avg_rank": 4.32,
+   "top4_rate": 0.539,
+   "top1_rate": 0.127,
+   "play_rate": 0.27,
+   "units": [
+    {
+     "id": "DA_Qiyana19",
+     "name": "奇亚娜",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "真实伤害",
+      "非主流"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.847,
+       "avg_rank": 5.04,
+       "delta": 0.72,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.456,
+       "avg_rank": 5.11,
+       "delta": 0.79,
+       "necessity": -0.14
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.869,
+       "avg_rank": 5.08,
+       "delta": 0.76,
+       "necessity": -0.35
+      }
+     ]
+    },
+    {
+     "id": "DA_Evelynn19",
+     "name": "伊芙琳",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "非主流"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_NashorsTooth",
+       "name": "纳什之牙",
+       "play_rate": 0.157,
+       "avg_rank": 4.72,
+       "delta": 0.4,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.327,
+       "avg_rank": 4.94,
+       "delta": 0.62,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.379,
+       "avg_rank": 5.04,
+       "delta": 0.72,
+       "necessity": -0.15
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.317,
+       "avg_rank": 5.02,
+       "delta": 0.7,
+       "necessity": -0.23
+      }
+     ]
+    },
+    {
+     "id": "DA_Aurora19",
+     "name": "阿萝拉",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "非主流"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.158,
+       "avg_rank": 4.52,
+       "delta": 0.2,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.21,
+       "avg_rank": 4.62,
+       "delta": 0.3,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.244,
+       "avg_rank": 4.87,
+       "delta": 0.55,
+       "necessity": -0.27
+      }
+     ]
+    },
+    {
+     "id": "DA_Graves19",
+     "name": "格雷福斯",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "非主流"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.192,
+       "avg_rank": 5.11,
+       "delta": 0.79,
+       "necessity": -0.74
+      }
+     ]
+    },
+    {
+     "id": "DA_Gragas19",
+     "name": "古拉加斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.234,
+       "avg_rank": 4.6,
+       "delta": 0.28,
+       "necessity": 0.43
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.187,
+       "avg_rank": 4.76,
+       "delta": 0.44,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.164,
+       "avg_rank": 4.98,
+       "delta": 0.66,
+       "necessity": -0.16
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.259,
+       "avg_rank": 5.01,
+       "delta": 0.69,
+       "necessity": -0.25
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.4,
+       "avg_rank": 5.16,
+       "delta": 0.84,
+       "necessity": -0.59
+      }
+     ]
+    },
+    {
+     "id": "DA_Ekko19",
+     "name": "艾克",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "天才",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.15,
+       "avg_rank": 4.89,
+       "delta": 0.57,
+       "necessity": -0.18
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.071,
+       "avg_rank": 4.53,
+       "delta": 0.21,
+       "necessity": 0.12
+      }
+     ]
+    },
+    {
+     "id": "DA_Kennen19",
+     "name": "凯南",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Renegade19_Emblem",
+       "name": "非主流纹章",
+       "play_rate": 0.015,
+       "avg_rank": 5.43,
+       "delta": 1.11,
+       "necessity": -0.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "护卫·贾克斯&萨勒芬妮",
+   "tier": "T2",
+   "score": 67.1,
+   "avg_rank": 4.47,
+   "top4_rate": 0.506,
+   "top1_rate": 0.15,
+   "play_rate": 0.415,
+   "units": [
+    {
+     "id": "DA_Jax19",
+     "name": "贾克斯",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "电子舞曲",
+      "迅击鼓手",
+      "护卫"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.889,
+       "avg_rank": 3.17,
+       "delta": -1.3,
+       "necessity": 0.28
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.814,
+       "avg_rank": 3.18,
+       "delta": -1.29,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.871,
+       "avg_rank": 3.21,
+       "delta": -1.26,
+       "necessity": -0.02
+      }
+     ]
+    },
+    {
+     "id": "DA_Seraphine19_Indie",
+     "name": "萨勒芬妮",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "独立音乐人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.607,
+       "avg_rank": 2.94,
+       "delta": -1.53,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.664,
+       "avg_rank": 3.0,
+       "delta": -1.47,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.361,
+       "avg_rank": 2.96,
+       "delta": -1.51,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.24,
+       "avg_rank": 2.91,
+       "delta": -1.56,
+       "necessity": 0.01
+      }
+     ]
+    },
+    {
+     "id": "DA_Zeri19",
+     "name": "泽丽",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "迅击鼓手",
+      "哥特"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.177,
+       "avg_rank": 2.03,
+       "delta": -2.44,
+       "necessity": 0.0
+      }
+     ]
+    },
+    {
+     "id": "DA_Nasus19",
+     "name": "内瑟斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "古典乐",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.453,
+       "avg_rank": 3.13,
+       "delta": -1.34,
+       "necessity": 0.15
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.509,
+       "avg_rank": 3.14,
+       "delta": -1.33,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_SteadfastHeart",
+       "name": "坚定之心",
+       "play_rate": 0.157,
+       "avg_rank": 3.16,
+       "delta": -1.31,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.356,
+       "avg_rank": 3.26,
+       "delta": -1.21,
+       "necessity": -0.07
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.49,
+       "avg_rank": 3.29,
+       "delta": -1.18,
+       "necessity": -0.15
+      }
+     ]
+    },
+    {
+     "id": "DA_Vi19",
+     "name": "蔚",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "电子舞曲",
+      "主宰"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.187,
+       "avg_rank": 1.97,
+       "delta": -2.5,
+       "necessity": 0.05
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.096,
+       "avg_rank": 3.02,
+       "delta": -1.45,
+       "necessity": -0.57
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.1,
+       "avg_rank": 3.38,
+       "delta": -1.09,
+       "necessity": -0.31
+      }
+     ]
+    },
+    {
+     "id": "DA_Lillia19",
+     "name": "莉莉娅",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.078,
+       "avg_rank": 3.18,
+       "delta": -1.29,
+       "necessity": -0.01
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "爵士乐·金克丝&梅尔",
+   "tier": "T2",
+   "score": 65.4,
+   "avg_rank": 4.4,
+   "top4_rate": 0.52,
+   "top1_rate": 0.117,
+   "play_rate": 0.265,
+   "units": [
+    {
+     "id": "DA_Jinx19",
+     "name": "金克丝",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "音乐制作人"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.87,
+       "avg_rank": 2.41,
+       "delta": -1.99,
+       "necessity": 0.42
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.518,
+       "avg_rank": 2.38,
+       "delta": -2.02,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.741,
+       "avg_rank": 2.49,
+       "delta": -1.91,
+       "necessity": -0.29
+      }
+     ]
+    },
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.317,
+       "avg_rank": 2.15,
+       "delta": -2.25,
+       "necessity": 0.22
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.291,
+       "avg_rank": 2.19,
+       "delta": -2.21,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.223,
+       "avg_rank": 2.29,
+       "delta": -2.11,
+       "necessity": -0.07
+      }
+     ]
+    },
+    {
+     "id": "DA_Yuumi19",
+     "name": "悠米",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.26,
+       "avg_rank": 2.17,
+       "delta": -2.23,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.223,
+       "avg_rank": 2.24,
+       "delta": -2.16,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.166,
+       "avg_rank": 2.27,
+       "delta": -2.13,
+       "necessity": -0.07
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.173,
+       "avg_rank": 2.27,
+       "delta": -2.13,
+       "necessity": -0.07
+      }
+     ]
+    },
+    {
+     "id": "DA_Lucian19",
+     "name": "卢锡安",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "音乐制作人",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.029,
+       "avg_rank": 3.67,
+       "delta": -0.73,
+       "necessity": -0.86
+      }
+     ]
+    },
+    {
+     "id": "DA_Smeech19",
+     "name": "史密奇",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "舞者"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.153,
+       "avg_rank": 2.66,
+       "delta": -1.74,
+       "necessity": 0.08
+      }
+     ]
+    },
+    {
+     "id": "DA_Shyvana19",
+     "name": "希瓦娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.186,
+       "avg_rank": 2.3,
+       "delta": -2.1,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.25,
+       "avg_rank": 2.31,
+       "delta": -2.09,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.754,
+       "avg_rank": 2.42,
+       "delta": -1.98,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.503,
+       "avg_rank": 2.42,
+       "delta": -1.98,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.352,
+       "avg_rank": 2.49,
+       "delta": -1.91,
+       "necessity": -0.14
+      }
+     ]
+    },
+    {
+     "id": "DA_Braum19",
+     "name": "布隆",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.057,
+       "avg_rank": 2.34,
+       "delta": -2.06,
+       "necessity": 0.05
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.06,
+       "avg_rank": 3.37,
+       "delta": -1.03,
+       "necessity": -0.66
+      }
+     ]
+    },
+    {
+     "id": "DA_Bard19",
+     "name": "巴德",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_Bard19_UniqueItem",
+       "name": "巴德的旅者号角",
+       "play_rate": 0.108,
+       "avg_rank": 3.61,
+       "delta": -0.79,
+       "necessity": -0.83
+      }
+     ]
+    },
+    {
+     "id": "DA_Annie19",
+     "name": "安妮",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "法师",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.016,
+       "avg_rank": 2.8,
+       "delta": -1.6,
+       "necessity": -0.03
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "天才·玛尔扎哈&拉露恩",
+   "tier": "T2",
+   "score": 63.9,
+   "avg_rank": 4.33,
+   "top4_rate": 0.533,
+   "top1_rate": 0.134,
+   "play_rate": 0.18099999999999997,
+   "units": [
+    {
+     "id": "DA_Malzahar19",
+     "name": "玛尔扎哈",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "天才",
+      "作曲家"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.47,
+       "avg_rank": 3.38,
+       "delta": -0.95,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_GiantSlayer",
+       "name": "巨人杀手",
+       "play_rate": 0.153,
+       "avg_rank": 3.34,
+       "delta": -0.99,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.582,
+       "avg_rank": 3.43,
+       "delta": -0.9,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_HextechGunblade",
+       "name": "海克斯科技枪刃",
+       "play_rate": 0.318,
+       "avg_rank": 3.45,
+       "delta": -0.88,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.159,
+       "avg_rank": 3.45,
+       "delta": -0.88,
+       "necessity": 0.0
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.857,
+       "avg_rank": 3.48,
+       "delta": -0.85,
+       "necessity": -0.05
+      }
+     ]
+    },
+    {
+     "id": "DA_Alune19",
+     "name": "拉露恩",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "天才",
+      "经纪人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.446,
+       "avg_rank": 3.22,
+       "delta": -1.11,
+       "necessity": 0.28
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.213,
+       "avg_rank": 3.19,
+       "delta": -1.14,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.21,
+       "avg_rank": 3.27,
+       "delta": -1.06,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.221,
+       "avg_rank": 3.43,
+       "delta": -0.9,
+       "necessity": -0.11
+      },
+      {
+       "id": "DA_GiantSlayer",
+       "name": "巨人杀手",
+       "play_rate": 0.153,
+       "avg_rank": 3.43,
+       "delta": -0.9,
+       "necessity": -0.13
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.313,
+       "avg_rank": 3.47,
+       "delta": -0.86,
+       "necessity": -0.2
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.319,
+       "avg_rank": 3.58,
+       "delta": -0.75,
+       "necessity": -0.29
+      }
+     ]
+    },
+    {
+     "id": "DA_Lux19",
+     "name": "拉克丝",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "天才"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.026,
+       "avg_rank": 3.32,
+       "delta": -1.01,
+       "necessity": -0.17
+      }
+     ]
+    },
+    {
+     "id": "DA_Amumu19",
+     "name": "阿木木",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "EMO"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "TFT_Emblem_CHANGEME",
+       "name": "天才纹章",
+       "play_rate": 0.347,
+       "avg_rank": 3.02,
+       "delta": -1.31,
+       "necessity": 0.43
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.456,
+       "avg_rank": 3.2,
+       "delta": -1.13,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.161,
+       "avg_rank": 3.29,
+       "delta": -1.04,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.778,
+       "avg_rank": 3.3,
+       "delta": -1.03,
+       "necessity": -0.06
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.258,
+       "avg_rank": 3.46,
+       "delta": -0.87,
+       "necessity": -0.26
+      }
+     ]
+    },
+    {
+     "id": "DA_Ekko19",
+     "name": "艾克",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "天才",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.164,
+       "avg_rank": 3.38,
+       "delta": -0.95,
+       "necessity": -0.13
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.299,
+       "avg_rank": 3.58,
+       "delta": -0.75,
+       "necessity": -0.57
+      }
+     ]
+    },
+    {
+     "id": "DA_Braum19",
+     "name": "布隆",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.15,
+       "avg_rank": 3.4,
+       "delta": -0.93,
+       "necessity": -0.35
+      }
+     ]
+    },
+    {
+     "id": "DA_Neeko19",
+     "name": "妮蔻",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "天才",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_ChaliceOfPower",
+       "name": "能量圣杯",
+       "play_rate": 0.014,
+       "avg_rank": 2.65,
+       "delta": -1.68,
+       "necessity": 0.51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "舞者·佛耶戈&贝蕾亚",
+   "tier": "T2",
+   "score": 63.1,
+   "avg_rank": 4.29,
+   "top4_rate": 0.535,
+   "top1_rate": 0.121,
+   "play_rate": 0.165,
+   "units": [
+    {
+     "id": "DA_Viego19",
+     "name": "佛耶戈",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "五杀乐队",
+      "编舞师",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.159,
+       "avg_rank": 2.96,
+       "delta": -1.33,
+       "necessity": 0.33
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.835,
+       "avg_rank": 3.2,
+       "delta": -1.09,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.519,
+       "avg_rank": 3.25,
+       "delta": -1.04,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.753,
+       "avg_rank": 3.28,
+       "delta": -1.01,
+       "necessity": -0.1
+      }
+     ]
+    },
+    {
+     "id": "DA_Briar19",
+     "name": "贝蕾亚",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "离子火花",
+      "舞者"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.165,
+       "avg_rank": 2.82,
+       "delta": -1.47,
+       "necessity": 0.32
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.476,
+       "avg_rank": 3.09,
+       "delta": -1.2,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.18,
+       "avg_rank": 3.02,
+       "delta": -1.27,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.555,
+       "avg_rank": 3.12,
+       "delta": -1.17,
+       "necessity": 0.03
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.475,
+       "avg_rank": 3.27,
+       "delta": -1.02,
+       "necessity": -0.28
+      }
+     ]
+    },
+    {
+     "id": "DA_Amumu19",
+     "name": "阿木木",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "EMO"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.194,
+       "avg_rank": 3.07,
+       "delta": -1.22,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.421,
+       "avg_rank": 3.15,
+       "delta": -1.14,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.311,
+       "avg_rank": 3.13,
+       "delta": -1.16,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.391,
+       "avg_rank": 3.14,
+       "delta": -1.15,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.726,
+       "avg_rank": 3.17,
+       "delta": -1.12,
+       "necessity": -0.08
+      },
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.271,
+       "avg_rank": 3.19,
+       "delta": -1.1,
+       "necessity": -0.1
+      }
+     ]
+    },
+    {
+     "id": "DA_Yasuo19",
+     "name": "亚索",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.104,
+       "avg_rank": 2.68,
+       "delta": -1.61,
+       "necessity": -0.25
+      }
+     ]
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.089,
+       "avg_rank": 2.58,
+       "delta": -1.71,
+       "necessity": -0.13
+      }
+     ]
+    },
+    {
+     "id": "DA_Garen19",
+     "name": "盖伦",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "合成器浪潮",
+      "编舞师"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.173,
+       "avg_rank": 2.22,
+       "delta": -2.07,
+       "necessity": 0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Camille19",
+     "name": "卡蜜尔",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.03,
+       "avg_rank": 3.13,
+       "delta": -1.16,
+       "necessity": -0.31
+      }
+     ]
+    },
+    {
+     "id": "DA_Kayn19",
+     "name": "凯隐",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.011,
+       "avg_rank": 3.11,
+       "delta": -1.18,
+       "necessity": -0.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "K|DA·德莱文&卡莎",
+   "tier": "T2",
+   "score": 62.2,
+   "avg_rank": 4.47,
+   "top4_rate": 0.506,
+   "top1_rate": 0.136,
+   "play_rate": 0.221,
+   "units": [
+    {
+     "id": "DA_Draven19",
+     "name": "德莱文",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "大触打击乐",
+      "花式射手"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.864,
+       "avg_rank": 3.14,
+       "delta": -1.33,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.402,
+       "avg_rank": 3.02,
+       "delta": -1.45,
+       "necessity": 0.25
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.416,
+       "avg_rank": 3.04,
+       "delta": -1.43,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.186,
+       "avg_rank": 3.07,
+       "delta": -1.4,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.486,
+       "avg_rank": 3.26,
+       "delta": -1.21,
+       "necessity": -0.16
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.204,
+       "avg_rank": 3.37,
+       "delta": -1.1,
+       "necessity": -0.26
+      }
+     ]
+    },
+    {
+     "id": "DA_Kaisa19",
+     "name": "卡莎",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "K|DA",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.316,
+       "avg_rank": 2.59,
+       "delta": -1.88,
+       "necessity": 0.51
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.443,
+       "avg_rank": 2.83,
+       "delta": -1.64,
+       "necessity": 0.23
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.794,
+       "avg_rank": 3.12,
+       "delta": -1.35,
+       "necessity": -0.06
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.219,
+       "avg_rank": 2.97,
+       "delta": -1.5,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_IllBeats19_Emblem",
+       "name": "大触打击乐纹章",
+       "play_rate": 0.322,
+       "avg_rank": 3.31,
+       "delta": -1.16,
+       "necessity": -0.54
+      }
+     ]
+    },
+    {
+     "id": "DA_Vayne19",
+     "name": "薇恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.152,
+       "avg_rank": 2.08,
+       "delta": -2.39,
+       "necessity": 0.14
+      }
+     ]
+    },
+    {
+     "id": "DA_Braum19",
+     "name": "布隆",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SteadfastHeart",
+       "name": "坚定之心",
+       "play_rate": 0.167,
+       "avg_rank": 2.92,
+       "delta": -1.55,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.231,
+       "avg_rank": 2.98,
+       "delta": -1.49,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.42,
+       "avg_rank": 3.02,
+       "delta": -1.45,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.752,
+       "avg_rank": 3.08,
+       "delta": -1.39,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.338,
+       "avg_rank": 3.08,
+       "delta": -1.39,
+       "necessity": -0.11
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.144,
+       "avg_rank": 2.87,
+       "delta": -1.6,
+       "necessity": -0.5
+      }
+     ]
+    },
+    {
+     "id": "DA_Illaoi19",
+     "name": "俄洛伊",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.068,
+       "avg_rank": 3.31,
+       "delta": -1.16,
+       "necessity": -0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Gragas19",
+     "name": "古拉加斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.039,
+       "avg_rank": 2.92,
+       "delta": -1.55,
+       "necessity": -0.1
+      }
+     ]
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_Component_NegatronCloak",
+       "name": "负极斗篷",
+       "play_rate": 0.011,
+       "avg_rank": 2.59,
+       "delta": -1.88,
+       "necessity": 0.17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "海之歌·艾希&璐璐",
+   "tier": "T2",
+   "score": 62.2,
+   "avg_rank": 4.4,
+   "top4_rate": 0.533,
+   "top1_rate": 0.083,
+   "play_rate": 0.186,
+   "units": [
+    {
+     "id": "DA_Ashe19",
+     "name": "艾希",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "海之歌",
+      "迅击鼓手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.636,
+       "avg_rank": 4.43,
+       "delta": 0.03,
+       "necessity": 0.34
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.433,
+       "avg_rank": 4.36,
+       "delta": -0.04,
+       "necessity": 0.31
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.683,
+       "avg_rank": 4.53,
+       "delta": 0.13,
+       "necessity": 0.15
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.211,
+       "avg_rank": 4.63,
+       "delta": 0.23,
+       "necessity": -0.12
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.276,
+       "avg_rank": 5.1,
+       "delta": 0.7,
+       "necessity": -0.71
+      }
+     ]
+    },
+    {
+     "id": "DA_Lulu19",
+     "name": "璐璐",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "高能流行",
+      "编舞师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.522,
+       "avg_rank": 4.12,
+       "delta": -0.28,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.508,
+       "avg_rank": 4.15,
+       "delta": -0.25,
+       "necessity": -0.0
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.424,
+       "avg_rank": 4.13,
+       "delta": -0.27,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.153,
+       "avg_rank": 4.09,
+       "delta": -0.31,
+       "necessity": -0.07
+      }
+     ]
+    },
+    {
+     "id": "DA_Ziggs19",
+     "name": "吉格斯",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "高能流行",
+      "迅击鼓手",
+      "法师"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.059,
+       "avg_rank": 4.2,
+       "delta": -0.2,
+       "necessity": -0.06
+      }
+     ]
+    },
+    {
+     "id": "DA_Syndra19",
+     "name": "辛德拉",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "编舞师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.044,
+       "avg_rank": 3.98,
+       "delta": -0.42,
+       "necessity": 0.07
+      }
+     ]
+    },
+    {
+     "id": "DA_Annie19",
+     "name": "安妮",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "离子火花",
+      "法师",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.821,
+       "avg_rank": 4.31,
+       "delta": -0.09,
+       "necessity": 0.3
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.534,
+       "avg_rank": 4.2,
+       "delta": -0.2,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.253,
+       "avg_rank": 4.42,
+       "delta": 0.02,
+       "necessity": -0.18
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.289,
+       "avg_rank": 4.43,
+       "delta": 0.03,
+       "necessity": -0.21
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.13,
+       "avg_rank": 1.72,
+       "delta": -2.68,
+       "necessity": 0.46
+      }
+     ]
+    },
+    {
+     "id": "DA_Zac19",
+     "name": "扎克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.165,
+       "avg_rank": 4.1,
+       "delta": -0.3,
+       "necessity": -0.73
+      }
+     ]
+    },
+    {
+     "id": "DA_Taric19",
+     "name": "塔里克",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.13,
+       "avg_rank": 4.01,
+       "delta": -0.39,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.129,
+       "avg_rank": 4.15,
+       "delta": -0.25,
+       "necessity": 0.03
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "迅击鼓手·泽丽&蔚",
+   "tier": "T2",
+   "score": 61.0,
+   "avg_rank": 4.54,
+   "top4_rate": 0.47300000000000003,
+   "top1_rate": 0.164,
+   "play_rate": 0.264,
+   "units": [
+    {
+     "id": "DA_Zeri19",
+     "name": "泽丽",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "迅击鼓手",
+      "哥特"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.814,
+       "avg_rank": 4.09,
+       "delta": -0.45,
+       "necessity": 0.36
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.83,
+       "avg_rank": 4.12,
+       "delta": -0.42,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.553,
+       "avg_rank": 4.2,
+       "delta": -0.34,
+       "necessity": -0.12
+      }
+     ]
+    },
+    {
+     "id": "DA_Vi19",
+     "name": "蔚",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "电子舞曲",
+      "主宰"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.264,
+       "avg_rank": 3.84,
+       "delta": -0.7,
+       "necessity": 0.29
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.169,
+       "avg_rank": 3.92,
+       "delta": -0.62,
+       "necessity": 0.09
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.313,
+       "avg_rank": 4.08,
+       "delta": -0.46,
+       "necessity": -0.03
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.336,
+       "avg_rank": 4.13,
+       "delta": -0.41,
+       "necessity": -0.1
+      }
+     ]
+    },
+    {
+     "id": "DA_Nunu19",
+     "name": "努努和威朗普",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "迪斯科",
+      "主唱"
+     ],
+     "positioning": "魔法专家",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.316,
+       "avg_rank": 3.54,
+       "delta": -1.0,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.159,
+       "avg_rank": 3.4,
+       "delta": -1.14,
+       "necessity": -0.05
+      }
+     ]
+    },
+    {
+     "id": "DA_DrMundo19",
+     "name": "蒙多医生",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "经纪人",
+      "唱片大亨"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.331,
+       "avg_rank": 3.62,
+       "delta": -0.92,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.381,
+       "avg_rank": 3.64,
+       "delta": -0.9,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.516,
+       "avg_rank": 3.74,
+       "delta": -0.8,
+       "necessity": -0.2
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.26,
+       "avg_rank": 3.88,
+       "delta": -0.66,
+       "necessity": -0.38
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.153,
+       "avg_rank": 4.52,
+       "delta": -0.02,
+       "necessity": -0.76
+      }
+     ]
+    },
+    {
+     "id": "DA_Bard19",
+     "name": "巴德",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_Bard19_UniqueItem",
+       "name": "巴德的旅者号角",
+       "play_rate": 0.229,
+       "avg_rank": 4.37,
+       "delta": -0.17,
+       "necessity": -0.42
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.035,
+       "avg_rank": 5.4,
+       "delta": 0.86,
+       "necessity": -1.09
+      }
+     ]
+    },
+    {
+     "id": "DA_Jax19",
+     "name": "贾克斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "电子舞曲",
+      "迅击鼓手",
+      "护卫"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.013,
+       "avg_rank": 4.11,
+       "delta": -0.43,
+       "necessity": 0.22
+      }
+     ]
+    },
+    {
+     "id": "DA_Gragas19",
+     "name": "古拉加斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.007,
+       "avg_rank": 4.54,
+       "delta": 0.0,
+       "necessity": -0.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "离子火花·金克丝&格温",
+   "tier": "T2",
+   "score": 60.8,
+   "avg_rank": 4.54,
+   "top4_rate": 0.487,
+   "top1_rate": 0.109,
+   "play_rate": 0.34900000000000003,
+   "units": [
+    {
+     "id": "DA_Jinx19",
+     "name": "金克丝",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "音乐制作人"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.704,
+       "avg_rank": 3.39,
+       "delta": -1.15,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.486,
+       "avg_rank": 3.36,
+       "delta": -1.18,
+       "necessity": 0.03
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.872,
+       "avg_rank": 3.5,
+       "delta": -1.04,
+       "necessity": -0.14
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.158,
+       "avg_rank": 3.51,
+       "delta": -1.03,
+       "necessity": -0.16
+      }
+     ]
+    },
+    {
+     "id": "DA_Gwen19",
+     "name": "格温",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "灵罗吉他"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.22,
+       "avg_rank": 3.27,
+       "delta": -1.27,
+       "necessity": 0.31
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.153,
+       "avg_rank": 3.41,
+       "delta": -1.13,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.246,
+       "avg_rank": 3.45,
+       "delta": -1.09,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.406,
+       "avg_rank": 3.57,
+       "delta": -0.97,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.223,
+       "avg_rank": 3.58,
+       "delta": -0.96,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.3,
+       "avg_rank": 3.66,
+       "delta": -0.88,
+       "necessity": -0.21
+      }
+     ]
+    },
+    {
+     "id": "DA_Aurora19",
+     "name": "阿萝拉",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "非主流"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.143,
+       "avg_rank": 2.9,
+       "delta": -1.64,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.13,
+       "avg_rank": 2.83,
+       "delta": -1.71,
+       "necessity": 0.09
+      }
+     ]
+    },
+    {
+     "id": "DA_MissFortune19",
+     "name": "厄运小姐",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "8比特音乐",
+      "音乐制作人"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.093,
+       "avg_rank": 3.02,
+       "delta": -1.52,
+       "necessity": -0.12
+      }
+     ]
+    },
+    {
+     "id": "DA_Lux19",
+     "name": "拉克丝",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "天才"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.037,
+       "avg_rank": 4.55,
+       "delta": 0.01,
+       "necessity": -0.28
+      }
+     ]
+    },
+    {
+     "id": "DA_Shyvana19",
+     "name": "希瓦娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.165,
+       "avg_rank": 3.23,
+       "delta": -1.31,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.704,
+       "avg_rank": 3.3,
+       "delta": -1.24,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.328,
+       "avg_rank": 3.29,
+       "delta": -1.25,
+       "necessity": -0.03
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.539,
+       "avg_rank": 3.3,
+       "delta": -1.24,
+       "necessity": -0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_IonicSpark19_Emblem",
+       "name": "离子火花纹章",
+       "play_rate": 0.086,
+       "avg_rank": 3.86,
+       "delta": -0.68,
+       "necessity": -0.82
+      }
+     ]
+    },
+    {
+     "id": "DA_Annie19",
+     "name": "安妮",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "法师",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.065,
+       "avg_rank": 4.32,
+       "delta": -0.22,
+       "necessity": -0.74
+      }
+     ]
+    },
+    {
+     "id": "DA_Tibbers19",
+     "name": "提伯斯",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.063,
+       "avg_rank": 3.51,
+       "delta": -1.03,
+       "necessity": -0.46
+      }
+     ]
+    },
+    {
+     "id": "DA_Elise19",
+     "name": "伊莉丝",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.023,
+       "avg_rank": 4.72,
+       "delta": 0.18,
+       "necessity": -0.98
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "海之歌·塔莉垭&格雷福斯",
+   "tier": "T2",
+   "score": 58.8,
+   "avg_rank": 4.54,
+   "top4_rate": 0.505,
+   "top1_rate": 0.089,
+   "play_rate": 0.225,
+   "units": [
+    {
+     "id": "DA_Taliyah19",
+     "name": "塔莉垭",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.363,
+       "avg_rank": 3.72,
+       "delta": -0.82,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.213,
+       "avg_rank": 3.76,
+       "delta": -0.78,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.55,
+       "avg_rank": 3.94,
+       "delta": -0.6,
+       "necessity": -0.19
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.69,
+       "avg_rank": 3.95,
+       "delta": -0.59,
+       "necessity": -0.31
+      }
+     ]
+    },
+    {
+     "id": "DA_Graves19",
+     "name": "格雷福斯",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "非主流"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.152,
+       "avg_rank": 3.56,
+       "delta": -0.98,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.189,
+       "avg_rank": 3.66,
+       "delta": -0.88,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.151,
+       "avg_rank": 3.66,
+       "delta": -0.88,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.371,
+       "avg_rank": 3.69,
+       "delta": -0.85,
+       "necessity": -0.08
+      },
+      {
+       "id": "DA_Quicksilver",
+       "name": "水银",
+       "play_rate": 0.172,
+       "avg_rank": 3.71,
+       "delta": -0.83,
+       "necessity": -0.08
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.384,
+       "avg_rank": 3.8,
+       "delta": -0.74,
+       "necessity": -0.22
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.267,
+       "avg_rank": 3.88,
+       "delta": -0.66,
+       "necessity": -0.3
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.234,
+       "avg_rank": 3.92,
+       "delta": -0.62,
+       "necessity": -0.33
+      }
+     ]
+    },
+    {
+     "id": "DA_Yuumi19",
+     "name": "悠米",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.326,
+       "avg_rank": 2.93,
+       "delta": -1.61,
+       "necessity": 0.34
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.234,
+       "avg_rank": 2.82,
+       "delta": -1.72,
+       "necessity": 0.3
+      },
+      {
+       "id": "DA_Oceansong19_Emblem",
+       "name": "海之歌纹章",
+       "play_rate": 0.444,
+       "avg_rank": 3.22,
+       "delta": -1.32,
+       "necessity": 0.22
+      }
+     ]
+    },
+    {
+     "id": "DA_Zac19",
+     "name": "扎克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.247,
+       "avg_rank": 3.6,
+       "delta": -0.94,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.429,
+       "avg_rank": 3.62,
+       "delta": -0.92,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.75,
+       "avg_rank": 3.8,
+       "delta": -0.74,
+       "necessity": -0.15
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.329,
+       "avg_rank": 3.91,
+       "delta": -0.63,
+       "necessity": -0.34
+      }
+     ]
+    },
+    {
+     "id": "DA_Pyke19",
+     "name": "派克",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "非主流"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_Oceansong19_Emblem",
+       "name": "海之歌纹章",
+       "play_rate": 0.099,
+       "avg_rank": 4.29,
+       "delta": -0.25,
+       "necessity": -1.09
+      }
+     ]
+    },
+    {
+     "id": "DA_Renekton19",
+     "name": "雷克顿",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主唱"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.032,
+       "avg_rank": 3.88,
+       "delta": -0.66,
+       "necessity": -0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Illaoi19",
+     "name": "俄洛伊",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Oceansong19_Emblem",
+       "name": "海之歌纹章",
+       "play_rate": 0.039,
+       "avg_rank": 5.22,
+       "delta": 0.68,
+       "necessity": -1.62
+      }
+     ]
+    },
+    {
+     "id": "DA_Taric19",
+     "name": "塔里克",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.018,
+       "avg_rank": 4.31,
+       "delta": -0.23,
+       "necessity": -0.27
+      }
+     ]
+    },
+    {
+     "id": "DA_Zoe19",
+     "name": "佐伊",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_TacticiansCrown",
+       "name": "金铲铲冠冕",
+       "play_rate": 0.014,
+       "avg_rank": 4.47,
+       "delta": -0.07,
+       "necessity": -0.68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "国风·霞&迦娜",
+   "tier": "T3",
+   "score": 55.6,
+   "avg_rank": 4.66,
+   "top4_rate": 0.451,
+   "top1_rate": 0.15,
+   "play_rate": 0.245,
+   "units": [
+    {
+     "id": "DA_Xayah19",
+     "name": "霞",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "国风",
+      "音乐制作人"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.466,
+       "avg_rank": 4.04,
+       "delta": -0.62,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.771,
+       "avg_rank": 4.18,
+       "delta": -0.48,
+       "necessity": 0.0
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.171,
+       "avg_rank": 4.32,
+       "delta": -0.34,
+       "necessity": -0.22
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.675,
+       "avg_rank": 4.27,
+       "delta": -0.39,
+       "necessity": -0.33
+      }
+     ]
+    },
+    {
+     "id": "DA_Janna19",
+     "name": "迦娜",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "国风",
+      "天才",
+      "乐风仙子"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.408,
+       "avg_rank": 4.01,
+       "delta": -0.65,
+       "necessity": 0.35
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.37,
+       "avg_rank": 4.05,
+       "delta": -0.61,
+       "necessity": 0.25
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.264,
+       "avg_rank": 4.19,
+       "delta": -0.47,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.238,
+       "avg_rank": 4.22,
+       "delta": -0.44,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.176,
+       "avg_rank": 4.25,
+       "delta": -0.41,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.224,
+       "avg_rank": 4.32,
+       "delta": -0.34,
+       "necessity": -0.13
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.19,
+       "avg_rank": 4.49,
+       "delta": -0.17,
+       "necessity": -0.33
+      }
+     ]
+    },
+    {
+     "id": "DA_LeeSin19",
+     "name": "李青",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "国风"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_Heavenscale19_HeavenlyPrayer",
+       "name": "天祈绘卷",
+       "play_rate": 0.179,
+       "avg_rank": 3.32,
+       "delta": -1.34,
+       "necessity": 0.24
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.188,
+       "avg_rank": 3.23,
+       "delta": -1.43,
+       "necessity": 0.19
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.163,
+       "avg_rank": 3.29,
+       "delta": -1.37,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.173,
+       "avg_rank": 3.27,
+       "delta": -1.39,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_Heavenscale19_DangerousItem",
+       "name": "异兽绘卷",
+       "play_rate": 0.339,
+       "avg_rank": 3.78,
+       "delta": -0.88,
+       "necessity": -0.32
+      }
+     ]
+    },
+    {
+     "id": "DA_MissFortune19",
+     "name": "厄运小姐",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "8比特音乐",
+      "音乐制作人"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.058,
+       "avg_rank": 3.41,
+       "delta": -1.25,
+       "necessity": 0.17
+      }
+     ]
+    },
+    {
+     "id": "DA_Alune19",
+     "name": "拉露恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "天才",
+      "经纪人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.045,
+       "avg_rank": 3.3,
+       "delta": -1.36,
+       "necessity": 0.33
+      }
+     ]
+    },
+    {
+     "id": "DA_Wukong19",
+     "name": "孙悟空",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "国风"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.378,
+       "avg_rank": 3.9,
+       "delta": -0.76,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.652,
+       "avg_rank": 4.08,
+       "delta": -0.58,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.151,
+       "avg_rank": 3.97,
+       "delta": -0.69,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.301,
+       "avg_rank": 3.99,
+       "delta": -0.67,
+       "necessity": -0.03
+      }
+     ]
+    },
+    {
+     "id": "DA_DrMundo19",
+     "name": "蒙多医生",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "经纪人",
+      "唱片大亨"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.14,
+       "avg_rank": 3.02,
+       "delta": -1.64,
+       "necessity": 0.31
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.145,
+       "avg_rank": 3.28,
+       "delta": -1.38,
+       "necessity": -0.14
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.082,
+       "avg_rank": 3.12,
+       "delta": -1.54,
+       "necessity": 0.81
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.032,
+       "avg_rank": 3.33,
+       "delta": -1.33,
+       "necessity": -1.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "心之钢·厄斐琉斯&拉露恩",
+   "tier": "T2",
+   "score": 55.6,
+   "avg_rank": 4.57,
+   "top4_rate": 0.483,
+   "top1_rate": 0.099,
+   "play_rate": 0.12,
+   "units": [
+    {
+     "id": "DA_Aphelios19",
+     "name": "厄斐琉斯",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "心之钢"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.171,
+       "avg_rank": 3.76,
+       "delta": -0.81,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.42,
+       "avg_rank": 3.79,
+       "delta": -0.78,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.256,
+       "avg_rank": 3.85,
+       "delta": -0.72,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.837,
+       "avg_rank": 3.83,
+       "delta": -0.74,
+       "necessity": -0.06
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.579,
+       "avg_rank": 3.85,
+       "delta": -0.72,
+       "necessity": -0.08
+      }
+     ]
+    },
+    {
+     "id": "DA_Alune19",
+     "name": "拉露恩",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "天才",
+      "经纪人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.351,
+       "avg_rank": 3.52,
+       "delta": -1.05,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.33,
+       "avg_rank": 3.48,
+       "delta": -1.09,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.279,
+       "avg_rank": 3.58,
+       "delta": -0.99,
+       "necessity": -0.14
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.219,
+       "avg_rank": 3.65,
+       "delta": -0.92,
+       "necessity": -0.22
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.175,
+       "avg_rank": 3.68,
+       "delta": -0.89,
+       "necessity": -0.3
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.378,
+       "avg_rank": 3.78,
+       "delta": -0.79,
+       "necessity": -0.3
+      }
+     ]
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.172,
+       "avg_rank": 3.27,
+       "delta": -1.3,
+       "necessity": -0.23
+      }
+     ]
+    },
+    {
+     "id": "DA_Sett19",
+     "name": "瑟提",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "主唱"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.052,
+       "avg_rank": 3.02,
+       "delta": -1.55,
+       "necessity": 0.74
+      }
+     ]
+    },
+    {
+     "id": "DA_Ezreal19",
+     "name": "伊泽瑞尔",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.035,
+       "avg_rank": 2.79,
+       "delta": -1.78,
+       "necessity": 0.63
+      }
+     ]
+    },
+    {
+     "id": "DA_DrMundo19",
+     "name": "蒙多医生",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "经纪人",
+      "唱片大亨"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.196,
+       "avg_rank": 2.89,
+       "delta": -1.68,
+       "necessity": 0.23
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.359,
+       "avg_rank": 3.12,
+       "delta": -1.45,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.276,
+       "avg_rank": 3.14,
+       "delta": -1.43,
+       "necessity": -0.16
+      },
+      {
+       "id": "DA_Heartsteel19_Emblem",
+       "name": "心之钢纹章",
+       "play_rate": 0.163,
+       "avg_rank": 3.35,
+       "delta": -1.22,
+       "necessity": -0.32
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.176,
+       "avg_rank": 3.58,
+       "delta": -0.99,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.168,
+       "avg_rank": 3.99,
+       "delta": -0.58,
+       "necessity": -0.42
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.341,
+       "avg_rank": 3.94,
+       "delta": -0.63,
+       "necessity": -0.61
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.207,
+       "avg_rank": 4.09,
+       "delta": -0.48,
+       "necessity": -0.49
+      }
+     ]
+    },
+    {
+     "id": "DA_Kayn19",
+     "name": "凯隐",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.012,
+       "avg_rank": 3.14,
+       "delta": -1.43,
+       "necessity": 0.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "K|DA·萨勒芬妮&妮蔻",
+   "tier": "T3",
+   "score": 54.0,
+   "avg_rank": 4.72,
+   "top4_rate": 0.456,
+   "top1_rate": 0.137,
+   "play_rate": 0.46,
+   "units": [
+    {
+     "id": "DA_Seraphine19_Indie",
+     "name": "萨勒芬妮",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "独立音乐人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.698,
+       "avg_rank": 4.1,
+       "delta": -0.62,
+       "necessity": 0.74
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.5,
+       "avg_rank": 4.17,
+       "delta": -0.55,
+       "necessity": 0.28
+      },
+      {
+       "id": "DA_KDA19_Emblem",
+       "name": "K|DA纹章",
+       "play_rate": 0.382,
+       "avg_rank": 4.33,
+       "delta": -0.39,
+       "necessity": -0.07
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.407,
+       "avg_rank": 4.35,
+       "delta": -0.37,
+       "necessity": -0.11
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.197,
+       "avg_rank": 4.84,
+       "delta": 0.12,
+       "necessity": -0.71
+      }
+     ]
+    },
+    {
+     "id": "DA_Neeko19",
+     "name": "妮蔻",
+     "cost": 1,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "K|DA",
+      "天才",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.725,
+       "avg_rank": 3.9,
+       "delta": -0.82,
+       "necessity": 0.35
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.425,
+       "avg_rank": 3.72,
+       "delta": -1.0,
+       "necessity": 0.3
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.643,
+       "avg_rank": 3.91,
+       "delta": -0.81,
+       "necessity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "DA_AkaliKDA19",
+     "name": "阿卡丽 (K|DA)",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.455,
+       "avg_rank": 1.92,
+       "delta": -2.8,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.297,
+       "avg_rank": 1.93,
+       "delta": -2.79,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.455,
+       "avg_rank": 1.96,
+       "delta": -2.76,
+       "necessity": -0.18
+      },
+      {
+       "id": "DA_GiantSlayer",
+       "name": "巨人杀手",
+       "play_rate": 0.193,
+       "avg_rank": 2.36,
+       "delta": -2.36,
+       "necessity": -0.49
+      }
+     ]
+    },
+    {
+     "id": "DA_Gragas19",
+     "name": "古拉加斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "K|DA",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.389,
+       "avg_rank": 3.79,
+       "delta": -0.93,
+       "necessity": 0.35
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.787,
+       "avg_rank": 4.04,
+       "delta": -0.68,
+       "necessity": 0.32
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.315,
+       "avg_rank": 3.92,
+       "delta": -0.8,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.318,
+       "avg_rank": 4.04,
+       "delta": -0.68,
+       "necessity": -0.1
+      }
+     ]
+    },
+    {
+     "id": "DA_Lillia19",
+     "name": "莉莉娅",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "K|DA",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.104,
+       "avg_rank": 5.17,
+       "delta": 0.45,
+       "necessity": -1.0
+      }
+     ]
+    },
+    {
+     "id": "DA_Evelynn19",
+     "name": "伊芙琳",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "非主流"
+     ],
+     "positioning": "魔法战士",
+     "items": []
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.071,
+       "avg_rank": 3.57,
+       "delta": -1.15,
+       "necessity": -0.6
+      }
+     ]
+    },
+    {
+     "id": "DA_Ekko19",
+     "name": "艾克",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "天才",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_KDA19_Emblem",
+       "name": "K|DA纹章",
+       "play_rate": 0.038,
+       "avg_rank": 4.06,
+       "delta": -0.66,
+       "necessity": -0.11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "摇滚恶魔·薇恩&派克",
+   "tier": "T3",
+   "score": 52.6,
+   "avg_rank": 4.67,
+   "top4_rate": 0.475,
+   "top1_rate": 0.064,
+   "play_rate": 0.163,
+   "units": [
+    {
+     "id": "DA_Vayne19",
+     "name": "薇恩",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.438,
+       "avg_rank": 3.5,
+       "delta": -1.17,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.381,
+       "avg_rank": 3.52,
+       "delta": -1.15,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.93,
+       "avg_rank": 3.59,
+       "delta": -1.08,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.51,
+       "avg_rank": 3.65,
+       "delta": -1.02,
+       "necessity": -0.28
+      }
+     ]
+    },
+    {
+     "id": "DA_Pyke19",
+     "name": "派克",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "非主流"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.256,
+       "avg_rank": 3.52,
+       "delta": -1.15,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.452,
+       "avg_rank": 3.56,
+       "delta": -1.11,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.32,
+       "avg_rank": 3.61,
+       "delta": -1.06,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.441,
+       "avg_rank": 3.67,
+       "delta": -1.0,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.243,
+       "avg_rank": 3.74,
+       "delta": -0.93,
+       "necessity": -0.2
+      }
+     ]
+    },
+    {
+     "id": "DA_Locke19",
+     "name": "洛克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法刺客",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.171,
+       "avg_rank": 3.41,
+       "delta": -1.26,
+       "necessity": -0.35
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.399,
+       "avg_rank": 3.3,
+       "delta": -1.37,
+       "necessity": 0.09
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.339,
+       "avg_rank": 3.47,
+       "delta": -1.2,
+       "necessity": -0.26
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.524,
+       "avg_rank": 3.5,
+       "delta": -1.17,
+       "necessity": -0.37
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.202,
+       "avg_rank": 3.95,
+       "delta": -0.72,
+       "necessity": -0.48
+      }
+     ]
+    },
+    {
+     "id": "DA_Camille19",
+     "name": "卡蜜尔",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": []
+    },
+    {
+     "id": "DA_Gnar19",
+     "name": "纳尔",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "花式射手"
+     ],
+     "positioning": "混伤专家",
+     "items": [
+      {
+       "id": "DA_DemonVision19_Emblem",
+       "name": "摇滚恶魔纹章",
+       "play_rate": 0.108,
+       "avg_rank": 3.8,
+       "delta": -0.87,
+       "necessity": -0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Varus19",
+     "name": "韦鲁斯",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": []
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.032,
+       "avg_rank": 3.83,
+       "delta": -0.84,
+       "necessity": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "真实伤害·赛娜&亚索",
+   "tier": "T3",
+   "score": 51.7,
+   "avg_rank": 4.74,
+   "top4_rate": 0.447,
+   "top1_rate": 0.118,
+   "play_rate": 0.152,
+   "units": [
+    {
+     "id": "DA_Senna19",
+     "name": "赛娜",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "真实伤害",
+      "音乐制作人"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.811,
+       "avg_rank": 3.89,
+       "delta": -0.85,
+       "necessity": 0.09
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.152,
+       "avg_rank": 4.18,
+       "delta": -0.56,
+       "necessity": -0.3
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.798,
+       "avg_rank": 3.98,
+       "delta": -0.76,
+       "necessity": -0.32
+      }
+     ]
+    },
+    {
+     "id": "DA_Yasuo19",
+     "name": "亚索",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.274,
+       "avg_rank": 3.63,
+       "delta": -1.11,
+       "necessity": 0.24
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.32,
+       "avg_rank": 3.65,
+       "delta": -1.09,
+       "necessity": 0.23
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.333,
+       "avg_rank": 3.66,
+       "delta": -1.08,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.219,
+       "avg_rank": 3.85,
+       "delta": -0.89,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.288,
+       "avg_rank": 3.92,
+       "delta": -0.82,
+       "necessity": -0.19
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.195,
+       "avg_rank": 3.95,
+       "delta": -0.79,
+       "necessity": -0.2
+      }
+     ]
+    },
+    {
+     "id": "DA_Akali_TrueDamage19",
+     "name": "阿卡丽 (真实伤害)",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "说唱女王"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.164,
+       "avg_rank": 2.88,
+       "delta": -1.86,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.186,
+       "avg_rank": 2.98,
+       "delta": -1.76,
+       "necessity": -0.01
+      }
+     ]
+    },
+    {
+     "id": "DA_Xayah19",
+     "name": "霞",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "国风",
+      "音乐制作人"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.335,
+       "avg_rank": 3.09,
+       "delta": -1.65,
+       "necessity": 0.62
+      }
+     ]
+    },
+    {
+     "id": "DA_Amumu19",
+     "name": "阿木木",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": true,
+     "traits": [
+      "EMO"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.319,
+       "avg_rank": 3.45,
+       "delta": -1.29,
+       "necessity": 0.27
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.789,
+       "avg_rank": 3.65,
+       "delta": -1.09,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.45,
+       "avg_rank": 3.61,
+       "delta": -1.13,
+       "necessity": 0.0
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.514,
+       "avg_rank": 3.69,
+       "delta": -1.05,
+       "necessity": -0.09
+      }
+     ]
+    },
+    {
+     "id": "DA_Ekko19",
+     "name": "艾克",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "天才",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.186,
+       "avg_rank": 3.85,
+       "delta": -0.89,
+       "necessity": -0.23
+      }
+     ]
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_TrueDamage19_Emblem",
+       "name": "真实伤害纹章",
+       "play_rate": 0.086,
+       "avg_rank": 3.67,
+       "delta": -1.07,
+       "necessity": -0.65
+      }
+     ]
+    },
+    {
+     "id": "DA_Kennen19",
+     "name": "凯南",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.012,
+       "avg_rank": 3.54,
+       "delta": -1.2,
+       "necessity": 0.67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "非主流·格雷福斯&阿萝拉",
+   "tier": "T3",
+   "score": 51.6,
+   "avg_rank": 4.84,
+   "top4_rate": 0.447,
+   "top1_rate": 0.052,
+   "play_rate": 0.013,
+   "units": [
+    {
+     "id": "DA_Graves19",
+     "name": "格雷福斯",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "非主流"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.275,
+       "avg_rank": 4.1,
+       "delta": -0.74,
+       "necessity": 0.38
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.349,
+       "avg_rank": 4.3,
+       "delta": -0.54,
+       "necessity": 0.34
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.206,
+       "avg_rank": 4.32,
+       "delta": -0.52,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.233,
+       "avg_rank": 4.53,
+       "delta": -0.31,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.488,
+       "avg_rank": 4.59,
+       "delta": -0.25,
+       "necessity": -0.11
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.226,
+       "avg_rank": 4.79,
+       "delta": -0.05,
+       "necessity": -0.27
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.063,
+       "avg_rank": 3.71,
+       "delta": -1.13,
+       "necessity": -0.3
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.159,
+       "avg_rank": 4.93,
+       "delta": 0.09,
+       "necessity": -0.52
+      },
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.056,
+       "avg_rank": 4.59,
+       "delta": -0.25,
+       "necessity": -1.25
+      }
+     ]
+    },
+    {
+     "id": "DA_Aurora19",
+     "name": "阿萝拉",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "非主流"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.273,
+       "avg_rank": 4.29,
+       "delta": -0.55,
+       "necessity": 0.09
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.264,
+       "avg_rank": 4.37,
+       "delta": -0.47,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.341,
+       "avg_rank": 4.45,
+       "delta": -0.39,
+       "necessity": 0.03
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.183,
+       "avg_rank": 4.33,
+       "delta": -0.51,
+       "necessity": -0.03
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.059,
+       "avg_rank": 3.61,
+       "delta": -1.23,
+       "necessity": -0.59
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.318,
+       "avg_rank": 4.85,
+       "delta": 0.01,
+       "necessity": -0.64
+      }
+     ]
+    },
+    {
+     "id": "DA_Pyke19",
+     "name": "派克",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "非主流"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.088,
+       "avg_rank": 4.01,
+       "delta": -0.83,
+       "necessity": 0.49
+      },
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.088,
+       "avg_rank": 3.6,
+       "delta": -1.24,
+       "necessity": 0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Evelynn19",
+     "name": "伊芙琳",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "非主流"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.042,
+       "avg_rank": 4.6,
+       "delta": -0.24,
+       "necessity": 0.91
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.023,
+       "avg_rank": 3.85,
+       "delta": -0.99,
+       "necessity": -0.38
+      }
+     ]
+    },
+    {
+     "id": "DA_Samira19",
+     "name": "莎弥拉",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "非主流",
+      "花式射手"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.024,
+       "avg_rank": 3.69,
+       "delta": -1.15,
+       "necessity": 0.75
+      }
+     ]
+    },
+    {
+     "id": "DA_Zac19",
+     "name": "扎克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.305,
+       "avg_rank": 3.65,
+       "delta": -1.19,
+       "necessity": 0.34
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.543,
+       "avg_rank": 3.84,
+       "delta": -1.0,
+       "necessity": 0.15
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.296,
+       "avg_rank": 3.7,
+       "delta": -1.14,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.065,
+       "avg_rank": 3.07,
+       "delta": -1.77,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.264,
+       "avg_rank": 4.01,
+       "delta": -0.83,
+       "necessity": -0.51
+      },
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.063,
+       "avg_rank": 3.61,
+       "delta": -1.23,
+       "necessity": -0.76
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.067,
+       "avg_rank": 3.33,
+       "delta": -1.51,
+       "necessity": 1.04
+      },
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.068,
+       "avg_rank": 3.82,
+       "delta": -1.02,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.117,
+       "avg_rank": 3.64,
+       "delta": -1.2,
+       "necessity": -0.07
+      },
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.072,
+       "avg_rank": 4.81,
+       "delta": -0.03,
+       "necessity": -0.73
+      }
+     ]
+    },
+    {
+     "id": "DA_Vi19",
+     "name": "蔚",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "电子舞曲",
+      "主宰"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_Renegade19_Emblem",
+       "name": "非主流纹章",
+       "play_rate": 0.117,
+       "avg_rank": 4.19,
+       "delta": -0.65,
+       "necessity": -0.81
+      }
+     ]
+    },
+    {
+     "id": "DA_Taric19",
+     "name": "塔里克",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "法师·梅尔&弗拉基米尔",
+   "tier": "Trap",
+   "score": 50.7,
+   "avg_rank": 5.320000000000001,
+   "top4_rate": 0.329,
+   "top1_rate": 0.029,
+   "play_rate": 0.012,
+   "units": [
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.181,
+       "avg_rank": 4.04,
+       "delta": -1.28,
+       "necessity": 0.75
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.27,
+       "avg_rank": 4.54,
+       "delta": -0.78,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.354,
+       "avg_rank": 4.64,
+       "delta": -0.68,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.468,
+       "avg_rank": 4.6,
+       "delta": -0.72,
+       "necessity": 0.06
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.315,
+       "avg_rank": 5.01,
+       "delta": -0.31,
+       "necessity": -0.45
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.174,
+       "avg_rank": 5.41,
+       "delta": 0.09,
+       "necessity": -0.9
+      }
+     ]
+    },
+    {
+     "id": "DA_Vladimir19",
+     "name": "弗拉基米尔",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "法师"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.244,
+       "avg_rank": 4.21,
+       "delta": -1.11,
+       "necessity": 0.83
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.244,
+       "avg_rank": 4.54,
+       "delta": -0.78,
+       "necessity": 0.4
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.312,
+       "avg_rank": 4.88,
+       "delta": -0.44,
+       "necessity": -0.07
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.44,
+       "avg_rank": 5.09,
+       "delta": -0.23,
+       "necessity": -0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Rell19",
+     "name": "芮尔",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "节奏大师"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.428,
+       "avg_rank": 4.35,
+       "delta": -0.97,
+       "necessity": 0.22
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.186,
+       "avg_rank": 4.37,
+       "delta": -0.95,
+       "necessity": -0.23
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.176,
+       "avg_rank": 4.64,
+       "delta": -0.68,
+       "necessity": -0.47
+      }
+     ]
+    },
+    {
+     "id": "DA_Thresh19",
+     "name": "锤石",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.481,
+       "avg_rank": 3.13,
+       "delta": -2.19,
+       "necessity": 1.87
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.303,
+       "avg_rank": 3.53,
+       "delta": -1.79,
+       "necessity": 0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Nunu19",
+     "name": "努努和威朗普",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "迪斯科",
+      "主唱"
+     ],
+     "positioning": "魔法专家",
+     "items": [
+      {
+       "id": "DA_Arcanist19_Emblem",
+       "name": "法师纹章",
+       "play_rate": 0.352,
+       "avg_rank": 4.38,
+       "delta": -0.94,
+       "necessity": -3.06
+      }
+     ]
+    },
+    {
+     "id": "DA_Annie19",
+     "name": "安妮",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "法师",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.098,
+       "avg_rank": 4.98,
+       "delta": -0.34,
+       "necessity": -0.71
+      }
+     ]
+    },
+    {
+     "id": "DA_Karthus19",
+     "name": "卡尔萨斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": []
+    },
+    {
+     "id": "DA_Zoe19",
+     "name": "佐伊",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "古典乐·悠米&烈娜塔·戈拉斯克",
+   "tier": "Trap",
+   "score": 50.3,
+   "avg_rank": 5.25,
+   "top4_rate": 0.353,
+   "top1_rate": 0.063,
+   "play_rate": 0.019,
+   "units": [
+    {
+     "id": "DA_Yuumi19",
+     "name": "悠米",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.174,
+       "avg_rank": 3.89,
+       "delta": -1.36,
+       "necessity": 0.86
+      },
+      {
+       "id": "DA_Virtuosos19_Emblem",
+       "name": "古典乐纹章",
+       "play_rate": 0.415,
+       "avg_rank": 4.29,
+       "delta": -0.96,
+       "necessity": 0.53
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.307,
+       "avg_rank": 4.27,
+       "delta": -0.98,
+       "necessity": 0.48
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.234,
+       "avg_rank": 4.31,
+       "delta": -0.94,
+       "necessity": 0.38
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.221,
+       "avg_rank": 4.59,
+       "delta": -0.66,
+       "necessity": 0.0
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.269,
+       "avg_rank": 4.98,
+       "delta": -0.27,
+       "necessity": -0.51
+      },
+      {
+       "id": "DA_HextechGunblade",
+       "name": "海克斯科技枪刃",
+       "play_rate": 0.201,
+       "avg_rank": 5.16,
+       "delta": -0.09,
+       "necessity": -0.71
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.179,
+       "avg_rank": 5.2,
+       "delta": -0.05,
+       "necessity": -0.71
+      }
+     ]
+    },
+    {
+     "id": "DA_RenataGlasc19",
+     "name": "烈娜塔·戈拉斯克",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "编舞师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.256,
+       "avg_rank": 5.49,
+       "delta": 0.24,
+       "necessity": 0.49
+      },
+      {
+       "id": "DA_HextechGunblade",
+       "name": "海克斯科技枪刃",
+       "play_rate": 0.257,
+       "avg_rank": 5.57,
+       "delta": 0.32,
+       "necessity": 0.37
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.241,
+       "avg_rank": 5.71,
+       "delta": 0.46,
+       "necessity": 0.19
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.166,
+       "avg_rank": 5.73,
+       "delta": 0.48,
+       "necessity": 0.13
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.296,
+       "avg_rank": 5.76,
+       "delta": 0.51,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.215,
+       "avg_rank": 6.3,
+       "delta": 1.05,
+       "necessity": -0.52
+      }
+     ]
+    },
+    {
+     "id": "DA_Samira19",
+     "name": "莎弥拉",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "非主流",
+      "花式射手"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.155,
+       "avg_rank": 6.95,
+       "delta": 1.7,
+       "necessity": -1.12
+      }
+     ]
+    },
+    {
+     "id": "DA_Katarina19",
+     "name": "卡特琳娜",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "舞者"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.08,
+       "avg_rank": 4.41,
+       "delta": -0.84,
+       "necessity": 1.21
+      }
+     ]
+    },
+    {
+     "id": "DA_Jhin19",
+     "name": "烬",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "安可"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.165,
+       "avg_rank": 3.75,
+       "delta": -1.5,
+       "necessity": 0.58
+      }
+     ]
+    },
+    {
+     "id": "DA_Thresh19",
+     "name": "锤石",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.261,
+       "avg_rank": 5.49,
+       "delta": 0.24,
+       "necessity": 0.55
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.227,
+       "avg_rank": 5.57,
+       "delta": 0.32,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.475,
+       "avg_rank": 5.83,
+       "delta": 0.58,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.157,
+       "avg_rank": 5.78,
+       "delta": 0.53,
+       "necessity": -0.08
+      }
+     ]
+    },
+    {
+     "id": "DA_Nasus19",
+     "name": "内瑟斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.09,
+       "avg_rank": 6.7,
+       "delta": 1.45,
+       "necessity": -1.01
+      }
+     ]
+    },
+    {
+     "id": "DA_Nunu19",
+     "name": "努努和威朗普",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "迪斯科",
+      "主唱"
+     ],
+     "positioning": "魔法专家",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "花式射手·悠米&德莱文",
+   "tier": "Trap",
+   "score": 50.2,
+   "avg_rank": 5.34,
+   "top4_rate": 0.337,
+   "top1_rate": 0.032,
+   "play_rate": 0.017,
+   "units": [
+    {
+     "id": "DA_Yuumi19",
+     "name": "悠米",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "安可"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.181,
+       "avg_rank": 4.89,
+       "delta": -0.45,
+       "necessity": 0.39
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.052,
+       "avg_rank": 3.73,
+       "delta": -1.61,
+       "necessity": 0.31
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.249,
+       "avg_rank": 5.25,
+       "delta": -0.09,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.383,
+       "avg_rank": 5.33,
+       "delta": -0.01,
+       "necessity": -0.06
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.199,
+       "avg_rank": 5.21,
+       "delta": -0.13,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.257,
+       "avg_rank": 5.21,
+       "delta": -0.13,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.153,
+       "avg_rank": 5.37,
+       "delta": 0.03,
+       "necessity": -0.25
+      },
+      {
+       "id": "DA_HextechGunblade",
+       "name": "海克斯科技枪刃",
+       "play_rate": 0.043,
+       "avg_rank": 4.09,
+       "delta": -1.25,
+       "necessity": -0.49
+      }
+     ]
+    },
+    {
+     "id": "DA_Draven19",
+     "name": "德莱文",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "大触打击乐",
+      "花式射手"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.069,
+       "avg_rank": 3.81,
+       "delta": -1.53,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.338,
+       "avg_rank": 4.93,
+       "delta": -0.41,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.543,
+       "avg_rank": 5.09,
+       "delta": -0.25,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.058,
+       "avg_rank": 4.13,
+       "delta": -1.21,
+       "necessity": -0.08
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.094,
+       "avg_rank": 4.27,
+       "delta": -1.07,
+       "necessity": -0.33
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.085,
+       "avg_rank": 4.31,
+       "delta": -1.03,
+       "necessity": -0.33
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.151,
+       "avg_rank": 5.54,
+       "delta": 0.2,
+       "necessity": -0.4
+      }
+     ]
+    },
+    {
+     "id": "DA_Kaisa19",
+     "name": "卡莎",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.214,
+       "avg_rank": 4.69,
+       "delta": -0.65,
+       "necessity": 0.49
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.193,
+       "avg_rank": 4.67,
+       "delta": -0.67,
+       "necessity": 0.36
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.461,
+       "avg_rank": 5.19,
+       "delta": -0.15,
+       "necessity": -0.34
+      }
+     ]
+    },
+    {
+     "id": "DA_Vayne19",
+     "name": "薇恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.055,
+       "avg_rank": 4.32,
+       "delta": -1.02,
+       "necessity": 0.57
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.193,
+       "avg_rank": 3.62,
+       "delta": -1.72,
+       "necessity": 0.27
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.052,
+       "avg_rank": 5.87,
+       "delta": 0.53,
+       "necessity": -1.26
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.075,
+       "avg_rank": 5.81,
+       "delta": 0.47,
+       "necessity": -2.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Varus19",
+     "name": "韦鲁斯",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": []
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "name": "崔斯特",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "探戈",
+      "花式射手"
+     ],
+     "positioning": "魔法射手",
+     "items": []
+    },
+    {
+     "id": "DA_Annie19",
+     "name": "安妮",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "法师",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_IllBeats19_Emblem",
+       "name": "大触打击乐纹章",
+       "play_rate": 0.044,
+       "avg_rank": 5.93,
+       "delta": 0.59,
+       "necessity": -1.34
+      }
+     ]
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "法师·弗拉基米尔&薇恩",
+   "tier": "Trap",
+   "score": 50.2,
+   "avg_rank": 5.44,
+   "top4_rate": 0.316,
+   "top1_rate": 0.069,
+   "play_rate": 0.016,
+   "units": [
+    {
+     "id": "DA_Vladimir19",
+     "name": "弗拉基米尔",
+     "cost": 5,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "法师"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.163,
+       "avg_rank": 4.6,
+       "delta": -0.84,
+       "necessity": 0.81
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.164,
+       "avg_rank": 5.05,
+       "delta": -0.39,
+       "necessity": 0.51
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.334,
+       "avg_rank": 5.22,
+       "delta": -0.22,
+       "necessity": 0.16
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.043,
+       "avg_rank": 4.46,
+       "delta": -0.98,
+       "necessity": 0.15
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.309,
+       "avg_rank": 5.42,
+       "delta": -0.02,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.385,
+       "avg_rank": 5.4,
+       "delta": -0.04,
+       "necessity": -0.01
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.234,
+       "avg_rank": 5.23,
+       "delta": -0.21,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.225,
+       "avg_rank": 5.45,
+       "delta": 0.01,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.004,
+       "avg_rank": 5.6,
+       "delta": 0.16,
+       "necessity": -0.99
+      },
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.005,
+       "avg_rank": 5.18,
+       "delta": -0.26,
+       "necessity": -1.44
+      },
+      {
+       "id": "DA_NashorsTooth",
+       "name": "纳什之牙",
+       "play_rate": 0.008,
+       "avg_rank": 5.65,
+       "delta": 0.21,
+       "necessity": -1.52
+      }
+     ]
+    },
+    {
+     "id": "DA_Vayne19",
+     "name": "薇恩",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "花式射手"
+     ],
+     "positioning": "物理射手",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.876,
+       "avg_rank": 4.47,
+       "delta": -0.97,
+       "necessity": 0.56
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.525,
+       "avg_rank": 4.41,
+       "delta": -1.03,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.321,
+       "avg_rank": 4.51,
+       "delta": -0.93,
+       "necessity": -0.19
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.583,
+       "avg_rank": 4.57,
+       "delta": -0.87,
+       "necessity": -0.42
+      }
+     ]
+    },
+    {
+     "id": "DA_Pyke19",
+     "name": "派克",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "非主流"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.032,
+       "avg_rank": 3.02,
+       "delta": -2.42,
+       "necessity": 0.96
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.101,
+       "avg_rank": 3.65,
+       "delta": -1.79,
+       "necessity": 0.66
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.091,
+       "avg_rank": 4.34,
+       "delta": -1.1,
+       "necessity": -0.32
+      }
+     ]
+    },
+    {
+     "id": "DA_Rell19",
+     "name": "芮尔",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "节奏大师"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.737,
+       "avg_rank": 3.25,
+       "delta": -2.19,
+       "necessity": 2.07
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.712,
+       "avg_rank": 3.53,
+       "delta": -1.91,
+       "necessity": 0.77
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.289,
+       "avg_rank": 3.8,
+       "delta": -1.64,
+       "necessity": 0.31
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.288,
+       "avg_rank": 4.96,
+       "delta": -0.48,
+       "necessity": -1.26
+      }
+     ]
+    },
+    {
+     "id": "DA_Smeech19",
+     "name": "史密奇",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "舞者"
+     ],
+     "positioning": "物理专家",
+     "items": []
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": []
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.071,
+       "avg_rank": 5.17,
+       "delta": -0.27,
+       "necessity": -0.91
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.051,
+       "avg_rank": 5.81,
+       "delta": 0.37,
+       "necessity": -0.98
+      }
+     ]
+    },
+    {
+     "id": "DA_Samira19",
+     "name": "莎弥拉",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "非主流",
+      "花式射手"
+     ],
+     "positioning": "物理术士",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "编舞师·佛耶戈&德莱文",
+   "tier": "Trap",
+   "score": 50.1,
+   "avg_rank": 5.25,
+   "top4_rate": 0.347,
+   "top1_rate": 0.09400000000000001,
+   "play_rate": 0.023,
+   "units": [
+    {
+     "id": "DA_Viego19",
+     "name": "佛耶戈",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "五杀乐队",
+      "编舞师",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.339,
+       "avg_rank": 3.6,
+       "delta": -1.65,
+       "necessity": 0.27
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.475,
+       "avg_rank": 3.79,
+       "delta": -1.46,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.599,
+       "avg_rank": 3.83,
+       "delta": -1.42,
+       "necessity": -0.18
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.724,
+       "avg_rank": 3.87,
+       "delta": -1.38,
+       "necessity": -0.34
+      }
+     ]
+    },
+    {
+     "id": "DA_Draven19",
+     "name": "德莱文",
+     "cost": 3,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "大触打击乐",
+      "花式射手"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.27,
+       "avg_rank": 3.19,
+       "delta": -2.06,
+       "necessity": 0.6
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.658,
+       "avg_rank": 3.49,
+       "delta": -1.76,
+       "necessity": 0.55
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.652,
+       "avg_rank": 3.73,
+       "delta": -1.52,
+       "necessity": -0.21
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.546,
+       "avg_rank": 3.85,
+       "delta": -1.4,
+       "necessity": -0.45
+      }
+     ]
+    },
+    {
+     "id": "DA_TwistedFate19",
+     "name": "崔斯特",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "探戈",
+      "花式射手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.151,
+       "avg_rank": 1.76,
+       "delta": -3.49,
+       "necessity": 0.3
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.325,
+       "avg_rank": 2.3,
+       "delta": -2.95,
+       "necessity": -0.46
+      }
+     ]
+    },
+    {
+     "id": "DA_Braum19",
+     "name": "布隆",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.737,
+       "avg_rank": 3.39,
+       "delta": -1.86,
+       "necessity": 1.16
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.511,
+       "avg_rank": 3.17,
+       "delta": -2.08,
+       "necessity": 0.66
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.485,
+       "avg_rank": 3.8,
+       "delta": -1.45,
+       "necessity": -0.46
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.219,
+       "avg_rank": 4.01,
+       "delta": -1.24,
+       "necessity": -0.76
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.104,
+       "avg_rank": 3.78,
+       "delta": -1.47,
+       "necessity": -0.81
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.119,
+       "avg_rank": 3.95,
+       "delta": -1.3,
+       "necessity": -0.97
+      }
+     ]
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.072,
+       "avg_rank": 2.71,
+       "delta": -2.54,
+       "necessity": -0.26
+      }
+     ]
+    },
+    {
+     "id": "DA_Gnar19",
+     "name": "纳尔",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "花式射手"
+     ],
+     "positioning": "混伤专家",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "五杀乐队·凯尔&梅尔",
+   "tier": "Trap",
+   "score": 49.9,
+   "avg_rank": 4.75,
+   "top4_rate": 0.464,
+   "top1_rate": 0.07399999999999998,
+   "play_rate": 0.424,
+   "units": [
+    {
+     "id": "DA_Kayle19",
+     "name": "凯尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.493,
+       "avg_rank": 4.79,
+       "delta": 0.04,
+       "necessity": 0.27
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.249,
+       "avg_rank": 4.72,
+       "delta": -0.03,
+       "necessity": 0.26
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.804,
+       "avg_rank": 4.91,
+       "delta": 0.16,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.722,
+       "avg_rank": 4.98,
+       "delta": 0.23,
+       "necessity": -0.21
+      }
+     ]
+    },
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.508,
+       "avg_rank": 4.64,
+       "delta": -0.11,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.299,
+       "avg_rank": 4.64,
+       "delta": -0.11,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.412,
+       "avg_rank": 4.68,
+       "delta": -0.07,
+       "necessity": -0.08
+      }
+     ]
+    },
+    {
+     "id": "DA_Smeech19",
+     "name": "史密奇",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "舞者"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.227,
+       "avg_rank": 3.37,
+       "delta": -1.38,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.18,
+       "avg_rank": 3.4,
+       "delta": -1.35,
+       "necessity": -0.08
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.262,
+       "avg_rank": 3.53,
+       "delta": -1.22,
+       "necessity": -0.25
+      }
+     ]
+    },
+    {
+     "id": "DA_Bard19",
+     "name": "巴德",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.038,
+       "avg_rank": 4.66,
+       "delta": -0.09,
+       "necessity": -0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.212,
+       "avg_rank": 4.58,
+       "delta": -0.17,
+       "necessity": 0.24
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.751,
+       "avg_rank": 4.8,
+       "delta": 0.05,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.386,
+       "avg_rank": 4.8,
+       "delta": 0.05,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.323,
+       "avg_rank": 4.85,
+       "delta": 0.1,
+       "necessity": -0.14
+      }
+     ]
+    },
+    {
+     "id": "DA_Locke19",
+     "name": "洛克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法刺客",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.266,
+       "avg_rank": 4.88,
+       "delta": 0.13,
+       "necessity": -0.32
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.099,
+       "avg_rank": 5.05,
+       "delta": 0.3,
+       "necessity": -0.58
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.06,
+       "avg_rank": 5.22,
+       "delta": 0.47,
+       "necessity": -0.6
+      }
+     ]
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.01,
+       "avg_rank": 4.55,
+       "delta": -0.2,
+       "necessity": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "编舞师·阿狸&梅尔",
+   "tier": "Trap",
+   "score": 49.7,
+   "avg_rank": 4.82,
+   "top4_rate": 0.435,
+   "top1_rate": 0.112,
+   "play_rate": 0.12,
+   "units": [
+    {
+     "id": "DA_19_Ahri",
+     "name": "阿狸",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "编舞师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.776,
+       "avg_rank": 5.57,
+       "delta": 0.75,
+       "necessity": 0.24
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.572,
+       "avg_rank": 5.52,
+       "delta": 0.7,
+       "necessity": 0.23
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.247,
+       "avg_rank": 5.5,
+       "delta": 0.68,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.227,
+       "avg_rank": 5.58,
+       "delta": 0.76,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.181,
+       "avg_rank": 5.6,
+       "delta": 0.78,
+       "necessity": -0.02
+      }
+     ]
+    },
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.506,
+       "avg_rank": 4.94,
+       "delta": 0.12,
+       "necessity": 0.3
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.351,
+       "avg_rank": 4.92,
+       "delta": 0.1,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.206,
+       "avg_rank": 4.83,
+       "delta": 0.01,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.196,
+       "avg_rank": 5.3,
+       "delta": 0.48,
+       "necessity": -0.43
+      }
+     ]
+    },
+    {
+     "id": "DA_Garen19",
+     "name": "盖伦",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "合成器浪潮",
+      "编舞师"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.328,
+       "avg_rank": 5.33,
+       "delta": 0.51,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.143,
+       "avg_rank": 5.39,
+       "delta": 0.57,
+       "necessity": -0.15
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.44,
+       "avg_rank": 5.45,
+       "delta": 0.63,
+       "necessity": -0.41
+      }
+     ]
+    },
+    {
+     "id": "DA_Smeech19",
+     "name": "史密奇",
+     "cost": 7,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "舞者"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.263,
+       "avg_rank": 2.17,
+       "delta": -2.65,
+       "necessity": 0.0
+      }
+     ]
+    },
+    {
+     "id": "DA_Leona19",
+     "name": "蕾欧娜",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "K|DA",
+      "护卫",
+      "经纪人"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.176,
+       "avg_rank": 5.17,
+       "delta": 0.35,
+       "necessity": 0.19
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.337,
+       "avg_rank": 5.5,
+       "delta": 0.68,
+       "necessity": -0.35
+      }
+     ]
+    },
+    {
+     "id": "DA_DrMundo19",
+     "name": "蒙多医生",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "经纪人",
+      "唱片大亨"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.198,
+       "avg_rank": 5.06,
+       "delta": 0.24,
+       "necessity": -0.17
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.051,
+       "avg_rank": 5.13,
+       "delta": 0.31,
+       "necessity": 0.54
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.037,
+       "avg_rank": 6.25,
+       "delta": 1.43,
+       "necessity": -0.82
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.031,
+       "avg_rank": 5.72,
+       "delta": 0.9,
+       "necessity": -0.46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "主宰·卡尔萨斯&萨勒芬妮",
+   "tier": "T3",
+   "score": 49.1,
+   "avg_rank": 5.0,
+   "top4_rate": 0.407,
+   "top1_rate": 0.053,
+   "play_rate": 0.049,
+   "units": [
+    {
+     "id": "DA_Karthus19",
+     "name": "卡尔萨斯",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "五杀乐队",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.194,
+       "avg_rank": 4.38,
+       "delta": -0.62,
+       "necessity": 0.23
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.379,
+       "avg_rank": 4.8,
+       "delta": -0.2,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.175,
+       "avg_rank": 4.48,
+       "delta": -0.52,
+       "necessity": 0.08
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.169,
+       "avg_rank": 4.71,
+       "delta": -0.29,
+       "necessity": 0.04
+      },
+      {
+       "id": "DA_Component_BFSword",
+       "name": "暴风大剑",
+       "play_rate": 0.006,
+       "avg_rank": 6.7,
+       "delta": 1.7,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.634,
+       "avg_rank": 4.87,
+       "delta": -0.13,
+       "necessity": -0.02
+      },
+      {
+       "id": "DA_GiantSlayer",
+       "name": "巨人杀手",
+       "play_rate": 0.048,
+       "avg_rank": 3.93,
+       "delta": -1.07,
+       "necessity": -0.08
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.01,
+       "avg_rank": 6.73,
+       "delta": 1.73,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_HextechGunblade",
+       "name": "海克斯科技枪刃",
+       "play_rate": 0.005,
+       "avg_rank": 6.98,
+       "delta": 1.98,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.22,
+       "avg_rank": 4.83,
+       "delta": -0.17,
+       "necessity": -0.12
+      },
+      {
+       "id": "DA_NashorsTooth",
+       "name": "纳什之牙",
+       "play_rate": 0.009,
+       "avg_rank": 6.67,
+       "delta": 1.67,
+       "necessity": -0.12
+      },
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.004,
+       "avg_rank": 7.08,
+       "delta": 2.08,
+       "necessity": -0.44
+      }
+     ]
+    },
+    {
+     "id": "DA_Seraphine19_Indie",
+     "name": "萨勒芬妮",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "独立音乐人"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_HextechGunblade",
+       "name": "海克斯科技枪刃",
+       "play_rate": 0.004,
+       "avg_rank": 4.5,
+       "delta": -0.5,
+       "necessity": 1.94
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.07,
+       "avg_rank": 3.22,
+       "delta": -1.78,
+       "necessity": 0.38
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.695,
+       "avg_rank": 3.99,
+       "delta": -1.01,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.389,
+       "avg_rank": 3.85,
+       "delta": -1.15,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.455,
+       "avg_rank": 4.0,
+       "delta": -1.0,
+       "necessity": 0.02
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.043,
+       "avg_rank": 3.69,
+       "delta": -1.31,
+       "necessity": -0.09
+      },
+      {
+       "id": "DA_ArchangelsStaff",
+       "name": "大天使之杖",
+       "play_rate": 0.01,
+       "avg_rank": 2.88,
+       "delta": -2.12,
+       "necessity": -0.16
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.166,
+       "avg_rank": 4.53,
+       "delta": -0.47,
+       "necessity": -0.58
+      }
+     ]
+    },
+    {
+     "id": "DA_Olaf19",
+     "name": "奥拉夫",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "摇滚恶魔",
+      "主宰"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_AdaptiveHelm",
+       "name": "适应性头盔",
+       "play_rate": 0.004,
+       "avg_rank": 3.61,
+       "delta": -1.39,
+       "necessity": 0.66
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.227,
+       "avg_rank": 4.6,
+       "delta": -0.4,
+       "necessity": 0.11
+      },
+      {
+       "id": "DA_KrakensFury",
+       "name": "海妖之怒",
+       "play_rate": 0.187,
+       "avg_rank": 4.57,
+       "delta": -0.43,
+       "necessity": 0.03
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.261,
+       "avg_rank": 4.61,
+       "delta": -0.39,
+       "necessity": -0.36
+      }
+     ]
+    },
+    {
+     "id": "DA_Annie19",
+     "name": "安妮",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "法师",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.655,
+       "avg_rank": 2.81,
+       "delta": -2.19,
+       "necessity": 0.83
+      },
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.154,
+       "avg_rank": 2.52,
+       "delta": -2.48,
+       "necessity": 0.53
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.426,
+       "avg_rank": 2.72,
+       "delta": -2.28,
+       "necessity": 0.53
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.318,
+       "avg_rank": 2.97,
+       "delta": -2.03,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.224,
+       "avg_rank": 3.29,
+       "delta": -1.71,
+       "necessity": -0.45
+      }
+     ]
+    },
+    {
+     "id": "DA_Zac19",
+     "name": "扎克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.103,
+       "avg_rank": 2.04,
+       "delta": -2.96,
+       "necessity": 0.26
+      }
+     ]
+    },
+    {
+     "id": "DA_Braum19",
+     "name": "布隆",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "大触打击乐",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": []
+    },
+    {
+     "id": "DA_Taric19",
+     "name": "塔里克",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.13,
+       "avg_rank": 2.12,
+       "delta": -2.88,
+       "necessity": 0.13
+      }
+     ]
+    },
+    {
+     "id": "DA_Yorick19",
+     "name": "约里克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "五杀乐队",
+      "主宰"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.061,
+       "avg_rank": 4.0,
+       "delta": -1.0,
+       "necessity": 0.21
+      },
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.032,
+       "avg_rank": 3.28,
+       "delta": -1.72,
+       "necessity": 0.15
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.005,
+       "avg_rank": 5.61,
+       "delta": 0.61,
+       "necessity": -0.78
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "心之钢·凯隐&卡特琳娜",
+   "tier": "Trap",
+   "score": 48.9,
+   "avg_rank": 5.95,
+   "top4_rate": 0.25,
+   "top1_rate": 0.013,
+   "play_rate": 0.017,
+   "units": [
+    {
+     "id": "DA_Kayn19",
+     "name": "凯隐",
+     "cost": 1,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.403,
+       "avg_rank": 4.94,
+       "delta": -1.01,
+       "necessity": 1.02
+      },
+      {
+       "id": "DA_SteraksGage",
+       "name": "斯特拉克的挑战护手",
+       "play_rate": 0.367,
+       "avg_rank": 5.05,
+       "delta": -0.9,
+       "necessity": 0.72
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.439,
+       "avg_rank": 5.27,
+       "delta": -0.68,
+       "necessity": 0.46
+      },
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.193,
+       "avg_rank": 5.32,
+       "delta": -0.63,
+       "necessity": 0.25
+      },
+      {
+       "id": "DA_TitansResolve",
+       "name": "泰坦的坚决",
+       "play_rate": 0.192,
+       "avg_rank": 5.99,
+       "delta": 0.04,
+       "necessity": -0.69
+      }
+     ]
+    },
+    {
+     "id": "DA_Katarina19",
+     "name": "卡特琳娜",
+     "cost": 1,
+     "is_carry": true,
+     "needs_3star": true,
+     "traits": [
+      "古典乐",
+      "舞者"
+     ],
+     "positioning": "魔法战士",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.428,
+       "avg_rank": 4.23,
+       "delta": -1.72,
+       "necessity": 0.63
+      },
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.44,
+       "avg_rank": 4.47,
+       "delta": -1.48,
+       "necessity": 0.19
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.616,
+       "avg_rank": 4.66,
+       "delta": -1.29,
+       "necessity": -0.05
+      },
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.19,
+       "avg_rank": 4.73,
+       "delta": -1.22,
+       "necessity": -0.31
+      }
+     ]
+    },
+    {
+     "id": "DA_Yone19",
+     "name": "永恩",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_Bloodthirster",
+       "name": "饮血剑",
+       "play_rate": 0.103,
+       "avg_rank": 3.04,
+       "delta": -2.91,
+       "necessity": 1.27
+      }
+     ]
+    },
+    {
+     "id": "DA_Sett19",
+     "name": "瑟提",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "主唱"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_SunfireCape",
+       "name": "日炎斗篷",
+       "play_rate": 0.239,
+       "avg_rank": 4.65,
+       "delta": -1.3,
+       "necessity": 1.09
+      },
+      {
+       "id": "DA_Evenshroud",
+       "name": "薄暮法袍",
+       "play_rate": 0.257,
+       "avg_rank": 4.83,
+       "delta": -1.12,
+       "necessity": 0.85
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.332,
+       "avg_rank": 5.28,
+       "delta": -0.67,
+       "necessity": 0.25
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.116,
+       "avg_rank": 6.04,
+       "delta": 0.09,
+       "necessity": 0.54
+      }
+     ]
+    },
+    {
+     "id": "DA_Elise19",
+     "name": "伊莉丝",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.086,
+       "avg_rank": 5.25,
+       "delta": -0.7,
+       "necessity": -0.46
+      }
+     ]
+    },
+    {
+     "id": "DA_Yasuo19",
+     "name": "亚索",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "真实伤害",
+      "舞者"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_Component_BFSword",
+       "name": "暴风大剑",
+       "play_rate": 0.064,
+       "avg_rank": 5.24,
+       "delta": -0.71,
+       "necessity": -1.48
+      }
+     ]
+    },
+    {
+     "id": "DA_Nasus19",
+     "name": "内瑟斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": []
+    }
+   ]
+  },
+  {
+   "name": "非主流·阿萝拉&梅尔",
+   "tier": "Trap",
+   "score": 48.0,
+   "avg_rank": 4.8125750850919,
+   "top4_rate": 0.44881979577944175,
+   "top1_rate": 0.08612013614703881,
+   "play_rate": 0.25984981161491494,
+   "units": [
+    {
+     "id": "DA_Aurora19",
+     "name": "阿萝拉",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "离子火花",
+      "非主流"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_RabadonsDeathcap",
+       "name": "灭世者的死亡之帽",
+       "play_rate": 0.266,
+       "avg_rank": 4.63,
+       "delta": -0.18,
+       "necessity": 0.12
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.458,
+       "avg_rank": 4.68,
+       "delta": -0.13,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_NashorsTooth",
+       "name": "纳什之牙",
+       "play_rate": 0.184,
+       "avg_rank": 4.7,
+       "delta": -0.11,
+       "necessity": 0.01
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.663,
+       "avg_rank": 4.73,
+       "delta": -0.08,
+       "necessity": -0.04
+      },
+      {
+       "id": "DA_JeweledGauntlet",
+       "name": "珠光护手",
+       "play_rate": 0.673,
+       "avg_rank": 4.73,
+       "delta": -0.08,
+       "necessity": -0.04
+      }
+     ]
+    },
+    {
+     "id": "DA_Mel19",
+     "name": "梅尔",
+     "cost": 4,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "R&B",
+      "法师"
+     ],
+     "positioning": "魔法术士",
+     "items": [
+      {
+       "id": "DA_Morellonomicon",
+       "name": "莫雷洛秘典",
+       "play_rate": 0.382,
+       "avg_rank": 4.47,
+       "delta": -0.34,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.153,
+       "avg_rank": 4.44,
+       "delta": -0.37,
+       "necessity": 0.1
+      },
+      {
+       "id": "DA_VoidStaff",
+       "name": "虚空之杖",
+       "play_rate": 0.4,
+       "avg_rank": 4.57,
+       "delta": -0.24,
+       "necessity": -0.09
+      }
+     ]
+    },
+    {
+     "id": "DA_Pyke19",
+     "name": "派克",
+     "cost": 5,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "非主流"
+     ],
+     "positioning": "物理刺客",
+     "items": [
+      {
+       "id": "DA_EdgeOfNight",
+       "name": "夜之锋刃",
+       "play_rate": 0.148,
+       "avg_rank": 4.31,
+       "delta": -0.5,
+       "necessity": -0.17
+      }
+     ]
+    },
+    {
+     "id": "DA_Alistar19",
+     "name": "阿利斯塔",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "乡村音乐"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_ProtectorsVow",
+       "name": "圣盾使的誓约",
+       "play_rate": 0.823,
+       "avg_rank": 4.66,
+       "delta": -0.15,
+       "necessity": -0.1
+      },
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.195,
+       "avg_rank": 4.65,
+       "delta": -0.16,
+       "necessity": -0.11
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.246,
+       "avg_rank": 4.66,
+       "delta": -0.15,
+       "necessity": -0.12
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.359,
+       "avg_rank": 4.8,
+       "delta": -0.01,
+       "necessity": -0.37
+      }
+     ]
+    },
+    {
+     "id": "DA_Locke19",
+     "name": "洛克",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法刺客",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.285,
+       "avg_rank": 4.72,
+       "delta": -0.09,
+       "necessity": -0.56
+      }
+     ]
+    },
+    {
+     "id": "DA_Graves19",
+     "name": "格雷福斯",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "海之歌",
+      "非主流"
+     ],
+     "positioning": "物理战士",
+     "items": [
+      {
+       "id": "DA_ThiefsGloves",
+       "name": "窃贼手套",
+       "play_rate": 0.072,
+       "avg_rank": 3.29,
+       "delta": -1.52,
+       "necessity": -0.18
+      }
+     ]
+    },
+    {
+     "id": "DA_Swain19",
+     "name": "斯维因",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "摇滚恶魔",
+      "法师",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.053,
+       "avg_rank": 4.01,
+       "delta": -0.8,
+       "necessity": 0.43
+      }
+     ]
+    },
+    {
+     "id": "DA_Bard19",
+     "name": "巴德",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "迅击鼓手"
+     ],
+     "positioning": "魔法射手",
+     "items": [
+      {
+       "id": "DA_Bard19_UniqueItem",
+       "name": "巴德的旅者号角",
+       "play_rate": 0.158,
+       "avg_rank": 5.09,
+       "delta": 0.28,
+       "necessity": -0.71
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.033,
+       "avg_rank": 4.6,
+       "delta": -0.21,
+       "necessity": -0.23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "安可·伊泽瑞尔&卢锡安",
+   "tier": "Trap",
+   "score": 44.5,
+   "avg_rank": 5.57,
+   "top4_rate": 0.302,
+   "top1_rate": 0.029,
+   "play_rate": 0.06,
+   "units": [
+    {
+     "id": "DA_Ezreal19",
+     "name": "伊泽瑞尔",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_Deathblade",
+       "name": "死亡之刃",
+       "play_rate": 0.151,
+       "avg_rank": 5.6,
+       "delta": 0.03,
+       "necessity": 0.38
+      },
+      {
+       "id": "DA_BlueBuff",
+       "name": "蓝霸符",
+       "play_rate": 0.339,
+       "avg_rank": 5.74,
+       "delta": 0.17,
+       "necessity": 0.27
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.25,
+       "avg_rank": 5.89,
+       "delta": 0.32,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.535,
+       "avg_rank": 5.94,
+       "delta": 0.37,
+       "necessity": 0.05
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.169,
+       "avg_rank": 6.02,
+       "delta": 0.45,
+       "necessity": -0.13
+      },
+      {
+       "id": "DA_StrikersFlail",
+       "name": "强袭者的链枷",
+       "play_rate": 0.208,
+       "avg_rank": 6.03,
+       "delta": 0.46,
+       "necessity": -0.17
+      },
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.245,
+       "avg_rank": 6.14,
+       "delta": 0.57,
+       "necessity": -0.24
+      }
+     ]
+    },
+    {
+     "id": "DA_Lucian19",
+     "name": "卢锡安",
+     "cost": 2,
+     "is_carry": true,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "音乐制作人",
+      "安可"
+     ],
+     "positioning": "物理术士",
+     "items": [
+      {
+       "id": "DA_RedBuff",
+       "name": "红霸符",
+       "play_rate": 0.365,
+       "avg_rank": 5.64,
+       "delta": 0.07,
+       "necessity": 0.33
+      },
+      {
+       "id": "DA_SpearOfShojin",
+       "name": "朔极之矛",
+       "play_rate": 0.335,
+       "avg_rank": 5.72,
+       "delta": 0.15,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_LastWhisper",
+       "name": "最后的轻语",
+       "play_rate": 0.415,
+       "avg_rank": 6.03,
+       "delta": 0.46,
+       "necessity": -0.55
+      }
+     ]
+    },
+    {
+     "id": "DA_Sett19",
+     "name": "瑟提",
+     "cost": 1,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "主唱"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_HandOfJustice",
+       "name": "正义之手",
+       "play_rate": 0.136,
+       "avg_rank": 5.64,
+       "delta": 0.07,
+       "necessity": 0.14
+      },
+      {
+       "id": "DA_InfinityEdge",
+       "name": "无尽之刃",
+       "play_rate": 0.127,
+       "avg_rank": 5.7,
+       "delta": 0.13,
+       "necessity": 0.01
+      }
+     ]
+    },
+    {
+     "id": "DA_Jhin19",
+     "name": "烬",
+     "cost": 4,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "安可"
+     ],
+     "positioning": "物理专家",
+     "items": [
+      {
+       "id": "DA_GuinsoosRageblade",
+       "name": "鬼索的狂暴之刃",
+       "play_rate": 0.077,
+       "avg_rank": 2.68,
+       "delta": -2.89,
+       "necessity": 0.3
+      }
+     ]
+    },
+    {
+     "id": "DA_Nasus19",
+     "name": "内瑟斯",
+     "cost": 2,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "古典乐",
+      "护卫"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_WarmogsArmor",
+       "name": "狂徒铠甲",
+       "play_rate": 0.325,
+       "avg_rank": 5.75,
+       "delta": 0.18,
+       "necessity": 0.18
+      },
+      {
+       "id": "DA_SpiritVisage",
+       "name": "振奋盔甲",
+       "play_rate": 0.164,
+       "avg_rank": 5.74,
+       "delta": 0.17,
+       "necessity": 0.17
+      },
+      {
+       "id": "DA_Crownguard",
+       "name": "冕卫",
+       "play_rate": 0.402,
+       "avg_rank": 5.89,
+       "delta": 0.32,
+       "necessity": 0.07
+      },
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.525,
+       "avg_rank": 5.98,
+       "delta": 0.41,
+       "necessity": -0.3
+      }
+     ]
+    },
+    {
+     "id": "DA_KSante19",
+     "name": "奎桑提",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "心之钢",
+      "护卫"
+     ],
+     "positioning": "物理坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.21,
+       "avg_rank": 5.82,
+       "delta": 0.25,
+       "necessity": 0.16
+      }
+     ]
+    },
+    {
+     "id": "DA_Galio19",
+     "name": "加里奥",
+     "cost": 3,
+     "is_carry": false,
+     "needs_3star": false,
+     "traits": [
+      "爵士乐",
+      "主唱"
+     ],
+     "positioning": "魔法坦克",
+     "items": [
+      {
+       "id": "DA_GargoyleStoneplate",
+       "name": "石像鬼石板甲",
+       "play_rate": 0.129,
+       "avg_rank": 5.86,
+       "delta": 0.29,
+       "necessity": -0.65
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
