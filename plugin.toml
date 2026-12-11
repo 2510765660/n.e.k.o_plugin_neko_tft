@@ -5,7 +5,7 @@ type = "plugin"
 description = "把云顶之弈的对局进程喂给猫娘：开局、血量告急、升星、强化符文、别人出局、自己出局、定期小结和赛后总结，并且可以在聊天里直接问当前阵容和局势。数据来自云顶客户端落盘的本地统计文件（只读），不读游戏内存、不注入、不发送任何操作指令。"
 short_description = "云顶陪玩：血量/名次/阵容播报 + 实时问答，只读本地统计文件。"
 keywords = ["tft", "云顶", "云顶之弈", "Teamfight Tactics", "陪玩", "companion", "阵容", "对局", "TFTEoGStats"]
-version = "0.1.0"
+version = "0.2.0"
 entry = "plugin.plugins.neko_tft:NekoTftPlugin"
 
 [plugin.author]

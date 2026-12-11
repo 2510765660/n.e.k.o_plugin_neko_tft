@@ -1,6 +1,6 @@
 [project]
 name = "neko-tft"
-version = "0.1.0"
+version = "0.2.0"
 description = "N.E.K.O 云顶之弈陪玩插件"
 requires-python = ">=3.11"
 
