@@ -22,6 +22,7 @@ PLUGIN = Path(__file__).resolve().parent.parent
 CHAMPION_IDS = load_name_map(PLUGIN / "champion_ids.json")
 ALIASES = load_name_map(PLUGIN / "champion_aliases.json")
 CHAMPION_SITE = load_name_map(PLUGIN / "champion_s19.json")
+ITEM_MAP = load_name_map(PLUGIN / "item_names.json")
 UNIT_ROLES = json.loads((PLUGIN / "unit_roles.json").read_text(encoding="utf-8"))
 
 
@@ -33,6 +34,7 @@ def _state(data=None, *, my_puuid=fixtures.ME_PUUID) -> TftState:
         champion_aliases=ALIASES,
         champion_site=CHAMPION_SITE,
         unit_roles=UNIT_ROLES,
+        item_names=ITEM_MAP,
     )
 
 
@@ -153,7 +155,32 @@ class TestGameModel(unittest.TestCase):
     def test_item_cleaned(self):
         unit = fixtures.make_unit("DA_Jinx19", items=["DA_HandOfJustice"])
         st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=[unit])))
-        self.assertEqual(st.me.units[0].items, ["HandOfJustice"])
+        # 有映射的装备要翻成中文
+        self.assertEqual(st.me.units[0].items, [ITEM_MAP.get("DA_HandOfJustice", "正义之手")])
+
+    def test_thiefs_gloves_only_item(self):
+        """戴窃贼手套时只保留这一件（装备位内容是随机的，不能列）。"""
+        board = [fixtures.make_unit(
+            "DA_Ekko19", star=2,
+            items=["DA_ThiefsGloves", "DA_Deathblade", "DA_InfinityEdge"],
+        )]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.units[0].items, ["窃贼手套"])
+
+    def test_radiant_thiefs_gloves_only_item(self):
+        board = [fixtures.make_unit(
+            "DA_Ekko19", star=2,
+            items=["DA_GuinsoosRageblade", "DA_ThiefsGlovesRadiant"],
+        )]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.units[0].items, ["光明版窃贼手套"])
+
+    def test_normal_items_unchanged(self):
+        board = [fixtures.make_unit(
+            "DA_Ekko19", star=2, items=["DA_Deathblade", "DA_InfinityEdge"],
+        )]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.units[0].items, ["死亡之刃", "无尽之刃"])
 
     def test_dead_player(self):
         rows = fixtures.make_table(my_hp=0)

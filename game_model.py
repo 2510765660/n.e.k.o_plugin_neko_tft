@@ -655,6 +655,25 @@ def _clean_augment(raw: Any) -> str:
     return _DA_PREFIX.sub("", text) if text else ""
 
 
+# 窃贼手套/光明窃贼手套：装备位里的内容会被随机替换，接口不会给出真实装备。
+# 玩家看到的就是"只有这一件"，所以播报也只保留这一件。
+_THIEFS_GLOVES_IDS = frozenset({"DA_ThiefsGloves", "DA_ThiefsGlovesRadiant"})
+
+
+def _normalize_item_ids(raw_items: list) -> list[str]:
+    """整理一件棋子的装备列表。
+
+    * 窃贼手套（含光明版）在场时，**只保留它**——戴手套时装备位里的
+      其他条目其实是随机生成的，列出来会误导。
+    * 其余情况保持原顺序。
+    """
+    ids = [_as_str(x) for x in raw_items if _as_str(x)]
+    for tid in _THIEFS_GLOVES_IDS:
+        if tid in ids:
+            return [tid]
+    return ids
+
+
 def _parse_units(
     raw: Any, champion_ids, aliases, champion_site, unit_roles, item_names
 ) -> list[Unit]:
@@ -669,11 +688,10 @@ def _parse_units(
             continue
         price = _as_int(item.get("price"), 0)
         raw_items = item.get("itemNames")
-        items = [
-            localize_item(i, item_names)
-            for i in (raw_items if isinstance(raw_items, list) else [])
-            if _as_str(i)
-        ]
+        item_ids = _normalize_item_ids(
+            raw_items if isinstance(raw_items, list) else []
+        )
+        items = [localize_item(i, item_names) for i in item_ids]
         name = localize_champion(item.get("championName"), champion_ids, aliases, champion_site)
         role = _resolve_role(item.get("championName"), name, unit_roles)
         out.append(
