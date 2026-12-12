@@ -23,7 +23,6 @@ DEFAULT_ANNOUNCE: dict[str, bool] = {
     "elimination": True,
     "low_hp": True,
     "star_up": True,
-    "augment": True,
     "summary": True,
 }
 
@@ -118,7 +117,6 @@ SCALAR_KEYS: frozenset[str] = frozenset(
         "low_hp_suppress_seconds",
         "announce_star_up",
         "only_star_3_for_others",
-        "announce_augments",
         "enable_meta_tools",
         "auto_refresh_meta",
         "meta_refresh_hours",
@@ -205,7 +203,6 @@ class PluginConfig:
     star_min_star: int = 3
     only_star_3_for_others: bool = True
     # 主人拿到强化符文时播报。
-    announce_augments: bool = True
     # 允许聊天工具查"出装/阵容/符文说明"（数据随插件发布，不联网）。
     enable_meta_tools: bool = True
     # 启动时自动从 maomitft 更新阵容/装备/定位数据。只在缓存超过
@@ -274,7 +271,6 @@ class PluginConfig:
                 0.0, _float(raw.get("summary_min_gap_seconds"), 120.0)
             ),
             only_star_3_for_others=_bool(raw.get("only_star_3_for_others"), True),
-            announce_augments=_bool(raw.get("announce_augments"), True),
             enable_meta_tools=_bool(raw.get("enable_meta_tools"), True),
             auto_refresh_meta=_bool(raw.get("auto_refresh_meta"), True),
             meta_refresh_hours=max(

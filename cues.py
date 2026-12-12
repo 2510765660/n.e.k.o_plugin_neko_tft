@@ -25,7 +25,6 @@ EVENT_KEYS: tuple[str, ...] = (
     "elimination",
     "low_hp",
     "star_up",
-    "augment",
     "summary",
 )
 
@@ -36,7 +35,6 @@ PRIORITIES: dict[str, int] = {
     "low_hp": 55,
     "guest": 60,
     "star_up": 50,
-    "augment": 50,
     "game_start": 30,
     "summary": 10,
 }
@@ -56,7 +54,6 @@ _KEY_TIERS: dict[str, int] = {
     "elimination": TIER_NORMAL,
     "low_hp": TIER_NORMAL,
     "star_up": TIER_AMBIENT,
-    "augment": TIER_AMBIENT,
     "summary": TIER_AMBIENT,
 }
 
@@ -361,14 +358,6 @@ def build_star_up_cue(
         # 4/5 费三星即使关掉立即模式也不该被窗口压住。
         cue.tier = TIER_CRITICAL
     return cue
-
-
-def build_augment_cue(state: TftState, player: Player, augment: str, index: int) -> Cue:
-    who = "主人" if state.is_me(player.name) else player.name
-    nth = {1: "第一个", 2: "第二个", 3: "第三个"}.get(index, f"第 {index} 个")
-    body = f"{who}选了{nth}强化符文：{augment}。"
-    return _cue("augment", body, {"who": player.name, "augment": augment,
-                                   "index": index})
 
 
 def build_summary_cue(state: TftState) -> Cue:

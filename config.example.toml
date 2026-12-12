@@ -74,5 +74,4 @@ my_elimination = true
 elimination = true
 low_hp = true
 star_up = true
-augment = true
 summary = true

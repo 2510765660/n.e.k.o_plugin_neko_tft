@@ -20,7 +20,6 @@ CHANGE_MY_ELIMINATION = "my_elimination"
 CHANGE_ELIMINATION = "elimination"
 CHANGE_LOW_HP = "low_hp"
 CHANGE_STAR_UP = "star_up"
-CHANGE_AUGMENT = "augment"
 
 
 @dataclass
@@ -46,7 +45,6 @@ class Thresholds:
     only_star_3_for_others: bool = True
     announce_eliminations: bool = True
     announce_my_elimination: bool = True
-    announce_augments: bool = True
 
 
 class _Memory:
@@ -241,13 +239,6 @@ class DiffTracker:
                         continue
                     mem.low_cost_star_said = True
                 out.append(Change(CHANGE_STAR_UP, player, payload))
-
-            # 强化符文：只报主人新拿到的。
-            if mine and th.announce_augments and len(player.augments) > mem.augments:
-                for idx in range(mem.augments, len(player.augments)):
-                    out.append(Change(CHANGE_AUGMENT, player,
-                                      {"augment": player.augments[idx],
-                                       "index": idx + 1}))
 
             self._remember(mem, player)
 

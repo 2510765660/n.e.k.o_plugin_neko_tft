@@ -552,14 +552,6 @@ class TestDiffTracker(unittest.TestCase):
             _state(fixtures.make_stats(players=rows2)),
             _state(fixtures.make_stats(players=rows2)))])
 
-    def test_my_augment(self):
-        self.t.diff(None, _state())
-        rows = fixtures.make_table(my_augments=["Augment_1"])
-        changes = self.t.diff(_state(), _state(fixtures.make_stats(players=rows)))
-        aug = [c for c in changes if c.kind == "augment"]
-        self.assertEqual(len(aug), 1)
-        self.assertEqual(aug[0].payload["augment"], "Augment_1")
-
     def test_new_game_by_game_id(self):
         self.t.diff(None, _state())
         self.assertTrue(self.t.is_new_game(_state(fixtures.make_stats(game_id=1)),
@@ -622,7 +614,6 @@ class TestCues(unittest.TestCase):
             cues.build_elimination_cue(st, other, 8, total_eliminated=1),
             cues.build_low_hp_cue(st, me, 12),
             cues.build_star_up_cue(st, me, me.units[0].champion, 3),
-            cues.build_augment_cue(st, me, "强化符文X", 1),
             cues.build_summary_cue(st),
             cues.build_post_game_cue(st, rank=3),
         ]
@@ -832,7 +823,7 @@ class TestConfig(unittest.TestCase):
         cfg = PluginConfig.from_raw(None)
         self.assertEqual(cfg.window_seconds, 8.0)
         self.assertEqual(cfg.low_hp_thresholds, [40, 20])
-        self.assertIn("augment", cfg.announce)
+        self.assertNotIn("augment", cfg.announce)
 
     def test_default_stats_path(self):
         cfg = PluginConfig.from_raw(None)

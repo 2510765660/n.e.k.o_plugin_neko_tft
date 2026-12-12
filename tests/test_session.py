@@ -173,12 +173,12 @@ class TestSession(_ClockMixin):
         self.assertIn("主人被淘汰了", " ".join(h.texts))
         self.assertEqual(h.plugin._my_rank, 7)
 
-    async def test_low_hp_and_star_up_and_augment(self):
+    async def test_low_hp_and_star_up(self):
         h = await self.harness()
         h.write(fixtures.make_stats(players=fixtures.make_table(my_hp=60)))
         await h.poll()
         await h.settle()
-        rows = fixtures.make_table(my_hp=25, my_augments=["Augment_X"])
+        rows = fixtures.make_table(my_hp=25)
         rows[0]["boardPieces"][0]["starLevel"] = 3
         h.write(fixtures.make_stats(players=rows, game_time=310))
         await h.poll()
@@ -187,7 +187,6 @@ class TestSession(_ClockMixin):
         joined = " ".join(h.texts)
         self.assertIn("25", joined)
         self.assertIn("三星", joined)
-        self.assertIn("Augment_X", joined)
 
     async def test_high_cost_star_up_is_announced(self):
         """4 费棋子升三星 → 特殊播报（带"四费三星"）。"""
@@ -209,14 +208,14 @@ class TestSession(_ClockMixin):
         await h.poll()
         await h.settle()
         before = len(h.pushed)
-        rows = fixtures.make_table(my_hp=12, my_augments=["A1"])
+        rows = fixtures.make_table(my_hp=12)
         rows[0]["boardPieces"][1]["starLevel"] = 3
         h.write(fixtures.make_stats(players=rows, game_time=320))
         await h.poll()
         new = h.texts[before:]
-        self.assertGreaterEqual(len(new), 3, new)     # 血量、升星、符文各一条
+        self.assertGreaterEqual(len(new), 2, new)     # 血量、升星各一条
         self.assertFalse(any(t.startswith("（主人正在玩云顶之弈，刚才") for t in new))
-        for needle in ("12", "A1", "三星"):
+        for needle in ("12", "三星"):
             self.assertTrue(any(needle in t for t in new), needle)
 
     async def test_burst_merges(self):
@@ -225,7 +224,7 @@ class TestSession(_ClockMixin):
         await h.poll()
         await h.settle()
         before = len(h.pushed)
-        rows = fixtures.make_table(my_hp=12, my_augments=["A1"])
+        rows = fixtures.make_table(my_hp=12)
         rows[0]["boardPieces"][1]["starLevel"] = 3
         h.write(fixtures.make_stats(players=rows, game_time=320))
         await h.poll()
@@ -235,7 +234,6 @@ class TestSession(_ClockMixin):
         self.assertLessEqual(len(new), 3, new)
         joined = " ".join(new)
         self.assertIn("12", joined)
-        self.assertIn("A1", joined)
 
     async def test_new_game_by_game_id(self):
         h = await self.harness()

@@ -31,7 +31,6 @@ from typing import Any, Deque
 from .config import PluginConfig
 from .cues import (
     Cue,
-    build_augment_cue,
     build_elimination_cue,
     build_game_start_cue,
     build_guest_cue,
@@ -138,7 +137,6 @@ _TOGGLE_EVENTS: tuple[str, ...] = (
     "elimination",
     "low_hp",
     "star_up",
-    "augment",
     "summary",
 )
 
@@ -500,10 +498,6 @@ class NekoTftPlugin(NekoPluginBase):
                 price=int(payload.get("price") or 0),
                 teammate=bool(payload.get("teammate")),
             )
-        if kind == "augment":
-            return build_augment_cue(
-                state, player, str(payload.get("augment") or ""), int(payload.get("index") or 1)
-            )
         return None
 
     def _emit_post_game(self, now: float, state: TftState | None = None) -> None:
@@ -646,7 +640,6 @@ class NekoTftPlugin(NekoPluginBase):
             only_star_3_for_others=cfg.only_star_3_for_others,
             announce_eliminations=cfg.announce.get("elimination", True),
             announce_my_elimination=cfg.announce.get("my_elimination", True),
-            announce_augments=cfg.announce_augments,
         )
 
     async def _load_config(self, raw: dict[str, Any] | None = None) -> None:
@@ -975,7 +968,7 @@ class NekoTftPlugin(NekoPluginBase):
                 {"id": "danger", "title": "血量与出局",
                  "keys": ["my_elimination", "elimination", "low_hp"]},
                 {"id": "build", "title": "阵容成长",
-                 "keys": ["star_up", "augment"]},
+                 "keys": ["star_up"]},
             ],
             "dry_run": bool(self._cfg.dry_run),
             "show_prompt_in_chat": bool(self._cfg.show_prompt_in_chat),
