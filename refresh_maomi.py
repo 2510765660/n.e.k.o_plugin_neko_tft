@@ -146,6 +146,29 @@ def main(dest: Path | None = None, verbose: bool = True) -> int:
                     "rarity": rarity,
                 }
 
+    # ── 阵容 + 出装 ─────────────────────────────────────────────
+    # 优先用 pbe_preview_generation：32 套阵容、覆盖 91/94 个单位、带出装统计。
+    gen = None
+    if "gen" in raw:
+        try:
+            gen = json.loads(raw["gen"])
+        except ValueError:
+            gen = None
+
+    from collections import Counter, defaultdict
+
+    # 每个单位在阵容数据里出现过的**完整资源 ID**（用于补齐变体，如
+    # DA_Seraphine19_Indie）。必须在下面生成棋子映射之前收集好。
+    _api_names: dict[str, set[str]] = defaultdict(set)
+    for row in (gen.get("rows") if gen else []) or []:
+        for u in row.get("units") or []:
+            api = str(u.get("api_name") or "").strip()
+            if not api:
+                continue
+            for key in (u.get("id") or "", u.get("name") or ""):
+                if key:
+                    _api_names[key].add(api)
+
     # ── 棋子：pbe_id(英文ID) → 中文；别名并进 aliases ──────────
     champion_ids: dict[str, str] = {}
     champion_aliases: dict[str, str] = {}
@@ -160,6 +183,21 @@ def main(dest: Path | None = None, verbose: bool = True) -> int:
         name = name.replace(" (", "（").replace(")", "）")
         champion_ids[cid] = name
         champion_site[cid] = name          # S19 官方名，显示优先用它
+        # 阵容里的 api_name 是**完整资源 ID**（带赛季号/变体后缀），例如
+        # ``DA_Seraphine19_Indie``。清洗后的 pbe_id 只是 ``Seraphine``，
+        # 单独存清洗前的写法，避免变体棋子查不到名字。
+        raw_ids = set(_api_names.get(cid) or ()) | set(_api_names.get(name) or ())
+        # bundle 里的 name_en 是游戏资源名的另一种写法（``Nunu & Willump``），
+        # 加上赛季号就是游戏实际写出的 ID，直接登记。
+        for extra in (u.get("name_en"), u.get("pbe_id")):
+            extra = str(extra or "").strip()
+            if extra:
+                raw_ids.add(f"DA_{extra}19")
+        for raw_id in sorted(raw_ids):
+            rid = str(raw_id or "").strip()
+            if rid:
+                champion_site[rid] = name
+                champion_ids.setdefault(rid, name)
         aliases = [a for a in (u.get("aliases") or []) if a]
         if aliases:
             champion_aliases.setdefault(name, aliases[0])
@@ -167,21 +205,19 @@ def main(dest: Path | None = None, verbose: bool = True) -> int:
     old_ids = _load_json(dest / "champion_ids.json")
     old_aliases = _load_json(dest / "champion_aliases.json")
     # 站点是 S19 的权威来源：同名 ID 以站点为准，旧表只补站点没有的。
+    # 补齐容易出差异的写法：去掉 "&" 与空白后再存一份
+    # （``Nunu & Willump`` → ``NunuWillump``，和一个去标点的写法）。
+    _extra: dict[str, str] = {}
+    for k, v in list(champion_ids.items()) + list(old_ids.items()):
+        squashed = re.sub(r"[\s&]+", "", k)
+        if squashed and squashed != k:
+            _extra[squashed] = v
+    champion_ids.update(_extra)
+
     merged_ids = {**old_ids, **champion_ids}
     merged_aliases = {**old_aliases, **champion_aliases}
 
-    # ── 阵容 + 出装 ─────────────────────────────────────────────
-    # 优先用 pbe_preview_generation：32 套阵容、覆盖 91/94 个单位、带出装统计。
-    gen = None
-    if "gen" in raw:
-        try:
-            gen = json.loads(raw["gen"])
-        except ValueError:
-            gen = None
-
     # ── 棋子定位：主 C / 主坦 只看这个，不靠"装备最多"猜 ────────
-    from collections import Counter, defaultdict
-
     _pos_counter: dict[str, Counter] = defaultdict(Counter)
     _carry_any: dict[str, bool] = defaultdict(bool)
 

@@ -98,6 +98,26 @@ class TestGameModel(unittest.TestCase):
             self.assertNotEqual(localize_champion(raw, CHAMPION_IDS, ALIASES), expected,
                                 f"{raw} 应该被翻成中文，而不是留英文 ID")
 
+    def test_covered_variant_and_spaced_ids(self):
+        """数据里出现过的变体/带空格 ID 都要能翻成中文。"""
+        from neko_tft.game_model import localize_champion
+        # 变体棋子可能带自己的显示名（萨勒芬妮的变体显示为"芬妮"），
+        # 只要求"能翻成中文且不含英文 ID"。
+        for raw in ("DA_Seraphine19_Indie", "DA_Nunu & Willump19",
+                    "DA_NunuAndWillump19"):
+            got = localize_champion(raw, CHAMPION_IDS, ALIASES, CHAMPION_SITE)
+            self.assertTrue(got, raw)
+            self.assertFalse(any(ch.isascii() and ch.isalpha() for ch in got), got)
+
+    def test_site_coverage_complete(self):
+        """站点里每个棋子的 pbe_id 都能翻译，没有漏映射。"""
+        from neko_tft.game_model import localize_champion
+        self.assertTrue(CHAMPION_SITE)
+        for cid in CHAMPION_SITE:
+            if not cid.startswith("DA_"):
+                got = localize_champion(cid, CHAMPION_IDS, ALIASES, CHAMPION_SITE)
+                self.assertTrue(got, f"{cid} 没有中文名")
+
     def test_site_id_variants_resolve(self):
         """站点与游戏的 ID 写法差异都要能对上（点号/下划线、大小写）。"""
         from neko_tft.game_model import localize_champion

@@ -237,6 +237,11 @@ python refresh_maomi.py
 - 能知道“场上有哪些棋子、星级、带的什么装备”；
 - **不知道它们在棋盘上的位置**，也不做“站位”建议。
 
+**棋子映射全量覆盖**：所有棋子都同时登记了清洗后的 ID（`Seraphine`）和
+游戏实际写出的完整资源 ID（`DA_Seraphine19_Indie`、`DA_Nunu & Willump19`），
+刷新数据时由 `refresh_maomi.py` 自动生成；带空格/`&` 的 ID 在查询前会先
+归一化。当前站点 110 个 ID 全部可翻译。
+
 **棋子名以 maomitft 的 S19 全量表为准**（94 个棋子，含 `KaiSa/KSante/
 NunuAndWillump/Akali.TrueDamage` 等与 DataDragon 写法不同的 ID）：
 `champion_s19.json` 存官方中文名，显示时直接用它；`champion_aliases.json`

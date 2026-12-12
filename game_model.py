@@ -738,6 +738,10 @@ def _champion_candidates(raw: Any) -> list[str]:
     if not text:
         return []
     text = _DA_PREFIX.sub("", text)
+    # 有的资源 ID 带空格和 &（``Nunu & Willump19``）：去掉空白，
+    # 让 ``Nunu&Willump`` 能和映射表的键对上。
+    # 去掉空白与 "&"：``Nunu & Willump19`` → ``NunuWillump19``。
+    text = re.sub(r"[\s&]+", "", text)
     no_season = _SEASON_TOKEN.sub("_", text).strip("_")
     cands = [
         no_season,                                   # Akali_TrueDamage
