@@ -464,6 +464,16 @@ class TestDiffTracker(unittest.TestCase):
         )
         self.assertNotIn("low_hp", [c.kind for c in c2], "2 分钟内的 1 阈值应压制")
 
+    def test_star_up_without_champion_name_is_skipped(self):
+        """认不出中文名的棋子不参与升星播报（避免"三星 ，"）。"""
+        rows = fixtures.make_table()
+        rows[1]["boardPieces"] = [fixtures.make_unit("DA_NoSuchChamp19", star=1, price=1)]
+        self.t.diff(None, _state(fixtures.make_stats(players=rows)))
+        rows[1]["boardPieces"][0]["starLevel"] = 3
+        changes = self.t.diff(_state(fixtures.make_stats(players=rows)),
+                              _state(fixtures.make_stats(players=rows)))
+        self.assertNotIn("star_up", [c.kind for c in changes])
+
     def test_others_low_hp_silent(self):
         self.t.diff(None, _state())
         rows = fixtures.make_table()
@@ -728,6 +738,22 @@ class TestCues(unittest.TestCase):
         self.assertEqual(cues.tier_for("star_up"), cues.TIER_AMBIENT)
         for k in cues.EVENT_KEYS:
             self.assertIn(k, cues._KEY_TIERS)
+
+    def test_recent_duplicate(self):
+        from neko_tft.narrator import Narrator, NarratorConfig
+
+        pushed = []
+        n = Narrator(lambda text, meta: pushed.append(text) or {"submitted": True},
+                     config=NarratorConfig(instant_mode=True))
+        st = _state()
+        cue = cues.build_summary_cue(st)
+        self.assertFalse(n.recent_duplicate(cue, 1000.0))
+        n.submit(cue, 1000.0, force=True)
+        # 同样的正文，2 分钟内 → 判为重复
+        same = cues.build_summary_cue(st)
+        self.assertTrue(n.recent_duplicate(same, 1005.0))
+        # 超过窗口 → 不算重复
+        self.assertFalse(n.recent_duplicate(same, 1000.0 + 200))
 
     def test_render_plain(self):
         st = _state()

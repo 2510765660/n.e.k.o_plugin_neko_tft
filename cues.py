@@ -338,17 +338,17 @@ def build_star_up_cue(
                 else f"{subject} {champion} 出四费三星了，阵容强度拉满。"
             )
         else:
-            body = (
-                f"对面的 {player.name} 出了{cost}三星 {champion}，这把不好打了。"
-                if price >= 5
-                else f"对面的 {player.name} 出了四费三星 {champion}，得盯紧了。"
-            )
+            subject = f"{player.name} " if state.is_me(player.name) else f"对面的 {player.name} "
+            body = (f"对面出了{cost}三星 {champion}，这把不好打了。" if price >= 5
+                    else f"对面的 {player.name} 出了四费三星 {champion}，得盯紧了。")
     elif teammate:
-        body = f"队友的 {champion} 三星了，咱们这边强度上来了。"
+        body = (f"队友的 {champion} 三星了，咱们这边强度上来了。"
+                if champion else "队友这边出三星了。")
     elif mine:
         body = f"主人的 {champion} 三星了，这把有底气。"
     else:
-        body = f"对面的 {player.name} 出了三星 {champion}，得小心点。"
+        body = (f"对面的 {player.name} 出了三星 {champion}，得小心点。"
+                if champion else f"对面的 {player.name} 出三星了，得小心点。")
 
     cue = _cue("star_up", body, {
         "who": player.name, "champion": champion, "star": star, "price": price,

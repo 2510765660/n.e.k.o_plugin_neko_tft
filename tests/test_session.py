@@ -438,6 +438,19 @@ class TestSummary(_ClockMixin):
         self.assertIn("保底", " ".join(h.texts))
         self.assertEqual(h.count("当前战况"), 1, "间隔太近不应补播")
 
+    async def test_summary_now_not_duplicated_after_scheduled(self):
+        """定时小结刚发过，紧接着手动触发不应再说一遍。"""
+        h = await self.harness({"summary_after_seconds": 300.0,
+                                "summary_interval_seconds": 300.0})
+        h.write(fixtures.make_stats(game_time=320))
+        await h.poll()
+        await h.settle()
+        self.assertEqual(h.count("当前战况"), 1)
+        result = await h.plugin.tft_summary_now()
+        value = getattr(result, "value", {})
+        self.assertEqual(value.get("status"), "duplicate")
+        self.assertEqual(h.count("当前战况"), 1)
+
     async def test_summary_now_entry(self):
         h = await self.harness()
         h.write(fixtures.make_stats(game_time=300))

@@ -1118,7 +1118,13 @@ class NekoTftPlugin(NekoPluginBase):
         state = self._last_state
         if not self._in_game or state is None or not state.started:
             return Err(SdkError("当前不在云顶对局中"))
+        # 手动小结也算一次小结：把定时小结的进度推到现在，免得紧接着
+        # 定时小结又来一条一模一样的话（实测 05:21:09 定时 + 05:21:13 手动）。
+        self._last_summary_game_time = state.game_time
         cue = build_summary_cue(state)
+        if self._narrator.recent_duplicate(cue):
+            self._log("[小结] 手动触发：刚才已说过同样的战况，跳过")
+            return Ok({"status": "duplicate", "game_time": state.game_time_label})
         self._record_recent(state, cue)
         status = self._narrator.submit(cue, force=True)
         return Ok({"status": status, "game_time": state.game_time_label})

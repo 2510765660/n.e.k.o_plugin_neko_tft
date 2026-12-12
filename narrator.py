@@ -113,6 +113,8 @@ class Narrator:
         self._window_started_at: float = 0.0
         # 上一次真正播报的时间（仅用于统计/日志）。
         self._last_emit_at: float = 0.0
+        # 上一次真正发出去的正文，用于"刚说过就别说第二遍"的判断。
+        self._last_body: str = ""
 
     # ── 配置热更新 ──────────────────────────────────────────────
 
@@ -236,6 +238,21 @@ class Narrator:
         pending = self._pending
         self._pending = []
         return self._drain(pending, moment)
+
+    def recent_duplicate(self, cue: Cue, now: float | None = None,
+                         window: float = 120.0) -> bool:
+        """这条 cue 的正文是否刚说过（同一句话在 window 秒内发过）。
+
+        只用于"手动触发"的入口：定时小结刚发过、用户又按了一次
+        「立刻说战况」时，正文完全一样，再说一遍没有意义。
+        """
+        moment = time.monotonic() if now is None else now
+        body = (cue.body or "").strip()
+        if not body or self._last_emit_at <= 0:
+            return False
+        if moment - self._last_emit_at > window:
+            return False
+        return body == (self._last_body or "").strip()
 
     def force_flush(self, now: float | None = None) -> int:
         """不等窗口，立刻结算。对局结束时用。"""
@@ -471,6 +488,7 @@ class Narrator:
             return "rejected"
 
         self._last_emit_at = now
+        self._last_body = (cue.body or "").strip()
         self._log(
             f"[播报] 已发送（{cue.key}，合并 {merged or 1} 条）：{cue.body[:80]}"
         )

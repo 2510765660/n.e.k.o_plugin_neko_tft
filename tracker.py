@@ -212,6 +212,9 @@ class DiffTracker:
                 prev_star, prev_price = best.get(u.champion, (0, 0))
                 best[u.champion] = (max(prev_star, u.star), max(prev_price, u.price))
             for champion, (star, price) in best.items():
+                # 认不出中文名的棋子 champion 为空：不报（会变成"三星 ，"）。
+                if not champion:
+                    continue
                 before = mem.stars.get(champion, 1)
                 if star <= before:
                     continue
