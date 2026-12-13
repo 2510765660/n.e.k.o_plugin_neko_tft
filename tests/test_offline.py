@@ -216,6 +216,44 @@ class TestGameModel(unittest.TestCase):
         st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
         self.assertEqual(st.me.carry().champion, "德莱文")
 
+    def test_three_star_weight_is_lowest(self):
+        """三星权重最低：带装备的棋子优先于裸装三星。"""
+        board = [
+            fixtures.make_unit("DA_Draven19", star=3, price=3),          # 裸装三星
+            fixtures.make_unit("DA_Yasuo19", star=1, price=4,
+                               items=["DA_Deathblade"]),                 # 一装
+        ]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.carry().champion, "亚索")
+
+    def test_sub_carry_and_sub_tank(self):
+        board = [
+            fixtures.make_unit("DA_Yasuo19", star=2, price=4,
+                               items=["DA_Deathblade", "DA_InfinityEdge"]),
+            fixtures.make_unit("DA_Ahri19", star=2, price=4,
+                               items=["DA_RabadonsDeathcap"]),
+            fixtures.make_unit("DA_Leona19", star=2, price=4,
+                               items=["DA_WarmogsArmor"]),
+            fixtures.make_unit("DA_Swain19", star=2, price=3,
+                               items=["DA_GargoyleStoneplate"]),
+        ]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.carry().champion, "亚索")
+        self.assertEqual(st.me.sub_carry().champion, "阿狸")
+        self.assertEqual(st.me.tank().champion, "蕾欧娜")
+        self.assertEqual(st.me.sub_tank().champion, "斯维因")
+        text = st.summary_text()
+        for line in ("主 C：亚索", "副 C：阿狸", "主坦：蕾欧娜", "副坦：斯维因"):
+            self.assertIn(line, text)
+
+    def test_no_sub_roles_when_single(self):
+        board = [fixtures.make_unit("DA_Yasuo19", star=2, price=4,
+                                    items=["DA_Deathblade"])]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertIsNone(st.me.sub_carry())
+        self.assertIsNone(st.me.sub_tank())
+        self.assertNotIn("副 C", st.summary_text())
+
     def test_tank_by_positioning(self):
         board = [
             fixtures.make_unit("DA_Swain19", star=2, items=["DA_HandOfJustice"]),

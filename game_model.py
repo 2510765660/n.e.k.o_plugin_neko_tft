@@ -195,47 +195,89 @@ class Player:
             pieces.append(f"等 {len(order)} 种")
         return "、".join(pieces)
 
-    def carry(self) -> Unit | None:
-        """主 C：按**这一局实际投入的资源**判断，不是看"这个英雄能不能当主 C"。
+    # ── 输出位：主 C / 副 C ────────────────────────────────────
+    # 评分按"这一局实际投入的资源"：装备 > 费用 > 星级（★3 权重最低，
+    # 因为三星是运气/发牌结果，不代表装备资源倾斜）。
+    _CARRY_ITEM_WEIGHT = 100
+    _CARRY_PRICE_WEIGHT = 8
+    _CARRY_STAR_WEIGHT = 5
+    _CARRY_ROLE_BONUS = 10
 
-        ``is_carry`` 的语义是"该棋子在**某些阵容里**当过主 C"。实测 39 个棋子
-        带这个标记，其中 21 个在别的阵容里只是挂件——德莱文就是个典型：
-        在别的阵容里当主 C，在你这里可能是摆件。只看 ``is_carry`` 会把
-        摆件当成主 C。
+    def _carry_score(self, u: Unit) -> int:
+        return (
+            len(u.items) * self._CARRY_ITEM_WEIGHT
+            + max(0, u.price) * self._CARRY_PRICE_WEIGHT
+            + (u.star - 1) * self._CARRY_STAR_WEIGHT
+            + (self._CARRY_ROLE_BONUS if u.is_carry else 0)
+        )
 
-        所以这里按实际证据排序，取分最高者：
+    def _carry_candidates(self) -> list[Unit]:
+        """能当输出位的棋子：带装备的、或数据里标为主 C 的。
 
-        1. **带装备**是主 C 最硬的证据（主 C 才有装备优先权）；
-        2. 星级（★3 > ★2 > ★1）；
-        3. 费用（高费更容易是核心）；
-        4. 是否在数据里被标为可当主 C（只作最后一级的加分）。
-
-        一件装备都没有、也不是三星的角色，不会被当成主 C —— 宁可返回
-        None（上层就不说"主 C"），也不要指着挂件说是核心。
+        裸装且没有任何主 C 标记的棋子不参与——三星也一样，除非它本来
+        就被标为主 C。
         """
-        if not self.units:
-            return None
+        return [
+            u for u in self.units
+            if u.items or u.is_carry
+        ]
 
-        def score(u: Unit) -> int:
-            return (
-                len(u.items) * 100          # 装备是最硬的信号
-                + (u.star - 1) * 30         # 星级
-                + max(0, u.price) * 2       # 费用
-                + (10 if u.is_carry else 0)  # 数据里当过主 C，仅作参考
-            )
+    def carries(self, limit: int = 2) -> list[Unit]:
+        """输出位列表，按投入排序：``[主 C, 副 C]``（不足就只给有的）。
 
-        best = max(self.units, key=score)
-        # 没有任何装备也不是三星：不足以认定为主 C。
-        if not best.items and best.star < 3:
-            return None
-        return best
+        只认"有装备"或"数据里标过主 C"的棋子；一件装备都没有、也没有
+        主 C 标记的棋子（哪怕三星）不会被当成主 C —— 宁可不说，也不要
+        指着挂件说是核心。
+        """
+        pool = self._carry_candidates()
+        if not pool:
+            return []
+        ranked = sorted(pool, key=self._carry_score, reverse=True)
+        out = [ranked[0]]
+        # 副 C：必须有装备，且分数不能太低（避免把没资源的棋子也列出来）。
+        if len(ranked) > 1 and ranked[1].items and self._carry_score(ranked[1]) >= 100:
+            out.append(ranked[1])
+        return out[:max(1, limit)]
+
+    def carry(self) -> Unit | None:
+        """主 C（= ``carries()[0]``）。没有足够证据时返回 None。"""
+        got = self.carries(limit=1)
+        return got[0] if got else None
+
+    def sub_carry(self) -> Unit | None:
+        """副 C：主 C 之外、同样有装备投入的棋子。没有就返回 None。"""
+        got = self.carries(limit=2)
+        return got[1] if len(got) > 1 else None
+
+    # ── 前排：主坦 / 副坦 ──────────────────────────────────────
+
+    def _tank_score(self, u: Unit) -> int:
+        return (
+            len(u.items) * self._CARRY_ITEM_WEIGHT
+            + max(0, u.price) * self._CARRY_PRICE_WEIGHT
+            + (u.star - 1) * self._CARRY_STAR_WEIGHT
+        )
+
+    def tanks(self, limit: int = 2) -> list[Unit]:
+        """前排列表：``[主坦, 副坦]``。定位里必须带"坦克"，并且带装备。
+
+        只按定位判断"能不能当坦"（不看是不是输出位），资源投入按装备/费用。
+        """
+        pool = [u for u in self.units if "坦克" in u.positioning and u.items]
+        if not pool:
+            return []
+        ranked = sorted(pool, key=self._tank_score, reverse=True)
+        return ranked[:max(1, limit)]
 
     def tank(self) -> Unit | None:
-        """主坦：定位里带“坦克”的棋子；没有就返回 None。"""
-        tanks = [u for u in self.units if "坦克" in u.positioning]
-        if not tanks:
-            return None
-        return max(tanks, key=lambda u: (u.star, len(u.items), u.price))
+        """主坦。"""
+        got = self.tanks(limit=1)
+        return got[0] if got else None
+
+    def sub_tank(self) -> Unit | None:
+        """副坦。"""
+        got = self.tanks(limit=2)
+        return got[1] if len(got) > 1 else None
 
     def one_line(self) -> str:
         # 血量只在"掉过血且还活着"时才列：开局人人 100 血、出局的人 0 血，
@@ -507,14 +549,7 @@ class TftState:
                     f"主人：{max(0, self.me.hp)} 血"
                     + (f"，{board}" if board else "")
                 )
-        carry = self.me.carry()
-        if carry is not None:
-            items = f"带 {carry.item_text}" if carry.items else ""
-            lines.append(f"主 C：{carry.champion}{('，' + items) if items else ''}")
-        tank = self.me.tank()
-        if tank is not None:
-            items = f"带 {tank.item_text}" if tank.items else ""
-            lines.append(f"主坦：{tank.champion}{('，' + items) if items else ''}")
+        lines.extend(_role_lines(self.me))
         # 双人模式按队伍（4 队）；单人模式按玩家。
         if self.is_double_up:
             my_team = self.team_of(self.me)
@@ -614,14 +649,7 @@ class TftState:
             head += f"，主人拿到第 {rank} 名"
         head += "。"
         parts = [head, f"主人最后的阵容：{self.me.board_text() or '空'}"]
-        carry = self.me.carry()
-        if carry is not None:
-            items = f"带 {carry.item_text}" if carry.items else ""
-            parts.append(f"主 C：{carry.champion}{('，' + items) if items else ''}")
-        tank = self.me.tank()
-        if tank is not None:
-            items = f"带 {tank.item_text}" if tank.items else ""
-            parts.append(f"主坦：{tank.champion}{('，' + items) if items else ''}")
+        parts.extend(_role_lines(self.me))
         if self.me.augments:
             parts.append("强化符文：" + "、".join(self.me.augments))
         return "\n".join(parts)
@@ -639,6 +667,25 @@ def _parse_portal(raw: Any) -> str:
             text = text[len(prefix):]
             break
     return "" if text.lower() in ("default_noportal", "noportal") else text
+
+
+def _role_lines(player: Player) -> list[str]:
+    """主 C / 副 C / 主坦 / 副坦 四行（有的才显示）。"""
+    lines: list[str] = []
+
+    def fmt(label: str, unit: Unit | None) -> None:
+        if unit is None:
+            return
+        items = f"带 {unit.item_text}" if unit.items else ""
+        lines.append(f"{label}：{unit.champion}{('，' + items) if items else ''}")
+
+    carries = player.carries(limit=2)
+    tanks = player.tanks(limit=2)
+    fmt("主 C", carries[0] if carries else None)
+    fmt("副 C", carries[1] if len(carries) > 1 else None)
+    fmt("主坦", tanks[0] if tanks else None)
+    fmt("副坦", tanks[1] if len(tanks) > 1 else None)
+    return lines
 
 
 def _human_duration(total_seconds: float) -> str:

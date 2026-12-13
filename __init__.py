@@ -773,7 +773,7 @@ class NekoTftPlugin(NekoPluginBase):
         name="tft_match_status",
         description=(
             "查询主人当前云顶之弈对局的实时状态：是否在局内、对局时长、名次、"
-            "血量、阵容和装备，以及其余七人的血量和阵容。"
+            "血量、阵容和装备，主 C / 副 C / 主坦 / 副坦，以及其余七人的情况。"
             "当主人问'我这局打得怎么样''现在什么局势''我还有多少血'时调用。"
             "返回的英雄名已经换成玩家常用叫法，原样使用。"
         ),
@@ -841,7 +841,8 @@ class NekoTftPlugin(NekoPluginBase):
         name="tft_recent_events",
         description=(
             "查询这局云顶里最近发生过的事（出局、升星、血量告急、开局嘉宾）。"
-            "回答'谁是主 C'时以主 C 字段为准，不要自己按名气或费用猜。"
+            "回答'谁是主 C / 副 C / 主坦 / 副坦'时以这些字段为准，"
+            "不要自己按名气或费用猜。"
             "当主人问'刚才发生了什么''谁出局了'时调用。"
         ),
         parameters={"type": "object", "properties": {}, "required": []},
@@ -927,12 +928,8 @@ class NekoTftPlugin(NekoPluginBase):
         return {
             "in_game": True,
             "my_units": sorted(mine),
-            # 判断主 C 用这里的字段（按装备/星级/费用算），不要凭棋子名气猜。
-            "my_carry": (
-                {"champion": state.me.carry().champion,
-                 "items": list(state.me.carry().items)}
-                if state.me.carry() else None
-            ),
+            # 判断主 C / 副 C / 主坦 / 副坦用这里的字段，不要凭棋子名气猜。
+            "my_roles": _roles_dict(state.me),
             "recommendations": self._meta.recommend_comps(mine, limit),
             "note": "按当前场上棋子与版本阵容的重合度排序；版本统计，不是每局必赢。",
         }
@@ -1201,6 +1198,31 @@ class NekoTftPlugin(NekoPluginBase):
         return Ok(result)
 
 
+def _unit_dict(unit) -> dict | None:
+    if unit is None:
+        return None
+    return {
+        "champion": unit.champion,
+        "star": unit.star,
+        "items": list(unit.items),
+        "positioning": unit.positioning,
+    }
+
+
+def _roles_dict(player) -> dict:
+    """主 C / 副 C / 主坦 / 副坦。主 C 按装备 > 费用 > 星级评分。"""
+    if player is None:
+        return {"carry": None, "sub_carry": None, "tank": None, "sub_tank": None}
+    carries = player.carries(limit=2)
+    tanks = player.tanks(limit=2)
+    return {
+        "carry": _unit_dict(carries[0] if carries else None),
+        "sub_carry": _unit_dict(carries[1] if len(carries) > 1 else None),
+        "tank": _unit_dict(tanks[0] if tanks else None),
+        "sub_tank": _unit_dict(tanks[1] if len(tanks) > 1 else None),
+    }
+
+
 def _load_roles(path: Path) -> dict[str, dict]:
     import json
 
@@ -1221,8 +1243,6 @@ def _load_roles(path: Path) -> dict[str, dict]:
 def _player_dict(player) -> dict | None:
     if player is None:
         return None
-    carry = player.carry()
-    tank = player.tank()
     return {
         "name": player.name,
         "hp": player.hp,
@@ -1233,15 +1253,6 @@ def _player_dict(player) -> dict | None:
             {"champion": u.champion, "star": u.star, "items": list(u.items)}
             for u in player.units
         ],
-        "carry": (
-            {"champion": carry.champion, "items": list(carry.items),
-             "positioning": carry.positioning}
-            if carry else None
-        ),
-        "tank": (
-            {"champion": tank.champion, "items": list(tank.items),
-             "positioning": tank.positioning}
-            if tank else None
-        ),
+        **_roles_dict(player),
         "augments": list(player.augments),
     }
