@@ -183,7 +183,8 @@ class PluginConfig:
     stats_max_age: float = 300.0
     # 对局短于这个秒数且没发生任何事件，不播结算。
     min_broadcast_game_seconds: float = 180.0
-    # 淘汰满 4 人时，在淘汰播报之后补一条小结（避免和定时小结撞车）。
+    # 淘汰节点后补一条小结：单人满 4 人 / 双人满 2 队。
+    # 补播后顺延下一次定时小结，避免撞车。
     summary_on_four_eliminated: bool = True
     # 距离上一条小结不足这么久（对局秒）就跳过"淘汰满 4 人"的补播，
     # 免得两条小结只隔几十秒。
@@ -195,7 +196,8 @@ class PluginConfig:
     # 双人模式专用阈值。
     low_hp_thresholds_double_up: list[int] = field(default_factory=lambda: [30, 1])
     low_hp_others: bool = False
-    # 40 阈值播报后多久内触发 20 不再播（对局秒）。
+    # 高阈值播报后多久内触发更低阈值不再播（对局秒）：
+    # 单人 40→20、双人 30→1 都适用。
     low_hp_suppress: float = 120.0
     # 升星播报：默认只报 ★3（★2 每局几十次，纯噪音）。
     # 改成 2 就恢复"我 ★2 也报"；别人始终只报 ★3。

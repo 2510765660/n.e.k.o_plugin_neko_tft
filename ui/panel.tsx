@@ -69,6 +69,7 @@ type SettingsState = {
   meta_auto_refresh?: boolean
   queued?: number
   score?: string
+  instant_mode?: boolean
   window_seconds?: number
   normal_gap?: number
 }
@@ -233,7 +234,7 @@ export default function NekoTftSettingsPanel(props: PluginSurfaceProps<SettingsS
             {state.in_game && !state.me_found ? (
               <Alert tone="warning">
                 没认出主人（玩家名和 activePlayer 对不上），个人数据不可用，
-                只会播阶段和别人的出局。
+                只会播全局事件（开局、别人出局、定期小结）。
               </Alert>
             ) : null}
             <Columns fluid minWidth={280} gap={12}>
@@ -280,14 +281,18 @@ export default function NekoTftSettingsPanel(props: PluginSurfaceProps<SettingsS
               <Stack>
                 <KeyValue
                   data={{
+                    "投递方式": state.instant_mode === false
+                      ? "按档位（见下）"
+                      : "立即播报（默认）",
                     "常规档间隔": (state.normal_gap ?? 3) + " 秒",
                     "合并窗口": (state.window_seconds ?? 8) + " 秒",
                   }}
                 />
                 <Text>
-                  常规档（阶段、别人出局、血量告急、连败）隔够间隔就立刻说；
-                  环境档（升级、升星、连胜）进窗口合并。关键档（自己出局、
-                  对局结束）永远立刻说。云顶一回合里几件事会攒成一句。
+                  立即播报打开时，每条事件一到就说，下面两个间隔参数不生效。
+                  关掉立即播报后：常规档（开局、别人出局、血量告急）隔够间隔
+                  就说；环境档（升星、定期小结）进窗口合并；关键档（自己出局、
+                  对局结束、4/5 费三星）永远立刻说。
                 </Text>
               </Stack>
             </Card>

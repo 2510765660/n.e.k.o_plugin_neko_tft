@@ -248,10 +248,11 @@
           "type": "string",
           "title": "Low HP thresholds (comma separated)",
           "x-title-i18n": {
-            "zh-CN": "血量告警阈值（逗号分隔）",
-            "en": "Low HP thresholds"
+            "zh-CN": "单人血量阈值（逗号分隔）",
+            "en": "Low HP thresholds (solo)"
           },
-          "default": "40,20"
+          "default": "40,20",
+          "description": "单人模式的血量阈值，逗号分隔。默认 40,20。"
         },
         "low_hp_others": {
           "type": "boolean",
@@ -289,15 +290,6 @@
           "x-title-i18n": {
             "zh-CN": "别人的升星只播 ★3",
             "en": "Others only ★3"
-          },
-          "default": true
-        },
-        "announce_augments": {
-          "type": "boolean",
-          "title": "Announce my augments",
-          "x-title-i18n": {
-            "zh-CN": "播报我的强化符文",
-            "en": "Announce my augments"
           },
           "default": true
         },
@@ -358,7 +350,7 @@
             "zh-CN": "淘汰满 4 人后补一条小结",
             "en": "Summary after 4 eliminated"
           },
-          "description": "淘汰播报之后补一条战况小结，并顺延下一次定时小结，避免撞车。",
+          "description": "淘汰节点后补一条战况小结：单人满 4 人 / 双人满 2 队，并顺延下一次定时小结。",
           "default": true
         },
         "summary_min_gap_seconds": {
@@ -379,7 +371,7 @@
             "zh-CN": "40 阈值后压制 20 的时长（秒）",
             "en": "Suppress 20-threshold after 40 (seconds)"
           },
-          "description": "40 阈值播报后这么久内触发 20 阈值就不播。",
+          "description": "高阈值播报后这么久内触发更低阈值就不播（单人 40→20、双人 30→1）。",
           "minimum": 0,
           "default": 120.0
         },
@@ -390,7 +382,8 @@
             "zh-CN": "双人模式血量阈值（逗号分隔）",
             "en": "Low HP thresholds (double up)"
           },
-          "default": "30,1"
+          "default": "30,1",
+          "description": "双人模式的血量阈值，逗号分隔。默认 30,1。"
         }
       }
     }

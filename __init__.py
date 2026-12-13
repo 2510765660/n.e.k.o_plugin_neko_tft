@@ -145,10 +145,9 @@ _EVENT_LABELS: dict[str, str] = {
     "guest": "开局嘉宾（全局效果）",
     "game_end": "对局结束",
     "my_elimination": "我出局",
-    "elimination": "别人出局",
-    "low_hp": "血量危险（30/10）",
-    "star_up": "升星（我 ★2+，别人 ★3）",
-    "augment": "强化符文（我）",
+    "elimination": "别人出局 / 队伍出局",
+    "low_hp": "血量危险（单人 40/20，双人 30/1）",
+    "star_up": "升星（★3；4/5 费特殊）",
     "summary": "定期小结",
 }
 
@@ -841,7 +840,7 @@ class NekoTftPlugin(NekoPluginBase):
     @llm_tool(
         name="tft_recent_events",
         description=(
-            "查询这局云顶里最近发生过的事（出局、升星、血量告急、选强化符文）。"
+            "查询这局云顶里最近发生过的事（出局、升星、血量告急、开局嘉宾）。"
             "当主人问'刚才发生了什么''谁出局了'时调用。"
         ),
         parameters={"type": "object", "properties": {}, "required": []},
@@ -987,6 +986,7 @@ class NekoTftPlugin(NekoPluginBase):
             "meta_generated_at": self._meta.generated_at,
             "meta_auto_refresh": bool(self._cfg.auto_refresh_meta),
             "score": state.standings_line() if state is not None else "",
+            "instant_mode": bool(self._cfg.instant_mode),
             "window_seconds": self._cfg.window_seconds,
             "normal_gap": self._cfg.normal_gap,
         }
