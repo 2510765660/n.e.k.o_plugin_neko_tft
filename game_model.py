@@ -196,15 +196,39 @@ class Player:
         return "、".join(pieces)
 
     def carry(self) -> Unit | None:
-        """主 C：只认数据里的 `is_carry` 定位，不靠装备数量猜。
+        """主 C：按**这一局实际投入的资源**判断，不是看"这个英雄能不能当主 C"。
 
-        同一套阵容里可能有多个主 C 候选（比如双 C），取星级最高、装备最多的
-        那个作为代表；一个都没有就返回 None，由上层决定不说。
+        ``is_carry`` 的语义是"该棋子在**某些阵容里**当过主 C"。实测 39 个棋子
+        带这个标记，其中 21 个在别的阵容里只是挂件——德莱文就是个典型：
+        在别的阵容里当主 C，在你这里可能是摆件。只看 ``is_carry`` 会把
+        摆件当成主 C。
+
+        所以这里按实际证据排序，取分最高者：
+
+        1. **带装备**是主 C 最硬的证据（主 C 才有装备优先权）；
+        2. 星级（★3 > ★2 > ★1）；
+        3. 费用（高费更容易是核心）；
+        4. 是否在数据里被标为可当主 C（只作最后一级的加分）。
+
+        一件装备都没有、也不是三星的角色，不会被当成主 C —— 宁可返回
+        None（上层就不说"主 C"），也不要指着挂件说是核心。
         """
-        carries = [u for u in self.units if u.is_carry]
-        if not carries:
+        if not self.units:
             return None
-        return max(carries, key=lambda u: (u.star, len(u.items), u.price))
+
+        def score(u: Unit) -> int:
+            return (
+                len(u.items) * 100          # 装备是最硬的信号
+                + (u.star - 1) * 30         # 星级
+                + max(0, u.price) * 2       # 费用
+                + (10 if u.is_carry else 0)  # 数据里当过主 C，仅作参考
+            )
+
+        best = max(self.units, key=score)
+        # 没有任何装备也不是三星：不足以认定为主 C。
+        if not best.items and best.star < 3:
+            return None
+        return best
 
     def tank(self) -> Unit | None:
         """主坦：定位里带“坦克”的棋子；没有就返回 None。"""

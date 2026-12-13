@@ -187,26 +187,47 @@ class TestGameModel(unittest.TestCase):
         st = _state(fixtures.make_stats(players=rows))
         self.assertTrue(st.me.is_dead)
 
-    def test_board_text_and_carry_by_positioning(self):
+    def test_carry_by_investment_not_positioning(self):
+        """主 C 看实际投入（装备/星级），不是"这个英雄能不能当主 C"。"""
         board = [
-            # 坦克带 3 件装备，但主 C 应该是定位为 carry 的亚索（0 装备）
-            fixtures.make_unit("DA_Swain19", star=2,
-                               items=["DA_HandOfJustice", "DA_WarmogsArmor", "DA_BlueBuff"]),
-            fixtures.make_unit("DA_Yasuo19", star=1),
+            # 亚索带两件输出装 → 真主 C
+            fixtures.make_unit("DA_Yasuo19", star=2,
+                               items=["DA_Deathblade", "DA_InfinityEdge"]),
+            # 德莱文是挂件：既是 is_carry 标记、又什么都没给
+            fixtures.make_unit("DA_Draven19", star=1),
         ]
         st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
         carry = st.me.carry()
         self.assertIsNotNone(carry)
-        self.assertEqual(carry.champion, "亚索")
-        tank = st.me.tank()
-        self.assertIsNotNone(tank)
-        self.assertEqual(tank.champion, "斯维因")
-        self.assertIn("主 C：亚索", st.summary_text())
+        self.assertEqual(carry.champion, "亚索", "挂件德莱文不该被当主 C")
+
+    def test_draven_sidepiece_not_carry(self):
+        """德莱文裸装（哪怕数据里标过 is_carry）不能被认成主 C。"""
+        board = [
+            fixtures.make_unit("DA_Draven19", star=2),
+            fixtures.make_unit("DA_Ahri19", star=2, items=["DA_RabadonsDeathcap"]),
+        ]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.carry().champion, "阿狸")
+
+    def test_three_star_without_items_is_carry(self):
+        """三星即使没装备也算主 C。"""
+        board = [fixtures.make_unit("DA_Draven19", star=3)]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.carry().champion, "德莱文")
+
+    def test_tank_by_positioning(self):
+        board = [
+            fixtures.make_unit("DA_Swain19", star=2, items=["DA_HandOfJustice"]),
+            fixtures.make_unit("DA_Yasuo19", star=2, items=["DA_Deathblade"]),
+        ]
+        st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
+        self.assertEqual(st.me.tank().champion, "斯维因")
         self.assertIn("主坦：斯维因", st.summary_text())
 
     def test_no_carry_returns_none(self):
-        """没有 carry 定位的棋子时返回 None，不能拿装备多的顶替。"""
-        board = [fixtures.make_unit("DA_Swain19", star=2, items=["DA_HandOfJustice"])]
+        """全场都没装备、没三星时不说主 C（宁缺毋滥）。"""
+        board = [fixtures.make_unit("DA_Swain19", star=2)]
         st = _state(fixtures.make_stats(players=fixtures.make_table(my_board=board)))
         self.assertIsNone(st.me.carry())
         self.assertNotIn("主 C", st.summary_text())

@@ -841,6 +841,7 @@ class NekoTftPlugin(NekoPluginBase):
         name="tft_recent_events",
         description=(
             "查询这局云顶里最近发生过的事（出局、升星、血量告急、开局嘉宾）。"
+            "回答'谁是主 C'时以主 C 字段为准，不要自己按名气或费用猜。"
             "当主人问'刚才发生了什么''谁出局了'时调用。"
         ),
         parameters={"type": "object", "properties": {}, "required": []},
@@ -926,6 +927,12 @@ class NekoTftPlugin(NekoPluginBase):
         return {
             "in_game": True,
             "my_units": sorted(mine),
+            # 判断主 C 用这里的字段（按装备/星级/费用算），不要凭棋子名气猜。
+            "my_carry": (
+                {"champion": state.me.carry().champion,
+                 "items": list(state.me.carry().items)}
+                if state.me.carry() else None
+            ),
             "recommendations": self._meta.recommend_comps(mine, limit),
             "note": "按当前场上棋子与版本阵容的重合度排序；版本统计，不是每局必赢。",
         }
